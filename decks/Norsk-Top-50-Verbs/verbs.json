@@ -113,8 +113,113 @@
       "exampleNorwegian": "Jeg er hjemme i dag.",
       "exampleEnglish": "I am at home today.",
       "note": "The same Norwegian verb form is used with every subject: jeg er, du er, vi er. Værende is mainly adjectival or formal.",
-      "audio": "media/norsk50_vaere.mp3",
-      "audioScript": "å være. er. var. har vært. hadde vært. skal være. vil være. vil ha vært. ville være. ville ha vært. vær. vært. værende. Jeg er hjemme i dag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å være.",
+          "audioFile": "norsk50_vaere__59a746427987.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg er hjemme i dag.",
+          "audioFile": "norsk50_vaere__7907214767b5.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å være.",
+          "audioFile": "norsk50_vaere__59a746427987.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "er.",
+          "audioFile": "norsk50_vaere__bfcf574ffce6.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "var.",
+          "audioFile": "norsk50_vaere__3e9dc289f42f.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har vært.",
+          "audioFile": "norsk50_vaere__1cb71a462cd2.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde vært.",
+          "audioFile": "norsk50_vaere__5b2d377d79d6.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal være.",
+          "audioFile": "norsk50_vaere__d21d1c2c7b48.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil være.",
+          "audioFile": "norsk50_vaere__bef420027b37.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha vært.",
+          "audioFile": "norsk50_vaere__55925b151b12.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville være.",
+          "audioFile": "norsk50_vaere__6af82c920851.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha vært.",
+          "audioFile": "norsk50_vaere__7d98cb5873c2.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "vær!",
+          "audioFile": "norsk50_vaere__1209bc559445.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "vært.",
+          "audioFile": "norsk50_vaere__6436d7415f7b.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "værende.",
+          "audioFile": "norsk50_vaere__30ebc5ceaa3b.mp3"
+        }
+      ]
     },
     {
       "order": 2,
@@ -175,8 +280,113 @@
       "exampleNorwegian": "Jeg har tid til en kopp kaffe.",
       "exampleEnglish": "I have time for a cup of coffee.",
       "note": "Har and hadde also form compound tenses. The present participle is omitted because it is uncommon in ordinary learner usage.",
-      "audio": "media/norsk50_ha.mp3",
-      "audioScript": "å ha. har. hadde. har hatt. hadde hatt. skal ha. vil ha. vil ha hatt. ville ha. ville ha hatt. ha. hatt. has. Jeg har tid til en kopp kaffe."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å ha.",
+          "audioFile": "norsk50_ha__09b08f17c8ba.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg har tid til en kopp kaffe.",
+          "audioFile": "norsk50_ha__99a7cbcab031.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å ha.",
+          "audioFile": "norsk50_ha__09b08f17c8ba.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "har.",
+          "audioFile": "norsk50_ha__6b84983640bf.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "hadde.",
+          "audioFile": "norsk50_ha__1c693e18b5c8.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har hatt.",
+          "audioFile": "norsk50_ha__e5177f99496f.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde hatt.",
+          "audioFile": "norsk50_ha__2f58665707ab.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal ha.",
+          "audioFile": "norsk50_ha__879b12a49c01.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil ha.",
+          "audioFile": "norsk50_ha__968b1a876463.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha hatt.",
+          "audioFile": "norsk50_ha__3192f3748cec.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville ha.",
+          "audioFile": "norsk50_ha__0285e53d0a03.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha hatt.",
+          "audioFile": "norsk50_ha__d73c2116bdae.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "ha!",
+          "audioFile": "norsk50_ha__b0ae84e7c6bc.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "hatt.",
+          "audioFile": "norsk50_ha__4381ef79c7a6.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "has.",
+          "audioFile": "norsk50_ha__57467096f088.mp3"
+        }
+      ]
     },
     {
       "order": 3,
@@ -223,8 +433,64 @@
       "exampleEnglish": "Could you help me with this?",
       "note": "Kan means can; kunne means could, including polite requests and hypothetical situations. A following verb has no å: kan gå. Har kunnet means have been able to. No ordinary imperative or passive.",
       "modal": true,
-      "audio": "media/norsk50_kunne.mp3",
-      "audioScript": "å kunne. kan. kunne. har kunnet. hadde kunnet. kunnet. Kunne du hjelpe meg med dette?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å kunne.",
+          "audioFile": "norsk50_kunne__144e72d31f49.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Kunne du hjelpe meg med dette?",
+          "audioFile": "norsk50_kunne__b5b362dffd56.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å kunne.",
+          "audioFile": "norsk50_kunne__144e72d31f49.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "kan.",
+          "audioFile": "norsk50_kunne__df599b0ace54.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "kunne.",
+          "audioFile": "norsk50_kunne__7ecf26e68aed.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har kunnet.",
+          "audioFile": "norsk50_kunne__8798a2462dd9.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde kunnet.",
+          "audioFile": "norsk50_kunne__02b17b6c9aed.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "kunnet.",
+          "audioFile": "norsk50_kunne__c9b6a308caec.mp3"
+        }
+      ]
     },
     {
       "order": 4,
@@ -271,8 +537,64 @@
       "exampleEnglish": "We are going to walk to the station tomorrow.",
       "note": "Skal often expresses a plan or obligation, rather than English shall in every context. Skulle can mean was going to, was supposed to, or should. Skullet occurs in compound tenses but is uncommon. A following infinitive has no å.",
       "modal": true,
-      "audio": "media/norsk50_skulle.mp3",
-      "audioScript": "å skulle. skal. skulle. har skullet. hadde skullet. skullet. Vi skal gå til stasjonen i morgen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å skulle.",
+          "audioFile": "norsk50_skulle__3f178b4d6a91.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Vi skal gå til stasjonen i morgen.",
+          "audioFile": "norsk50_skulle__bdd0d1c60756.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å skulle.",
+          "audioFile": "norsk50_skulle__3f178b4d6a91.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "skal.",
+          "audioFile": "norsk50_skulle__549c4262e11e.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "skulle.",
+          "audioFile": "norsk50_skulle__a569034c612f.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har skullet.",
+          "audioFile": "norsk50_skulle__31e392f347c4.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde skullet.",
+          "audioFile": "norsk50_skulle__2be376ae4fe9.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "skullet.",
+          "audioFile": "norsk50_skulle__4de42b96cfdb.mp3"
+        }
+      ]
     },
     {
       "order": 5,
@@ -392,8 +714,113 @@
       "exampleEnglish": "It will get cold this evening.",
       "note": "Bli can mean become or stay. It also forms the passive with a past participle. Blivende is mainly adjectival, meaning future or prospective. The present tense can refer to the future.",
       "variants": "Preteritum: ble / blei.",
-      "audio": "media/norsk50_bli.mp3",
-      "audioScript": "å bli. blir. ble. har blitt. hadde blitt. skal bli. vil bli. vil ha blitt. ville bli. ville ha blitt. bli. blitt. blivende. Det blir kaldt i kveld."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å bli.",
+          "audioFile": "norsk50_bli__1aed6bd95bcf.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Det blir kaldt i kveld.",
+          "audioFile": "norsk50_bli__e787cd3c3eb9.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å bli.",
+          "audioFile": "norsk50_bli__1aed6bd95bcf.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "blir.",
+          "audioFile": "norsk50_bli__e77ba675ba50.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "ble.",
+          "audioFile": "norsk50_bli__339fe6630e4c.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har blitt.",
+          "audioFile": "norsk50_bli__044e6187f86d.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde blitt.",
+          "audioFile": "norsk50_bli__9b35f787a375.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal bli.",
+          "audioFile": "norsk50_bli__27ab1762f38d.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil bli.",
+          "audioFile": "norsk50_bli__b1191cbaaf2e.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha blitt.",
+          "audioFile": "norsk50_bli__5ef4e360ffcc.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville bli.",
+          "audioFile": "norsk50_bli__bc6c506b52a1.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha blitt.",
+          "audioFile": "norsk50_bli__a4942963328f.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "bli!",
+          "audioFile": "norsk50_bli__88be97c7495a.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "blitt.",
+          "audioFile": "norsk50_bli__a595ab0035ff.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "blivende.",
+          "audioFile": "norsk50_bli__b5b38af2d7f9.mp3"
+        }
+      ]
     },
     {
       "order": 6,
@@ -448,8 +875,71 @@
       "exampleEnglish": "I want to learn more Norwegian.",
       "note": "Vil can express a wish or a prediction; ville can mean wanted to or would. A following infinitive has no å. Villende is rare, mainly in fixed expressions; villet is used in compound tenses.",
       "modal": true,
-      "audio": "media/norsk50_ville.mp3",
-      "audioScript": "å ville. vil. ville. har villet. hadde villet. villet. villende. Jeg vil lære mer norsk."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å ville.",
+          "audioFile": "norsk50_ville__9db9939388e9.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg vil lære mer norsk.",
+          "audioFile": "norsk50_ville__ed55a2b58871.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å ville.",
+          "audioFile": "norsk50_ville__9db9939388e9.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "vil.",
+          "audioFile": "norsk50_ville__046a55cc0daf.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "ville.",
+          "audioFile": "norsk50_ville__1b07e3e2de37.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har villet.",
+          "audioFile": "norsk50_ville__0ba406fa8e82.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde villet.",
+          "audioFile": "norsk50_ville__3589c30d6a0b.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "villet.",
+          "audioFile": "norsk50_ville__d0771e84a378.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "villende.",
+          "audioFile": "norsk50_ville__8b8c6c673d77.mp3"
+        }
+      ]
     },
     {
       "order": 7,
@@ -496,8 +986,64 @@
       "exampleEnglish": "I have to go home now.",
       "note": "Må means must or have to; måtte usually means had to. Må ikke normally means must not, rather than do not have to. A following infinitive has no å.",
       "modal": true,
-      "audio": "media/norsk50_matte.mp3",
-      "audioScript": "å måtte. må. måtte. har måttet. hadde måttet. måttet. Jeg må gå hjem nå."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å måtte.",
+          "audioFile": "norsk50_matte__7720fc16e129.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg må gå hjem nå.",
+          "audioFile": "norsk50_matte__21f6563d9f1c.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å måtte.",
+          "audioFile": "norsk50_matte__7720fc16e129.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "må.",
+          "audioFile": "norsk50_matte__8bcb7274c3b6.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "måtte.",
+          "audioFile": "norsk50_matte__7ed9686991d7.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har måttet.",
+          "audioFile": "norsk50_matte__5cc4b57f4331.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde måttet.",
+          "audioFile": "norsk50_matte__5a97ca285cf0.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "måttet.",
+          "audioFile": "norsk50_matte__8b60d0069c90.mp3"
+        }
+      ]
     },
     {
       "order": 8,
@@ -572,8 +1118,120 @@
       "exampleNorwegian": "Jeg får lov til å kjøre bilen i dag.",
       "exampleEnglish": "I am allowed to drive the car today.",
       "note": "Permission: få lov til å + infinitive. Får lov = am/is allowed; fikk lov = was allowed; har fått lov = have been allowed. Få also means get or receive. Fående is very rare.",
-      "audio": "media/norsk50_fa.mp3",
-      "audioScript": "å få. får. fikk. har fått. hadde fått. skal få. vil få. vil ha fått. ville få. ville ha fått. få. fått. fående. fås. Jeg får lov til å kjøre bilen i dag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å få.",
+          "audioFile": "norsk50_fa__de060821d53c.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg får lov til å kjøre bilen i dag.",
+          "audioFile": "norsk50_fa__f9c209b679b6.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å få.",
+          "audioFile": "norsk50_fa__de060821d53c.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "får.",
+          "audioFile": "norsk50_fa__119437b7ac0d.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "fikk.",
+          "audioFile": "norsk50_fa__2b8443689ff9.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har fått.",
+          "audioFile": "norsk50_fa__7da65982e503.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde fått.",
+          "audioFile": "norsk50_fa__9772070769d2.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal få.",
+          "audioFile": "norsk50_fa__d5d5dac2f906.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil få.",
+          "audioFile": "norsk50_fa__20f6028da88b.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha fått.",
+          "audioFile": "norsk50_fa__d31879bedc36.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville få.",
+          "audioFile": "norsk50_fa__9906561232f6.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha fått.",
+          "audioFile": "norsk50_fa__584afbc0f57b.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "få!",
+          "audioFile": "norsk50_fa__a77c6a7244cc.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "fått.",
+          "audioFile": "norsk50_fa__3e4267bb6342.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "fående.",
+          "audioFile": "norsk50_fa__73ac60115cdf.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "fås.",
+          "audioFile": "norsk50_fa__e0e5590e86c7.mp3"
+        }
+      ]
     },
     {
       "order": 9,
@@ -627,8 +1285,120 @@
       "exampleNorwegian": "Jeg gjør leksene etter middag.",
       "exampleEnglish": "I do my homework after dinner.",
       "note": "The imperative and present tense are both gjør. Gjø­rende is uncommon as a free-standing adjective.",
-      "audio": "media/norsk50_gjore.mp3",
-      "audioScript": "å gjøre. gjør. gjorde. har gjort. hadde gjort. skal gjøre. vil gjøre. vil ha gjort. ville gjøre. ville ha gjort. gjør. gjort. gjørende. gjøres. Jeg gjør leksene etter middag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å gjøre.",
+          "audioFile": "norsk50_gjore__751c18ff778a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg gjør leksene etter middag.",
+          "audioFile": "norsk50_gjore__acee183fef7b.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å gjøre.",
+          "audioFile": "norsk50_gjore__751c18ff778a.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "gjør.",
+          "audioFile": "norsk50_gjore__4c3810e9b552.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "gjorde.",
+          "audioFile": "norsk50_gjore__43a5f901411f.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har gjort.",
+          "audioFile": "norsk50_gjore__1b5c599e40e5.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde gjort.",
+          "audioFile": "norsk50_gjore__e16d478db4eb.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal gjøre.",
+          "audioFile": "norsk50_gjore__6d6f807a3ad4.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil gjøre.",
+          "audioFile": "norsk50_gjore__eeb68444f026.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha gjort.",
+          "audioFile": "norsk50_gjore__f32e077602e7.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville gjøre.",
+          "audioFile": "norsk50_gjore__1ee9656f2dcd.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha gjort.",
+          "audioFile": "norsk50_gjore__9d7290b465d4.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "gjør!",
+          "audioFile": "norsk50_gjore__976c92b3a354.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "gjort.",
+          "audioFile": "norsk50_gjore__dee6bae69865.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "gjørende.",
+          "audioFile": "norsk50_gjore__1339caf41733.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "gjøres.",
+          "audioFile": "norsk50_gjore__92ed46bb0a51.mp3"
+        }
+      ]
     },
     {
       "order": 10,
@@ -703,8 +1473,127 @@
       "exampleNorwegian": "Jeg ser en båt på fjorden.",
       "exampleEnglish": "I see a boat on the fjord.",
       "note": "Se can mean see or watch, depending on context.",
-      "audio": "media/norsk50_se.mp3",
-      "audioScript": "å se. ser. så. har sett. hadde sett. skal se. vil se. vil ha sett. ville se. ville ha sett. se. sett. seende. ses. sees. Jeg ser en båt på fjorden."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å se.",
+          "audioFile": "norsk50_se__49af87b953de.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg ser en båt på fjorden.",
+          "audioFile": "norsk50_se__22ad8aa6aaae.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å se.",
+          "audioFile": "norsk50_se__49af87b953de.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "ser.",
+          "audioFile": "norsk50_se__255020d0c60e.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "så.",
+          "audioFile": "norsk50_se__0ca3088428c2.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har sett.",
+          "audioFile": "norsk50_se__4c0bdade8b8a.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde sett.",
+          "audioFile": "norsk50_se__27dce908df11.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal se.",
+          "audioFile": "norsk50_se__6c7073c647e4.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil se.",
+          "audioFile": "norsk50_se__3754a7984e40.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha sett.",
+          "audioFile": "norsk50_se__e872502f3bee.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville se.",
+          "audioFile": "norsk50_se__98ac78b15b0c.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha sett.",
+          "audioFile": "norsk50_se__50cb86e50c0b.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "se!",
+          "audioFile": "norsk50_se__23a980f8053e.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "sett.",
+          "audioFile": "norsk50_se__7218f562dc69.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "seende.",
+          "audioFile": "norsk50_se__de11d1d947b4.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "ses.",
+          "audioFile": "norsk50_se__aa132c3a0a7f.mp3"
+        },
+        {
+          "id": "form-13-2",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "sees.",
+          "audioFile": "norsk50_se__eb28a9475b79.mp3"
+        }
+      ]
     },
     {
       "order": 11,
@@ -765,8 +1654,113 @@
       "exampleNorwegian": "Hun kommer på besøk i morgen.",
       "exampleEnglish": "She is coming to visit tomorrow.",
       "note": "Har kommet is the general perfect form. Er kommet is also possible when the resulting state is emphasized. Kommende often means coming or next.",
-      "audio": "media/norsk50_komme.mp3",
-      "audioScript": "å komme. kommer. kom. har kommet. hadde kommet. skal komme. vil komme. vil ha kommet. ville komme. ville ha kommet. kom. kommet. kommende. Hun kommer på besøk i morgen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å komme.",
+          "audioFile": "norsk50_komme__37defa7de30a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Hun kommer på besøk i morgen.",
+          "audioFile": "norsk50_komme__66e966726ff3.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å komme.",
+          "audioFile": "norsk50_komme__37defa7de30a.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "kommer.",
+          "audioFile": "norsk50_komme__f2a4c96b14fa.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "kom.",
+          "audioFile": "norsk50_komme__d1cb27e1571e.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har kommet.",
+          "audioFile": "norsk50_komme__7d0cd0fe900a.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde kommet.",
+          "audioFile": "norsk50_komme__6ada0b4b6422.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal komme.",
+          "audioFile": "norsk50_komme__e258a0082db1.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil komme.",
+          "audioFile": "norsk50_komme__7ca25e20b056.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha kommet.",
+          "audioFile": "norsk50_komme__50578a33985c.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville komme.",
+          "audioFile": "norsk50_komme__903b0fcc2327.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha kommet.",
+          "audioFile": "norsk50_komme__fd76f66d2b6a.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "kom!",
+          "audioFile": "norsk50_komme__e799a49033e4.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "kommet.",
+          "audioFile": "norsk50_komme__31318593c240.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "kommende.",
+          "audioFile": "norsk50_komme__16daff1f6710.mp3"
+        }
+      ]
     },
     {
       "order": 12,
@@ -826,8 +1820,113 @@
       "exampleNorwegian": "Jeg tar bussen til jobb.",
       "exampleEnglish": "I take the bus to work.",
       "note": "The infinitive and imperative are both ta. No common present participle is taught here.",
-      "audio": "media/norsk50_ta.mp3",
-      "audioScript": "å ta. tar. tok. har tatt. hadde tatt. skal ta. vil ta. vil ha tatt. ville ta. ville ha tatt. ta. tatt. tas. Jeg tar bussen til jobb."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å ta.",
+          "audioFile": "norsk50_ta__af37e0568a4b.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg tar bussen til jobb.",
+          "audioFile": "norsk50_ta__03daa5feaa45.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å ta.",
+          "audioFile": "norsk50_ta__af37e0568a4b.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "tar.",
+          "audioFile": "norsk50_ta__ac9f7ace0084.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "tok.",
+          "audioFile": "norsk50_ta__03f430c55f05.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har tatt.",
+          "audioFile": "norsk50_ta__7b2551958568.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde tatt.",
+          "audioFile": "norsk50_ta__e53429b6b9ce.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal ta.",
+          "audioFile": "norsk50_ta__38b8d042179f.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil ta.",
+          "audioFile": "norsk50_ta__878e5e8319dd.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha tatt.",
+          "audioFile": "norsk50_ta__08259480440b.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville ta.",
+          "audioFile": "norsk50_ta__91451b30853f.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha tatt.",
+          "audioFile": "norsk50_ta__a4daf508d379.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "ta!",
+          "audioFile": "norsk50_ta__bdce540fd0e8.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "tatt.",
+          "audioFile": "norsk50_ta__eec73ccd770b.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "tas.",
+          "audioFile": "norsk50_ta__98e7aa775a69.mp3"
+        }
+      ]
     },
     {
       "order": 13,
@@ -894,8 +1993,120 @@
       "exampleNorwegian": "Jeg går til butikken hver dag.",
       "exampleEnglish": "I walk to the shop every day.",
       "note": "Gå covers both walk and go. For travelling by vehicle, use a verb such as kjøre, ta or reise as appropriate. Gås is used in constructions such as a route being walked; it is not the ordinary active present.",
-      "audio": "media/norsk50_ga.mp3",
-      "audioScript": "å gå. går. gikk. har gått. hadde gått. skal gå. vil gå. vil ha gått. ville gå. ville ha gått. gå. gått. gående. gås. Jeg går til butikken hver dag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å gå.",
+          "audioFile": "norsk50_ga__dad614bb1e0c.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg går til butikken hver dag.",
+          "audioFile": "norsk50_ga__aebef633a6bf.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å gå.",
+          "audioFile": "norsk50_ga__dad614bb1e0c.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "går.",
+          "audioFile": "norsk50_ga__21df02ffcb6d.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "gikk.",
+          "audioFile": "norsk50_ga__87e623ea7340.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har gått.",
+          "audioFile": "norsk50_ga__75b7f653e5fa.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde gått.",
+          "audioFile": "norsk50_ga__0850af8d7267.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal gå.",
+          "audioFile": "norsk50_ga__5052064efc67.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil gå.",
+          "audioFile": "norsk50_ga__c68fcdf88bd5.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha gått.",
+          "audioFile": "norsk50_ga__96b90c6b1550.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville gå.",
+          "audioFile": "norsk50_ga__c7d027b30534.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha gått.",
+          "audioFile": "norsk50_ga__a3e6a39f2932.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "gå!",
+          "audioFile": "norsk50_ga__5eebdc3ff05a.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "gått.",
+          "audioFile": "norsk50_ga__06750cfd7a98.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "gående.",
+          "audioFile": "norsk50_ga__30eb49e79ce9.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "gås.",
+          "audioFile": "norsk50_ga__3f0522327b16.mp3"
+        }
+      ]
     },
     {
       "order": 14,
@@ -968,8 +2179,120 @@
       "exampleNorwegian": "Jeg tror at bussen kommer snart.",
       "exampleEnglish": "I think the bus is coming soon.",
       "note": "Tro expresses a belief or an assumption. Troende can also mean a religious believer.",
-      "audio": "media/norsk50_tro.mp3",
-      "audioScript": "å tro. tror. trodde. har trodd. hadde trodd. skal tro. vil tro. vil ha trodd. ville tro. ville ha trodd. tro. trodd. troende. tros. Jeg tror at bussen kommer snart."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å tro.",
+          "audioFile": "norsk50_tro__ff6dc875f524.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg tror at bussen kommer snart.",
+          "audioFile": "norsk50_tro__234228edc412.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å tro.",
+          "audioFile": "norsk50_tro__ff6dc875f524.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "tror.",
+          "audioFile": "norsk50_tro__e95db57ba79b.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "trodde.",
+          "audioFile": "norsk50_tro__6bfd9ca088f7.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har trodd.",
+          "audioFile": "norsk50_tro__55e2ef61a6cf.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde trodd.",
+          "audioFile": "norsk50_tro__6bbd686a609d.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal tro.",
+          "audioFile": "norsk50_tro__a652c8e9f4b9.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil tro.",
+          "audioFile": "norsk50_tro__a3462e038075.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha trodd.",
+          "audioFile": "norsk50_tro__1a806682246a.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville tro.",
+          "audioFile": "norsk50_tro__e716f6c052fc.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha trodd.",
+          "audioFile": "norsk50_tro__c4dadcadbad6.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "tro!",
+          "audioFile": "norsk50_tro__db570e7bdf14.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "trodd.",
+          "audioFile": "norsk50_tro__9e7c9804c383.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "troende.",
+          "audioFile": "norsk50_tro__01ca741e6c01.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "tros.",
+          "audioFile": "norsk50_tro__027acf68844b.mp3"
+        }
+      ]
     },
     {
       "order": 15,
@@ -1037,8 +2360,120 @@
       "exampleNorwegian": "Hun sier at hun har tid.",
       "exampleEnglish": "She says that she has time.",
       "note": "Use si for say. Si fra means let someone know.",
-      "audio": "media/norsk50_si.mp3",
-      "audioScript": "å si. sier. sa. har sagt. hadde sagt. skal si. vil si. vil ha sagt. ville si. ville ha sagt. si. sagt. siende. sies. Hun sier at hun har tid."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å si.",
+          "audioFile": "norsk50_si__fd02c5c2b75d.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Hun sier at hun har tid.",
+          "audioFile": "norsk50_si__314517249bea.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å si.",
+          "audioFile": "norsk50_si__fd02c5c2b75d.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "sier.",
+          "audioFile": "norsk50_si__02eaa602d4f6.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "sa.",
+          "audioFile": "norsk50_si__4c6b986d740a.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har sagt.",
+          "audioFile": "norsk50_si__03911f113171.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde sagt.",
+          "audioFile": "norsk50_si__f39023de59df.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal si.",
+          "audioFile": "norsk50_si__37c25dbf1c26.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil si.",
+          "audioFile": "norsk50_si__5d0d1eac48d0.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha sagt.",
+          "audioFile": "norsk50_si__7f8038336ae7.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville si.",
+          "audioFile": "norsk50_si__b3651b4d4c9a.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha sagt.",
+          "audioFile": "norsk50_si__7d32ba8d979f.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "si!",
+          "audioFile": "norsk50_si__358e45cff356.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "sagt.",
+          "audioFile": "norsk50_si__009aab88223b.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "siende.",
+          "audioFile": "norsk50_si__e1d05657aa84.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "sies.",
+          "audioFile": "norsk50_si__c53e0eb208ee.mp3"
+        }
+      ]
     },
     {
       "order": 16,
@@ -1120,8 +2555,120 @@
       "exampleEnglish": "I know where the station is.",
       "note": "Vite means know a fact; kjenne means be familiar with a person or place. The imperative vit is uncommon.",
       "variants": "Presens: vet / veit.",
-      "audio": "media/norsk50_vite.mp3",
-      "audioScript": "å vite. vet. visste. har visst. hadde visst. skal vite. vil vite. vil ha visst. ville vite. ville ha visst. vit. visst. vitende. vites. Jeg vet hvor stasjonen er."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å vite.",
+          "audioFile": "norsk50_vite__f1e9865c7c58.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg vet hvor stasjonen er.",
+          "audioFile": "norsk50_vite__4046fb124008.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å vite.",
+          "audioFile": "norsk50_vite__f1e9865c7c58.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "vet.",
+          "audioFile": "norsk50_vite__2c0b4e1b9b7f.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "visste.",
+          "audioFile": "norsk50_vite__c631d2b4af52.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har visst.",
+          "audioFile": "norsk50_vite__ad1e4c4b0670.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde visst.",
+          "audioFile": "norsk50_vite__533e73ea05e1.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal vite.",
+          "audioFile": "norsk50_vite__788b3369e322.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil vite.",
+          "audioFile": "norsk50_vite__fe30f9e5a8da.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha visst.",
+          "audioFile": "norsk50_vite__ca6c8d08c5a1.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville vite.",
+          "audioFile": "norsk50_vite__5b052c27c86e.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha visst.",
+          "audioFile": "norsk50_vite__7f19ea1362b3.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "vit!",
+          "audioFile": "norsk50_vite__e1b11f68a292.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "visst.",
+          "audioFile": "norsk50_vite__0b42956a308c.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "vitende.",
+          "audioFile": "norsk50_vite__88247977da8e.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "vites.",
+          "audioFile": "norsk50_vite__c5a80d119679.mp3"
+        }
+      ]
     },
     {
       "order": 17,
@@ -1168,8 +2715,120 @@
       "exampleNorwegian": "Vi trenger mer tid.",
       "exampleEnglish": "We need more time.",
       "note": "Trenge means need here. Trengende is usually an adjective meaning needy. The imperative is unusual in this sense.",
-      "audio": "media/norsk50_trenge.mp3",
-      "audioScript": "å trenge. trenger. trengte. har trengt. hadde trengt. skal trenge. vil trenge. vil ha trengt. ville trenge. ville ha trengt. treng. trengt. trengende. trenges. Vi trenger mer tid."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å trenge.",
+          "audioFile": "norsk50_trenge__e5e1faf348d9.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Vi trenger mer tid.",
+          "audioFile": "norsk50_trenge__bc42dd9c58ba.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å trenge.",
+          "audioFile": "norsk50_trenge__e5e1faf348d9.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "trenger.",
+          "audioFile": "norsk50_trenge__788b5c0ca7e0.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "trengte.",
+          "audioFile": "norsk50_trenge__2b3e87882750.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har trengt.",
+          "audioFile": "norsk50_trenge__4da0a6fdf823.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde trengt.",
+          "audioFile": "norsk50_trenge__5f9b6729ae4d.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal trenge.",
+          "audioFile": "norsk50_trenge__cacccc6c6de4.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil trenge.",
+          "audioFile": "norsk50_trenge__86c6c81e264a.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha trengt.",
+          "audioFile": "norsk50_trenge__ed382954dd51.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville trenge.",
+          "audioFile": "norsk50_trenge__973d296aded5.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha trengt.",
+          "audioFile": "norsk50_trenge__55fccafc7017.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "treng!",
+          "audioFile": "norsk50_trenge__1bf6582a2179.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "trengt.",
+          "audioFile": "norsk50_trenge__7f1b8157779b.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "trengende.",
+          "audioFile": "norsk50_trenge__d2e729190c25.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "trenges.",
+          "audioFile": "norsk50_trenge__40b4410ed142.mp3"
+        }
+      ]
     },
     {
       "order": 18,
@@ -1237,8 +2896,120 @@
       "exampleEnglish": "I will give you the answer tomorrow.",
       "note": "Givende often means rewarding. The present tense can describe a planned future action.",
       "variants": "Preteritum: ga / gav.",
-      "audio": "media/norsk50_gi.mp3",
-      "audioScript": "å gi. gir. ga. har gitt. hadde gitt. skal gi. vil gi. vil ha gitt. ville gi. ville ha gitt. gi. gitt. givende. gis. Jeg gir deg svaret i morgen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å gi.",
+          "audioFile": "norsk50_gi__9a3413f693f5.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg gir deg svaret i morgen.",
+          "audioFile": "norsk50_gi__fa682c109c82.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å gi.",
+          "audioFile": "norsk50_gi__9a3413f693f5.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "gir.",
+          "audioFile": "norsk50_gi__e8e1dfa1706a.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "ga.",
+          "audioFile": "norsk50_gi__14ca8c218539.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har gitt.",
+          "audioFile": "norsk50_gi__973235855e49.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde gitt.",
+          "audioFile": "norsk50_gi__88be1b4238e2.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal gi.",
+          "audioFile": "norsk50_gi__b92c64f6b111.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil gi.",
+          "audioFile": "norsk50_gi__39d9aedffdf7.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha gitt.",
+          "audioFile": "norsk50_gi__0e103a3b5194.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville gi.",
+          "audioFile": "norsk50_gi__fccd592c62af.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha gitt.",
+          "audioFile": "norsk50_gi__d74da3bd66fc.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "gi!",
+          "audioFile": "norsk50_gi__0077feb4bf56.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "gitt.",
+          "audioFile": "norsk50_gi__b8a28c7103b8.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "givende.",
+          "audioFile": "norsk50_gi__3dcd018e5263.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "gis.",
+          "audioFile": "norsk50_gi__3656a68815b3.mp3"
+        }
+      ]
     },
     {
       "order": 19,
@@ -1315,8 +3086,120 @@
       "exampleNorwegian": "Hva mener du med det?",
       "exampleEnglish": "What do you mean by that?",
       "note": "Mene can express an opinion or what a person intends to say. Compare bety for the meaning of a word. The imperative and present participle are uncommon.",
-      "audio": "media/norsk50_mene.mp3",
-      "audioScript": "å mene. mener. mente. har ment. hadde ment. skal mene. vil mene. vil ha ment. ville mene. ville ha ment. men. ment. menende. menes. Hva mener du med det?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å mene.",
+          "audioFile": "norsk50_mene__8f5201fb27f7.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Hva mener du med det?",
+          "audioFile": "norsk50_mene__888b8f4c7c8b.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å mene.",
+          "audioFile": "norsk50_mene__8f5201fb27f7.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "mener.",
+          "audioFile": "norsk50_mene__bfa0720bd779.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "mente.",
+          "audioFile": "norsk50_mene__d6427e762816.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har ment.",
+          "audioFile": "norsk50_mene__1d827f6a96b7.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde ment.",
+          "audioFile": "norsk50_mene__ddb1da71fd35.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal mene.",
+          "audioFile": "norsk50_mene__4d463d0d35bb.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil mene.",
+          "audioFile": "norsk50_mene__9a8042cf84e6.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha ment.",
+          "audioFile": "norsk50_mene__7d7e63c8263d.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville mene.",
+          "audioFile": "norsk50_mene__f5b7223aada0.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha ment.",
+          "audioFile": "norsk50_mene__010d8e788a09.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "men!",
+          "audioFile": "norsk50_mene__3829c65bb6a7.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "ment.",
+          "audioFile": "norsk50_mene__26b9063184d5.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "menende.",
+          "audioFile": "norsk50_mene__06507afcc837.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "menes.",
+          "audioFile": "norsk50_mene__18f166aa3976.mp3"
+        }
+      ]
     },
     {
       "order": 20,
@@ -1363,8 +3246,64 @@
       "exampleEnglish": "You should take a break now.",
       "note": "Both bør and burde can give advice about now; burde often sounds softer. Burde is also the grammatical past form. Burdet is uncommon. For should have done, normally use burde ha gjort, rather than har burdet gjøre. No ordinary imperative or passive.",
       "modal": true,
-      "audio": "media/norsk50_burde.mp3",
-      "audioScript": "å burde. bør. burde. har burdet. hadde burdet. burdet. Du burde ta en pause nå."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å burde.",
+          "audioFile": "norsk50_burde__4e88a1fb1d66.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Du burde ta en pause nå.",
+          "audioFile": "norsk50_burde__6f5f33c2926e.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å burde.",
+          "audioFile": "norsk50_burde__4e88a1fb1d66.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "bør.",
+          "audioFile": "norsk50_burde__41442c057a1e.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "burde.",
+          "audioFile": "norsk50_burde__1f74537c16a2.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har burdet.",
+          "audioFile": "norsk50_burde__9d505662d8e9.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde burdet.",
+          "audioFile": "norsk50_burde__b67250050444.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "burdet.",
+          "audioFile": "norsk50_burde__19b93c2f3d2d.mp3"
+        }
+      ]
     },
     {
       "order": 21,
@@ -1425,8 +3364,99 @@
       "exampleEnglish": "There is a café by the station.",
       "note": "Finnes has active meaning despite its -s ending. Do not confuse it with finne (find). It has no separate ordinary passive or imperative.",
       "variants": "Presens: finnes / fins.",
-      "audio": "media/norsk50_finnes.mp3",
-      "audioScript": "å finnes. finnes. fantes. har funnes. hadde funnes. skal finnes. vil finnes. vil ha funnes. ville finnes. ville ha funnes. funnes. Det finnes en kafé ved stasjonen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å finnes.",
+          "audioFile": "norsk50_finnes__5a46aab85e4f.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Det finnes en kafé ved stasjonen.",
+          "audioFile": "norsk50_finnes__2bb2b427c512.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å finnes.",
+          "audioFile": "norsk50_finnes__5a46aab85e4f.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "finnes.",
+          "audioFile": "norsk50_finnes__8d54eba31bd5.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "fantes.",
+          "audioFile": "norsk50_finnes__7af146af6928.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har funnes.",
+          "audioFile": "norsk50_finnes__3b2da6a5c37f.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde funnes.",
+          "audioFile": "norsk50_finnes__2aa7edbd486a.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal finnes.",
+          "audioFile": "norsk50_finnes__4a53bd0de727.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil finnes.",
+          "audioFile": "norsk50_finnes__d7e0ec21d4a2.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha funnes.",
+          "audioFile": "norsk50_finnes__d5d6c315917b.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville finnes.",
+          "audioFile": "norsk50_finnes__0afe46d48a4c.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha funnes.",
+          "audioFile": "norsk50_finnes__18935d25966e.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "funnes.",
+          "audioFile": "norsk50_finnes__aed03ec61040.mp3"
+        }
+      ]
     },
     {
       "order": 22,
@@ -1488,8 +3518,120 @@
       "exampleNorwegian": "Jeg finner nøklene i veska.",
       "exampleEnglish": "I find the keys in the bag.",
       "note": "The passive finnes has the same spelling as the separate verb finnes, meaning exist. Finnende is uncommon in everyday speech.",
-      "audio": "media/norsk50_finne.mp3",
-      "audioScript": "å finne. finner. fant. har funnet. hadde funnet. skal finne. vil finne. vil ha funnet. ville finne. ville ha funnet. finn. funnet. finnende. finnes. Jeg finner nøklene i veska."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å finne.",
+          "audioFile": "norsk50_finne__de6e8a3942da.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg finner nøklene i veska.",
+          "audioFile": "norsk50_finne__b8af12247e3a.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å finne.",
+          "audioFile": "norsk50_finne__de6e8a3942da.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "finner.",
+          "audioFile": "norsk50_finne__aee75b7e43ec.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "fant.",
+          "audioFile": "norsk50_finne__11477cd48110.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har funnet.",
+          "audioFile": "norsk50_finne__234ed6f8cd02.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde funnet.",
+          "audioFile": "norsk50_finne__14be51a6cc84.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal finne.",
+          "audioFile": "norsk50_finne__56d4fe496a9f.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil finne.",
+          "audioFile": "norsk50_finne__459dd110e4f2.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha funnet.",
+          "audioFile": "norsk50_finne__377e996a5bfa.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville finne.",
+          "audioFile": "norsk50_finne__04b1cdb9de72.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha funnet.",
+          "audioFile": "norsk50_finne__bb2802ffe357.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "finn!",
+          "audioFile": "norsk50_finne__83e9853d90ce.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "funnet.",
+          "audioFile": "norsk50_finne__c59976da2f2a.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "finnende.",
+          "audioFile": "norsk50_finne__7c2a8fe2ae46.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "finnes.",
+          "audioFile": "norsk50_finne__8d54eba31bd5.mp3"
+        }
+      ]
     },
     {
       "order": 23,
@@ -1567,8 +3709,106 @@
       "exampleNorwegian": "Hun lar meg låne sykkelen.",
       "exampleEnglish": "She lets me borrow the bicycle.",
       "note": "La + object + infinitive: lar meg låne, without å. This card is la meaning let, not the homonym meaning load. No ordinary separate passive or present participle is taught for this sense.",
-      "audio": "media/norsk50_la.mp3",
-      "audioScript": "å la. lar. lot. har latt. hadde latt. skal la. vil la. vil ha latt. ville la. ville ha latt. la. latt. Hun lar meg låne sykkelen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å la.",
+          "audioFile": "norsk50_la__a8c7ccbd81e8.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Hun lar meg låne sykkelen.",
+          "audioFile": "norsk50_la__3f4add8dcf65.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å la.",
+          "audioFile": "norsk50_la__a8c7ccbd81e8.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "lar.",
+          "audioFile": "norsk50_la__75efa2c26334.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "lot.",
+          "audioFile": "norsk50_la__683aba2a54d5.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har latt.",
+          "audioFile": "norsk50_la__f710e0067158.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde latt.",
+          "audioFile": "norsk50_la__4f0312d996cc.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal la.",
+          "audioFile": "norsk50_la__0e55cb67795c.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil la.",
+          "audioFile": "norsk50_la__26fcc9c7ca90.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha latt.",
+          "audioFile": "norsk50_la__62cad8d0caf8.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville la.",
+          "audioFile": "norsk50_la__c8caa2d9e1cc.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha latt.",
+          "audioFile": "norsk50_la__ab811cd3ae32.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "la!",
+          "audioFile": "norsk50_la__22aba9c6c260.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "latt.",
+          "audioFile": "norsk50_la__5d4edd7f1632.mp3"
+        }
+      ]
     },
     {
       "order": 24,
@@ -1645,8 +3885,120 @@
       "exampleEnglish": "I am standing by the entrance.",
       "note": "Norwegian normally uses the simple present where English uses am standing. Stås is restricted to particular constructions.",
       "variants": "Preteritum: sto / stod.",
-      "audio": "media/norsk50_sta.mp3",
-      "audioScript": "å stå. står. sto. har stått. hadde stått. skal stå. vil stå. vil ha stått. ville stå. ville ha stått. stå. stått. stående. stås. Jeg står ved inngangen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å stå.",
+          "audioFile": "norsk50_sta__7926293036af.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg står ved inngangen.",
+          "audioFile": "norsk50_sta__a8321564ef7f.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å stå.",
+          "audioFile": "norsk50_sta__7926293036af.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "står.",
+          "audioFile": "norsk50_sta__f3745443dfed.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "sto.",
+          "audioFile": "norsk50_sta__5f4f8f1f6071.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har stått.",
+          "audioFile": "norsk50_sta__7d40a7ac5e88.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde stått.",
+          "audioFile": "norsk50_sta__6a4a70069d16.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal stå.",
+          "audioFile": "norsk50_sta__1216af3a49d2.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil stå.",
+          "audioFile": "norsk50_sta__840ad39f2971.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha stått.",
+          "audioFile": "norsk50_sta__8f4f03abb117.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville stå.",
+          "audioFile": "norsk50_sta__37a935d3f055.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha stått.",
+          "audioFile": "norsk50_sta__9cf7be373a04.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "stå!",
+          "audioFile": "norsk50_sta__39ba8b3400e2.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "stått.",
+          "audioFile": "norsk50_sta__76d982129ad6.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "stående.",
+          "audioFile": "norsk50_sta__ce36bdff9541.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "stås.",
+          "audioFile": "norsk50_sta__5b3ee369c69a.mp3"
+        }
+      ]
     },
     {
       "order": 25,
@@ -1729,8 +4081,120 @@
       "exampleEnglish": "I wish you a good trip.",
       "note": "Ønsker du ...? can be a polite way to ask what someone wants. Ønskende is uncommon.",
       "variants": "Preteritum og perfektum partisipp: ønsket / ønska.",
-      "audio": "media/norsk50_onske.mp3",
-      "audioScript": "å ønske. ønsker. ønsket. har ønsket. hadde ønsket. skal ønske. vil ønske. vil ha ønsket. ville ønske. ville ha ønsket. ønsk. ønsket. ønskende. ønskes. Jeg ønsker deg en god tur."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å ønske.",
+          "audioFile": "norsk50_onske__b613f3f000de.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg ønsker deg en god tur.",
+          "audioFile": "norsk50_onske__ed70ccb801bd.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å ønske.",
+          "audioFile": "norsk50_onske__b613f3f000de.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "ønsker.",
+          "audioFile": "norsk50_onske__9dd5b2a56034.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "ønsket.",
+          "audioFile": "norsk50_onske__8e462804a046.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har ønsket.",
+          "audioFile": "norsk50_onske__7eb4a0785ece.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde ønsket.",
+          "audioFile": "norsk50_onske__8bb7d7bdef20.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal ønske.",
+          "audioFile": "norsk50_onske__d50ba5cc724c.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil ønske.",
+          "audioFile": "norsk50_onske__789bda1fd096.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha ønsket.",
+          "audioFile": "norsk50_onske__1cbfe0b04b33.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville ønske.",
+          "audioFile": "norsk50_onske__252e68516187.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha ønsket.",
+          "audioFile": "norsk50_onske__d3c9f58ddf5c.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "ønsk!",
+          "audioFile": "norsk50_onske__cbcae49de26c.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "ønsket.",
+          "audioFile": "norsk50_onske__8e462804a046.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "ønskende.",
+          "audioFile": "norsk50_onske__7189a0f57b58.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "ønskes.",
+          "audioFile": "norsk50_onske__f9ae2030070e.mp3"
+        }
+      ]
     },
     {
       "order": 26,
@@ -1799,8 +4263,120 @@
       "exampleNorwegian": "Jeg bruker denne boka hver dag.",
       "exampleEnglish": "I use this book every day.",
       "note": "Bruke tid på means spend time on. Brukende is uncommon as a free-standing adjective.",
-      "audio": "media/norsk50_bruke.mp3",
-      "audioScript": "å bruke. bruker. brukte. har brukt. hadde brukt. skal bruke. vil bruke. vil ha brukt. ville bruke. ville ha brukt. bruk. brukt. brukende. brukes. Jeg bruker denne boka hver dag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å bruke.",
+          "audioFile": "norsk50_bruke__7d0b14ba3b63.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg bruker denne boka hver dag.",
+          "audioFile": "norsk50_bruke__d23b34b99376.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å bruke.",
+          "audioFile": "norsk50_bruke__7d0b14ba3b63.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "bruker.",
+          "audioFile": "norsk50_bruke__f207b0466038.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "brukte.",
+          "audioFile": "norsk50_bruke__9d5e9e421a75.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har brukt.",
+          "audioFile": "norsk50_bruke__065a4f88c0d9.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde brukt.",
+          "audioFile": "norsk50_bruke__83df989fb657.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal bruke.",
+          "audioFile": "norsk50_bruke__61cc4a4feda2.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil bruke.",
+          "audioFile": "norsk50_bruke__7d4746085412.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha brukt.",
+          "audioFile": "norsk50_bruke__7b3a369f6490.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville bruke.",
+          "audioFile": "norsk50_bruke__4fc8307ed199.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha brukt.",
+          "audioFile": "norsk50_bruke__57e676beaae0.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "bruk!",
+          "audioFile": "norsk50_bruke__ee0b34b9568d.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "brukt.",
+          "audioFile": "norsk50_bruke__b908086fe70a.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "brukende.",
+          "audioFile": "norsk50_bruke__55214560a741.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "brukes.",
+          "audioFile": "norsk50_bruke__b8fbc9c9675f.mp3"
+        }
+      ]
     },
     {
       "order": 27,
@@ -1853,8 +4429,106 @@
       "exampleNorwegian": "Hva skjer etter møtet?",
       "exampleEnglish": "What happens after the meeting?",
       "note": "The imperative is mainly used in wishes or fixed expressions. Skje is intransitive, with no ordinary passive.",
-      "audio": "media/norsk50_skje.mp3",
-      "audioScript": "å skje. skjer. skjedde. har skjedd. hadde skjedd. skal skje. vil skje. vil ha skjedd. ville skje. ville ha skjedd. skje. skjedd. Hva skjer etter møtet?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å skje.",
+          "audioFile": "norsk50_skje__a916eed5cb6a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Hva skjer etter møtet?",
+          "audioFile": "norsk50_skje__3c39cc646fc8.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å skje.",
+          "audioFile": "norsk50_skje__a916eed5cb6a.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "skjer.",
+          "audioFile": "norsk50_skje__a540a6546b1e.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "skjedde.",
+          "audioFile": "norsk50_skje__ccdbb28e6a03.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har skjedd.",
+          "audioFile": "norsk50_skje__831a00646596.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde skjedd.",
+          "audioFile": "norsk50_skje__d66edaaaf16b.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal skje.",
+          "audioFile": "norsk50_skje__51e464bfaf95.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil skje.",
+          "audioFile": "norsk50_skje__010ebdc3ddda.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha skjedd.",
+          "audioFile": "norsk50_skje__edb0706cd0cc.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville skje.",
+          "audioFile": "norsk50_skje__3ed5b37fb104.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha skjedd.",
+          "audioFile": "norsk50_skje__d5ea612a4c80.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "skje!",
+          "audioFile": "norsk50_skje__b047dabf79a1.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "skjedd.",
+          "audioFile": "norsk50_skje__e9c85ea93e2c.mp3"
+        }
+      ]
     },
     {
       "order": 28,
@@ -1923,8 +4597,120 @@
       "exampleNorwegian": "Kan du vise meg veien?",
       "exampleEnglish": "Can you show me the way?",
       "note": "Vise seg can mean appear or turn out. Visende is uncommon on its own.",
-      "audio": "media/norsk50_vise.mp3",
-      "audioScript": "å vise. viser. viste. har vist. hadde vist. skal vise. vil vise. vil ha vist. ville vise. ville ha vist. vis. vist. visende. vises. Kan du vise meg veien?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å vise.",
+          "audioFile": "norsk50_vise__1b44081684e6.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Kan du vise meg veien?",
+          "audioFile": "norsk50_vise__cf66eeca0d18.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å vise.",
+          "audioFile": "norsk50_vise__1b44081684e6.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "viser.",
+          "audioFile": "norsk50_vise__25673dba775b.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "viste.",
+          "audioFile": "norsk50_vise__3e1f1ac97ed1.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har vist.",
+          "audioFile": "norsk50_vise__92c96a5ebe14.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde vist.",
+          "audioFile": "norsk50_vise__c0856d89500f.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal vise.",
+          "audioFile": "norsk50_vise__1ebc0f08b748.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil vise.",
+          "audioFile": "norsk50_vise__424451fcdf03.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha vist.",
+          "audioFile": "norsk50_vise__d4b30ef69cf8.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville vise.",
+          "audioFile": "norsk50_vise__06a5a073262f.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha vist.",
+          "audioFile": "norsk50_vise__046ed4f706b1.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "vis!",
+          "audioFile": "norsk50_vise__543dd4171f01.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "vist.",
+          "audioFile": "norsk50_vise__2e3101e6cc16.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "visende.",
+          "audioFile": "norsk50_vise__dcf08f45ae06.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "vises.",
+          "audioFile": "norsk50_vise__3bb2deb07a92.mp3"
+        }
+      ]
     },
     {
       "order": 29,
@@ -1992,8 +4778,120 @@
       "exampleNorwegian": "Jeg holder døra åpen for deg.",
       "exampleEnglish": "I hold the door open for you.",
       "note": "The past tense and past participle are both holdt.",
-      "audio": "media/norsk50_holde.mp3",
-      "audioScript": "å holde. holder. holdt. har holdt. hadde holdt. skal holde. vil holde. vil ha holdt. ville holde. ville ha holdt. hold. holdt. holdende. holdes. Jeg holder døra åpen for deg."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å holde.",
+          "audioFile": "norsk50_holde__bec5ed41d5f3.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg holder døra åpen for deg.",
+          "audioFile": "norsk50_holde__4720b8b53d59.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å holde.",
+          "audioFile": "norsk50_holde__bec5ed41d5f3.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "holder.",
+          "audioFile": "norsk50_holde__e024a2dba973.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "holdt.",
+          "audioFile": "norsk50_holde__bf357474aa93.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har holdt.",
+          "audioFile": "norsk50_holde__6c915de95104.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde holdt.",
+          "audioFile": "norsk50_holde__1e7eabbb1379.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal holde.",
+          "audioFile": "norsk50_holde__023fd9b91377.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil holde.",
+          "audioFile": "norsk50_holde__14dcd2f7ce95.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha holdt.",
+          "audioFile": "norsk50_holde__b71a5dfe2c32.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville holde.",
+          "audioFile": "norsk50_holde__51cda7f29a82.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha holdt.",
+          "audioFile": "norsk50_holde__1e29b4af6256.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "hold!",
+          "audioFile": "norsk50_holde__2fc1da314dce.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "holdt.",
+          "audioFile": "norsk50_holde__bf357474aa93.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "holdende.",
+          "audioFile": "norsk50_holde__4f288ed138f3.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "holdes.",
+          "audioFile": "norsk50_holde__41b7d93e181a.mp3"
+        }
+      ]
     },
     {
       "order": 30,
@@ -2054,8 +4952,120 @@
       "exampleNorwegian": "Vi kjøper brød på vei hjem.",
       "exampleEnglish": "We buy bread on the way home.",
       "note": "The past tense is kjøpte; the past participle after har is kjøpt.",
-      "audio": "media/norsk50_kjope.mp3",
-      "audioScript": "å kjøpe. kjøper. kjøpte. har kjøpt. hadde kjøpt. skal kjøpe. vil kjøpe. vil ha kjøpt. ville kjøpe. ville ha kjøpt. kjøp. kjøpt. kjøpende. kjøpes. Vi kjøper brød på vei hjem."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å kjøpe.",
+          "audioFile": "norsk50_kjope__7facfc8cc356.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Vi kjøper brød på vei hjem.",
+          "audioFile": "norsk50_kjope__4c1c6092b386.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å kjøpe.",
+          "audioFile": "norsk50_kjope__7facfc8cc356.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "kjøper.",
+          "audioFile": "norsk50_kjope__e7f62eb8b342.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "kjøpte.",
+          "audioFile": "norsk50_kjope__1f61f71f74b5.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har kjøpt.",
+          "audioFile": "norsk50_kjope__c97eff560615.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde kjøpt.",
+          "audioFile": "norsk50_kjope__a7436827bfd2.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal kjøpe.",
+          "audioFile": "norsk50_kjope__f7a3c7e632e7.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil kjøpe.",
+          "audioFile": "norsk50_kjope__f63524b857da.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha kjøpt.",
+          "audioFile": "norsk50_kjope__5c776c64e119.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville kjøpe.",
+          "audioFile": "norsk50_kjope__548eeac96870.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha kjøpt.",
+          "audioFile": "norsk50_kjope__31c132a5b44e.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "kjøp!",
+          "audioFile": "norsk50_kjope__a14aaa429f06.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "kjøpt.",
+          "audioFile": "norsk50_kjope__2d5d87d1720a.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "kjøpende.",
+          "audioFile": "norsk50_kjope__8f53f08ff90a.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "kjøpes.",
+          "audioFile": "norsk50_kjope__95d32a2c07c7.mp3"
+        }
+      ]
     },
     {
       "order": 31,
@@ -2124,8 +5134,120 @@
       "exampleNorwegian": "Boka ligger på bordet.",
       "exampleEnglish": "The book is lying on the table.",
       "note": "Ligge describes position; legge describes putting something into position. English lie / lay / lain here is the position verb, not tell a lie. Ligges is uncommon.",
-      "audio": "media/norsk50_ligge.mp3",
-      "audioScript": "å ligge. ligger. lå. har ligget. hadde ligget. skal ligge. vil ligge. vil ha ligget. ville ligge. ville ha ligget. ligg. ligget. liggende. ligges. Boka ligger på bordet."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å ligge.",
+          "audioFile": "norsk50_ligge__4414398edc50.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Boka ligger på bordet.",
+          "audioFile": "norsk50_ligge__b715f7629320.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å ligge.",
+          "audioFile": "norsk50_ligge__4414398edc50.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "ligger.",
+          "audioFile": "norsk50_ligge__5b7d6c082768.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "lå.",
+          "audioFile": "norsk50_ligge__e0abe6712c3d.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har ligget.",
+          "audioFile": "norsk50_ligge__aca5abf1de2b.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde ligget.",
+          "audioFile": "norsk50_ligge__4dce2cd4e56b.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal ligge.",
+          "audioFile": "norsk50_ligge__c478e2d36794.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil ligge.",
+          "audioFile": "norsk50_ligge__54401afc3739.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha ligget.",
+          "audioFile": "norsk50_ligge__163c5593f55c.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville ligge.",
+          "audioFile": "norsk50_ligge__4d767287d45b.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha ligget.",
+          "audioFile": "norsk50_ligge__65e451b6df90.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "ligg!",
+          "audioFile": "norsk50_ligge__a52692df04fe.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "ligget.",
+          "audioFile": "norsk50_ligge__7ac633588d69.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "liggende.",
+          "audioFile": "norsk50_ligge__efb9939f240b.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "ligges.",
+          "audioFile": "norsk50_ligge__48979c819558.mp3"
+        }
+      ]
     },
     {
       "order": 32,
@@ -2221,8 +5343,120 @@
       "exampleEnglish": "I am making dinner for us.",
       "note": "Lage is useful for making food or creating something.",
       "variants": "Preteritum: laget / laga / lagde. Perfektum partisipp: laget / laga / lagd.",
-      "audio": "media/norsk50_lage.mp3",
-      "audioScript": "å lage. lager. laget. har laget. hadde laget. skal lage. vil lage. vil ha laget. ville lage. ville ha laget. lag. laget. lagende. lages. Jeg lager middag til oss."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å lage.",
+          "audioFile": "norsk50_lage__78b30eb6a042.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg lager middag til oss.",
+          "audioFile": "norsk50_lage__e8559e4a30a5.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å lage.",
+          "audioFile": "norsk50_lage__78b30eb6a042.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "lager.",
+          "audioFile": "norsk50_lage__ef12afd693a7.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "laget.",
+          "audioFile": "norsk50_lage__d126ea324b1d.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har laget.",
+          "audioFile": "norsk50_lage__daf400b08d77.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde laget.",
+          "audioFile": "norsk50_lage__00049bbc666b.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal lage.",
+          "audioFile": "norsk50_lage__a783de0caa42.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil lage.",
+          "audioFile": "norsk50_lage__215c83b4377b.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha laget.",
+          "audioFile": "norsk50_lage__760b77e0387e.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville lage.",
+          "audioFile": "norsk50_lage__81cddaa3e4ec.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha laget.",
+          "audioFile": "norsk50_lage__67afb59ff423.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "lag!",
+          "audioFile": "norsk50_lage__62b33ef2b954.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "laget.",
+          "audioFile": "norsk50_lage__d126ea324b1d.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "lagende.",
+          "audioFile": "norsk50_lage__608d4ae26997.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "lages.",
+          "audioFile": "norsk50_lage__4c92da91292d.mp3"
+        }
+      ]
     },
     {
       "order": 33,
@@ -2284,8 +5518,120 @@
       "exampleEnglish": "What does this word mean?",
       "note": "Bety describes meaning or significance. Compare mene for what a person means or thinks. The imperative and s-passive are uncommon.",
       "variants": "Preteritum: betydde / betød.",
-      "audio": "media/norsk50_bety.mp3",
-      "audioScript": "å bety. betyr. betydde. har betydd. hadde betydd. skal bety. vil bety. vil ha betydd. ville bety. ville ha betydd. bety. betydd. betydende. betys. Hva betyr dette ordet?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å bety.",
+          "audioFile": "norsk50_bety__ed77ac10c1c9.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Hva betyr dette ordet?",
+          "audioFile": "norsk50_bety__b8e9719e7da3.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å bety.",
+          "audioFile": "norsk50_bety__ed77ac10c1c9.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "betyr.",
+          "audioFile": "norsk50_bety__037e2949430b.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "betydde.",
+          "audioFile": "norsk50_bety__60bbaca2bc97.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har betydd.",
+          "audioFile": "norsk50_bety__83e28dbadbe1.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde betydd.",
+          "audioFile": "norsk50_bety__5f76dc45a87a.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal bety.",
+          "audioFile": "norsk50_bety__d12f17c08588.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil bety.",
+          "audioFile": "norsk50_bety__7b9c86fbb6ba.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha betydd.",
+          "audioFile": "norsk50_bety__3738e75244d6.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville bety.",
+          "audioFile": "norsk50_bety__1e69eed977d7.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha betydd.",
+          "audioFile": "norsk50_bety__85331e3b2c46.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "bety!",
+          "audioFile": "norsk50_bety__34d860e78303.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "betydd.",
+          "audioFile": "norsk50_bety__d8891b4acf2d.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "betydende.",
+          "audioFile": "norsk50_bety__bc66404e0d31.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "betys.",
+          "audioFile": "norsk50_bety__ea15675a1260.mp3"
+        }
+      ]
     },
     {
       "order": 34,
@@ -2355,8 +5701,120 @@
       "exampleNorwegian": "Jeg setter koppen på bordet.",
       "exampleEnglish": "I put the cup on the table.",
       "note": "Sette is transitive: put something somewhere. Sette seg means sit down. Do not confuse satt (participle of sette) with the past tense of sitte.",
-      "audio": "media/norsk50_sette.mp3",
-      "audioScript": "å sette. setter. satte. har satt. hadde satt. skal sette. vil sette. vil ha satt. ville sette. ville ha satt. sett. satt. settende. settes. Jeg setter koppen på bordet."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å sette.",
+          "audioFile": "norsk50_sette__cac450efe684.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg setter koppen på bordet.",
+          "audioFile": "norsk50_sette__63bc32232b6a.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å sette.",
+          "audioFile": "norsk50_sette__cac450efe684.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "setter.",
+          "audioFile": "norsk50_sette__983ba7945f16.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "satte.",
+          "audioFile": "norsk50_sette__ef746b9b5c40.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har satt.",
+          "audioFile": "norsk50_sette__c501e8f593fa.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde satt.",
+          "audioFile": "norsk50_sette__cff5ad36ef24.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal sette.",
+          "audioFile": "norsk50_sette__e6b234b12d3d.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil sette.",
+          "audioFile": "norsk50_sette__6a2f0af2f37f.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha satt.",
+          "audioFile": "norsk50_sette__26067040d106.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville sette.",
+          "audioFile": "norsk50_sette__b589dcf888a8.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha satt.",
+          "audioFile": "norsk50_sette__e0c2dc6918c7.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "sett!",
+          "audioFile": "norsk50_sette__bac606f28af6.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "satt.",
+          "audioFile": "norsk50_sette__cb4f75b9a666.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "settende.",
+          "audioFile": "norsk50_sette__111c2d1f5ec1.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "settes.",
+          "audioFile": "norsk50_sette__613a81a84508.mp3"
+        }
+      ]
     },
     {
       "order": 35,
@@ -2415,8 +5873,106 @@
       "exampleEnglish": "I think Norwegian is fun.",
       "note": "Synes expresses a personal impression or opinion. It has active meaning despite -s. Har syntes is the perfect form. The imperative is rare; there is no separate ordinary passive.",
       "variants": "Presens: synes / syns.",
-      "audio": "media/norsk50_synes.mp3",
-      "audioScript": "å synes. synes. syntes. har syntes. hadde syntes. skal synes. vil synes. vil ha syntes. ville synes. ville ha syntes. synes. syntes. Jeg synes at norsk er morsomt."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å synes.",
+          "audioFile": "norsk50_synes__d28802f8b997.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg synes at norsk er morsomt.",
+          "audioFile": "norsk50_synes__bd1b3d2d69bd.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å synes.",
+          "audioFile": "norsk50_synes__d28802f8b997.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "synes.",
+          "audioFile": "norsk50_synes__f98fdb5b6391.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "syntes.",
+          "audioFile": "norsk50_synes__71788850c95d.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har syntes.",
+          "audioFile": "norsk50_synes__9f5fd5e6c964.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde syntes.",
+          "audioFile": "norsk50_synes__182b338e55b0.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal synes.",
+          "audioFile": "norsk50_synes__8af2152776db.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil synes.",
+          "audioFile": "norsk50_synes__0cc6696067d8.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha syntes.",
+          "audioFile": "norsk50_synes__da75eea007e8.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville synes.",
+          "audioFile": "norsk50_synes__8afd9b503e31.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha syntes.",
+          "audioFile": "norsk50_synes__78f720d352d9.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "synes!",
+          "audioFile": "norsk50_synes__029a71f84137.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "syntes.",
+          "audioFile": "norsk50_synes__71788850c95d.mp3"
+        }
+      ]
     },
     {
       "order": 36,
@@ -2485,8 +6041,120 @@
       "exampleNorwegian": "Jeg prøver å snakke norsk hver dag.",
       "exampleEnglish": "I try to speak Norwegian every day.",
       "note": "Prøve å + infinitive means try to do something.",
-      "audio": "media/norsk50_prove.mp3",
-      "audioScript": "å prøve. prøver. prøvde. har prøvd. hadde prøvd. skal prøve. vil prøve. vil ha prøvd. ville prøve. ville ha prøvd. prøv. prøvd. prøvende. prøves. Jeg prøver å snakke norsk hver dag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å prøve.",
+          "audioFile": "norsk50_prove__a739b044a885.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg prøver å snakke norsk hver dag.",
+          "audioFile": "norsk50_prove__53b2145988d1.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å prøve.",
+          "audioFile": "norsk50_prove__a739b044a885.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "prøver.",
+          "audioFile": "norsk50_prove__622c7ebf4458.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "prøvde.",
+          "audioFile": "norsk50_prove__a3bb405a2ed8.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har prøvd.",
+          "audioFile": "norsk50_prove__4a1d8738f6a7.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde prøvd.",
+          "audioFile": "norsk50_prove__700591a02346.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal prøve.",
+          "audioFile": "norsk50_prove__2b30bfd09ec5.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil prøve.",
+          "audioFile": "norsk50_prove__20be4508dad3.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha prøvd.",
+          "audioFile": "norsk50_prove__52132d956a6c.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville prøve.",
+          "audioFile": "norsk50_prove__780e25807690.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha prøvd.",
+          "audioFile": "norsk50_prove__5046d75d73a0.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "prøv!",
+          "audioFile": "norsk50_prove__41c38acba064.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "prøvd.",
+          "audioFile": "norsk50_prove__1c568864a482.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "prøvende.",
+          "audioFile": "norsk50_prove__21f7b44bd480.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "prøves.",
+          "audioFile": "norsk50_prove__d6ef4cc4a41a.mp3"
+        }
+      ]
     },
     {
       "order": 37,
@@ -2612,8 +6280,113 @@
       "exampleNorwegian": "Denne billetten gjelder hele dagen.",
       "exampleEnglish": "This ticket is valid all day.",
       "note": "This card uses gjelde meaning apply or be valid. The homonym meaning castrate has different inflections and is excluded. Gjeldende often means current or applicable. No ordinary imperative is taught for this sense; gjeldes is rare.",
-      "audio": "media/norsk50_gjelde.mp3",
-      "audioScript": "å gjelde. gjelder. gjaldt. har gjeldt. hadde gjeldt. skal gjelde. vil gjelde. vil ha gjeldt. ville gjelde. ville ha gjeldt. gjeldt. gjeldende. gjeldes. Denne billetten gjelder hele dagen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å gjelde.",
+          "audioFile": "norsk50_gjelde__08a3f46117ec.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Denne billetten gjelder hele dagen.",
+          "audioFile": "norsk50_gjelde__26e8e9a2b2ee.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å gjelde.",
+          "audioFile": "norsk50_gjelde__08a3f46117ec.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "gjelder.",
+          "audioFile": "norsk50_gjelde__81bdf5271064.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "gjaldt.",
+          "audioFile": "norsk50_gjelde__f99fe3f6329a.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har gjeldt.",
+          "audioFile": "norsk50_gjelde__d28fabefaa13.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde gjeldt.",
+          "audioFile": "norsk50_gjelde__eb29ed8a73b4.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal gjelde.",
+          "audioFile": "norsk50_gjelde__9a1fa26d0e35.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil gjelde.",
+          "audioFile": "norsk50_gjelde__b656ebe46e73.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha gjeldt.",
+          "audioFile": "norsk50_gjelde__bc2696f06a3f.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville gjelde.",
+          "audioFile": "norsk50_gjelde__87104a1fafb8.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha gjeldt.",
+          "audioFile": "norsk50_gjelde__65248459a4a6.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "gjeldt.",
+          "audioFile": "norsk50_gjelde__e44a538e89d9.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "gjeldende.",
+          "audioFile": "norsk50_gjelde__f8fa625ffd11.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "gjeldes.",
+          "audioFile": "norsk50_gjelde__3e1b1be163cb.mp3"
+        }
+      ]
     },
     {
       "order": 38,
@@ -2674,8 +6447,120 @@
       "exampleEnglish": "I hope you have a nice day.",
       "note": "Håpe på means hope for.",
       "variants": "Preteritum og perfektum partisipp: håpet / håpa.",
-      "audio": "media/norsk50_hape.mp3",
-      "audioScript": "å håpe. håper. håpet. har håpet. hadde håpet. skal håpe. vil håpe. vil ha håpet. ville håpe. ville ha håpet. håp. håpet. håpende. håpes. Jeg håper at du får en fin dag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å håpe.",
+          "audioFile": "norsk50_hape__2fc21c29fff6.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg håper at du får en fin dag.",
+          "audioFile": "norsk50_hape__09d59fd2936e.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å håpe.",
+          "audioFile": "norsk50_hape__2fc21c29fff6.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "håper.",
+          "audioFile": "norsk50_hape__55e6c632dc0e.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "håpet.",
+          "audioFile": "norsk50_hape__03a07d21693e.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har håpet.",
+          "audioFile": "norsk50_hape__139e6022ec91.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde håpet.",
+          "audioFile": "norsk50_hape__7aa433d4711d.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal håpe.",
+          "audioFile": "norsk50_hape__0cd352427cb5.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil håpe.",
+          "audioFile": "norsk50_hape__857bf9f3e033.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha håpet.",
+          "audioFile": "norsk50_hape__1249a9b03076.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville håpe.",
+          "audioFile": "norsk50_hape__aa77fb04dc9e.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha håpet.",
+          "audioFile": "norsk50_hape__5ca833e45841.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "håp!",
+          "audioFile": "norsk50_hape__834410b840e6.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "håpet.",
+          "audioFile": "norsk50_hape__03a07d21693e.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "håpende.",
+          "audioFile": "norsk50_hape__4388d717567e.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "håpes.",
+          "audioFile": "norsk50_hape__e79445d6fdbd.mp3"
+        }
+      ]
     },
     {
       "order": 39,
@@ -2736,8 +6621,120 @@
       "exampleNorwegian": "Jeg kjenner naboen min godt.",
       "exampleEnglish": "I know my neighbour well.",
       "note": "Use kjenne for familiarity with people and places; use vite for facts. Kjenne can also mean physically feel. Kjennende is uncommon.",
-      "audio": "media/norsk50_kjenne.mp3",
-      "audioScript": "å kjenne. kjenner. kjente. har kjent. hadde kjent. skal kjenne. vil kjenne. vil ha kjent. ville kjenne. ville ha kjent. kjenn. kjent. kjennende. kjennes. Jeg kjenner naboen min godt."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å kjenne.",
+          "audioFile": "norsk50_kjenne__d022fa4ffdc9.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg kjenner naboen min godt.",
+          "audioFile": "norsk50_kjenne__ea4c96af9ac6.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å kjenne.",
+          "audioFile": "norsk50_kjenne__d022fa4ffdc9.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "kjenner.",
+          "audioFile": "norsk50_kjenne__de76e1c5a5f5.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "kjente.",
+          "audioFile": "norsk50_kjenne__72bc85ca418c.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har kjent.",
+          "audioFile": "norsk50_kjenne__5c3fe116701c.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde kjent.",
+          "audioFile": "norsk50_kjenne__9145565624d1.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal kjenne.",
+          "audioFile": "norsk50_kjenne__ce602a4ab51b.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil kjenne.",
+          "audioFile": "norsk50_kjenne__7f223bb0de7e.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha kjent.",
+          "audioFile": "norsk50_kjenne__9b4740b5d84b.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville kjenne.",
+          "audioFile": "norsk50_kjenne__adb4f9e2b5fc.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha kjent.",
+          "audioFile": "norsk50_kjenne__12908971abf4.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "kjenn!",
+          "audioFile": "norsk50_kjenne__df14f88a7ef3.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "kjent.",
+          "audioFile": "norsk50_kjenne__dcdd28fd3f5f.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "kjennende.",
+          "audioFile": "norsk50_kjenne__a673e7afd795.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "kjennes.",
+          "audioFile": "norsk50_kjenne__033c4dc505ad.mp3"
+        }
+      ]
     },
     {
       "order": 40,
@@ -2863,8 +6860,113 @@
       "exampleNorwegian": "Jeg klarer å lese denne teksten.",
       "exampleEnglish": "I manage to read this text.",
       "note": "This card uses klare meaning manage: klare å + infinitive. The different sense clear or clarify can have other weak past forms. No ordinary present participle is taught for this sense.",
-      "audio": "media/norsk50_klare.mp3",
-      "audioScript": "å klare. klarer. klarte. har klart. hadde klart. skal klare. vil klare. vil ha klart. ville klare. ville ha klart. klar. klart. klares. Jeg klarer å lese denne teksten."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å klare.",
+          "audioFile": "norsk50_klare__5f219a2d01ae.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg klarer å lese denne teksten.",
+          "audioFile": "norsk50_klare__c5804a8e0bfb.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å klare.",
+          "audioFile": "norsk50_klare__5f219a2d01ae.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "klarer.",
+          "audioFile": "norsk50_klare__4ce624c1c8a0.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "klarte.",
+          "audioFile": "norsk50_klare__1ffb4090f9d1.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har klart.",
+          "audioFile": "norsk50_klare__2348fde2747a.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde klart.",
+          "audioFile": "norsk50_klare__b0ff7a52c39d.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal klare.",
+          "audioFile": "norsk50_klare__292a886eb8b1.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil klare.",
+          "audioFile": "norsk50_klare__afea9206eefc.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha klart.",
+          "audioFile": "norsk50_klare__3c44461341a0.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville klare.",
+          "audioFile": "norsk50_klare__990c18c2e5c6.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha klart.",
+          "audioFile": "norsk50_klare__e9ef2ff156cc.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "klar!",
+          "audioFile": "norsk50_klare__0600f4f37e8f.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "klart.",
+          "audioFile": "norsk50_klare__9d2720d12e7f.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "klares.",
+          "audioFile": "norsk50_klare__39d39a3a2a7d.mp3"
+        }
+      ]
     },
     {
       "order": 41,
@@ -2939,8 +7041,120 @@
       "exampleEnglish": "We speak Norwegian at work.",
       "note": "Vi snakkes! is a common way to say Talk to you later.",
       "variants": "Preteritum og perfektum partisipp: snakket / snakka.",
-      "audio": "media/norsk50_snakke.mp3",
-      "audioScript": "å snakke. snakker. snakket. har snakket. hadde snakket. skal snakke. vil snakke. vil ha snakket. ville snakke. ville ha snakket. snakk. snakket. snakkende. snakkes. Vi snakker norsk på jobb."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å snakke.",
+          "audioFile": "norsk50_snakke__125a7e366675.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Vi snakker norsk på jobb.",
+          "audioFile": "norsk50_snakke__9dba814d3b99.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å snakke.",
+          "audioFile": "norsk50_snakke__125a7e366675.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "snakker.",
+          "audioFile": "norsk50_snakke__fc7530a02410.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "snakket.",
+          "audioFile": "norsk50_snakke__622c5fb1ab02.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har snakket.",
+          "audioFile": "norsk50_snakke__0409d740d2dd.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde snakket.",
+          "audioFile": "norsk50_snakke__a542bff5e815.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal snakke.",
+          "audioFile": "norsk50_snakke__2462bdb4bca6.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil snakke.",
+          "audioFile": "norsk50_snakke__edbdce274a4d.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha snakket.",
+          "audioFile": "norsk50_snakke__6bdcda8dba97.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville snakke.",
+          "audioFile": "norsk50_snakke__30161bd549d9.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha snakket.",
+          "audioFile": "norsk50_snakke__20c2de3d893a.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "snakk!",
+          "audioFile": "norsk50_snakke__98a095ea6e38.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "snakket.",
+          "audioFile": "norsk50_snakke__622c5fb1ab02.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "snakkende.",
+          "audioFile": "norsk50_snakke__76145c24dd4d.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "snakkes.",
+          "audioFile": "norsk50_snakke__a134b0aa521a.mp3"
+        }
+      ]
     },
     {
       "order": 42,
@@ -3010,8 +7224,120 @@
       "exampleNorwegian": "Jeg legger boka på bordet.",
       "exampleEnglish": "I put the book down on the table.",
       "note": "Legge describes placing something down; ligge describes its position. Legge seg means go to bed or lie down. La here is a past form, not the infinitive la (let).",
-      "audio": "media/norsk50_legge.mp3",
-      "audioScript": "å legge. legger. la. har lagt. hadde lagt. skal legge. vil legge. vil ha lagt. ville legge. ville ha lagt. legg. lagt. leggende. legges. Jeg legger boka på bordet."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å legge.",
+          "audioFile": "norsk50_legge__cf6dd6823c63.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg legger boka på bordet.",
+          "audioFile": "norsk50_legge__3fa56f491905.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å legge.",
+          "audioFile": "norsk50_legge__cf6dd6823c63.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "legger.",
+          "audioFile": "norsk50_legge__6be449430f61.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "la.",
+          "audioFile": "norsk50_legge__39dc7f3e0a75.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har lagt.",
+          "audioFile": "norsk50_legge__dc08e8036942.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde lagt.",
+          "audioFile": "norsk50_legge__9ac43c04def0.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal legge.",
+          "audioFile": "norsk50_legge__fa2d4be65ae3.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil legge.",
+          "audioFile": "norsk50_legge__8917fca73f75.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha lagt.",
+          "audioFile": "norsk50_legge__bf6839b7baf9.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville legge.",
+          "audioFile": "norsk50_legge__eec646a45922.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha lagt.",
+          "audioFile": "norsk50_legge__e3fb16a6a68c.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "legg!",
+          "audioFile": "norsk50_legge__521c847e3c80.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "lagt.",
+          "audioFile": "norsk50_legge__3f95841c4e36.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "leggende.",
+          "audioFile": "norsk50_legge__55ce0a2cb6f6.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "legges.",
+          "audioFile": "norsk50_legge__8cdd18ef67a8.mp3"
+        }
+      ]
     },
     {
       "order": 43,
@@ -3080,8 +7406,120 @@
       "exampleNorwegian": "Jeg føler meg bedre i dag.",
       "exampleEnglish": "I feel better today.",
       "note": "Føle seg + adjective describes how someone feels: føler meg bedre.",
-      "audio": "media/norsk50_fole.mp3",
-      "audioScript": "å føle. føler. følte. har følt. hadde følt. skal føle. vil føle. vil ha følt. ville føle. ville ha følt. føl. følt. følende. føles. Jeg føler meg bedre i dag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å føle.",
+          "audioFile": "norsk50_fole__ba1fc2938107.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg føler meg bedre i dag.",
+          "audioFile": "norsk50_fole__4b40fd6c9377.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å føle.",
+          "audioFile": "norsk50_fole__ba1fc2938107.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "føler.",
+          "audioFile": "norsk50_fole__d8a4b9d44db4.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "følte.",
+          "audioFile": "norsk50_fole__388e183b03c9.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har følt.",
+          "audioFile": "norsk50_fole__f8252f30aa9f.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde følt.",
+          "audioFile": "norsk50_fole__5e7525a63d05.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal føle.",
+          "audioFile": "norsk50_fole__c510f52a60cd.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil føle.",
+          "audioFile": "norsk50_fole__bbf9015f7592.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha følt.",
+          "audioFile": "norsk50_fole__96523e4ae3d6.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville føle.",
+          "audioFile": "norsk50_fole__e4813e45ae13.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha følt.",
+          "audioFile": "norsk50_fole__0d749a561d8a.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "føl!",
+          "audioFile": "norsk50_fole__b3d1eaef7a1d.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "følt.",
+          "audioFile": "norsk50_fole__df2c860a8921.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "følende.",
+          "audioFile": "norsk50_fole__14764bb7fd19.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "føles.",
+          "audioFile": "norsk50_fole__cd9fdf600f60.mp3"
+        }
+      ]
     },
     {
       "order": 44,
@@ -3135,8 +7573,120 @@
       "exampleNorwegian": "Nå skjønner jeg hva du mener.",
       "exampleEnglish": "Now I understand what you mean.",
       "note": "Skjønne is a common conversational alternative to forstå. Skjønnende is uncommon.",
-      "audio": "media/norsk50_skjonne.mp3",
-      "audioScript": "å skjønne. skjønner. skjønte. har skjønt. hadde skjønt. skal skjønne. vil skjønne. vil ha skjønt. ville skjønne. ville ha skjønt. skjønn. skjønt. skjønnende. skjønnes. Nå skjønner jeg hva du mener."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å skjønne.",
+          "audioFile": "norsk50_skjonne__8673a7b70e39.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Nå skjønner jeg hva du mener.",
+          "audioFile": "norsk50_skjonne__92455b921f76.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å skjønne.",
+          "audioFile": "norsk50_skjonne__8673a7b70e39.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "skjønner.",
+          "audioFile": "norsk50_skjonne__9f2506a2c0b2.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "skjønte.",
+          "audioFile": "norsk50_skjonne__577b283f8f17.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har skjønt.",
+          "audioFile": "norsk50_skjonne__6bcf9dc12b9b.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde skjønt.",
+          "audioFile": "norsk50_skjonne__a802c58e320e.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal skjønne.",
+          "audioFile": "norsk50_skjonne__454f9d8192cb.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil skjønne.",
+          "audioFile": "norsk50_skjonne__677b10807d36.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha skjønt.",
+          "audioFile": "norsk50_skjonne__3a584d1eed3f.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville skjønne.",
+          "audioFile": "norsk50_skjonne__2a5948635c46.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha skjønt.",
+          "audioFile": "norsk50_skjonne__6c2a9eb7d79f.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "skjønn!",
+          "audioFile": "norsk50_skjonne__cbad74066289.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "skjønt.",
+          "audioFile": "norsk50_skjonne__f9099b215cf3.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "skjønnende.",
+          "audioFile": "norsk50_skjonne__31619973dc9c.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "skjønnes.",
+          "audioFile": "norsk50_skjonne__7b754ed6535a.mp3"
+        }
+      ]
     },
     {
       "order": 45,
@@ -3205,8 +7755,120 @@
       "exampleNorwegian": "Jeg følger deg til stasjonen.",
       "exampleEnglish": "I will accompany you to the station.",
       "note": "Følge can mean follow or accompany. Følgende also means the following. The present tense can describe a future action.",
-      "audio": "media/norsk50_folge.mp3",
-      "audioScript": "å følge. følger. fulgte. har fulgt. hadde fulgt. skal følge. vil følge. vil ha fulgt. ville følge. ville ha fulgt. følg. fulgt. følgende. følges. Jeg følger deg til stasjonen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å følge.",
+          "audioFile": "norsk50_folge__0ed5b561deed.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg følger deg til stasjonen.",
+          "audioFile": "norsk50_folge__57a9b769df85.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å følge.",
+          "audioFile": "norsk50_folge__0ed5b561deed.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "følger.",
+          "audioFile": "norsk50_folge__c3421c32f860.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "fulgte.",
+          "audioFile": "norsk50_folge__98a0970eb0fb.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har fulgt.",
+          "audioFile": "norsk50_folge__c50574d0f8b1.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde fulgt.",
+          "audioFile": "norsk50_folge__09cf3bc0f458.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal følge.",
+          "audioFile": "norsk50_folge__729c9bcee0ed.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil følge.",
+          "audioFile": "norsk50_folge__dab7907caf14.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha fulgt.",
+          "audioFile": "norsk50_folge__849681c13b31.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville følge.",
+          "audioFile": "norsk50_folge__28faaed80d91.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha fulgt.",
+          "audioFile": "norsk50_folge__2f1023dc9010.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "følg!",
+          "audioFile": "norsk50_folge__5fad2f6ae186.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "fulgt.",
+          "audioFile": "norsk50_folge__414a243c98d7.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "følgende.",
+          "audioFile": "norsk50_folge__e072d3bf5685.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "følges.",
+          "audioFile": "norsk50_folge__7c41458a8e77.mp3"
+        }
+      ]
     },
     {
       "order": 46,
@@ -3268,8 +7930,120 @@
       "exampleNorwegian": "Kurset begynner klokka ni.",
       "exampleEnglish": "The course starts at nine o'clock.",
       "note": "Begynne å + infinitive means begin to do something.",
-      "audio": "media/norsk50_begynne.mp3",
-      "audioScript": "å begynne. begynner. begynte. har begynt. hadde begynt. skal begynne. vil begynne. vil ha begynt. ville begynne. ville ha begynt. begynn. begynt. begynnende. begynnes. Kurset begynner klokka ni."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å begynne.",
+          "audioFile": "norsk50_begynne__927d87157a96.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Kurset begynner klokka ni.",
+          "audioFile": "norsk50_begynne__1044c365a562.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å begynne.",
+          "audioFile": "norsk50_begynne__927d87157a96.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "begynner.",
+          "audioFile": "norsk50_begynne__36b4cc621c7c.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "begynte.",
+          "audioFile": "norsk50_begynne__937f16119b4a.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har begynt.",
+          "audioFile": "norsk50_begynne__4c7ec8facde8.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde begynt.",
+          "audioFile": "norsk50_begynne__1ba6377aed40.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal begynne.",
+          "audioFile": "norsk50_begynne__3c4a98a169ce.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil begynne.",
+          "audioFile": "norsk50_begynne__ba55c458eb2d.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha begynt.",
+          "audioFile": "norsk50_begynne__b2bbf746061a.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville begynne.",
+          "audioFile": "norsk50_begynne__e9b7d886a41a.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha begynt.",
+          "audioFile": "norsk50_begynne__9fee5997e29d.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "begynn!",
+          "audioFile": "norsk50_begynne__a279637c406e.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "begynt.",
+          "audioFile": "norsk50_begynne__38fa6467c251.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "begynnende.",
+          "audioFile": "norsk50_begynne__abd5d5058d1f.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "begynnes.",
+          "audioFile": "norsk50_begynne__ffe35e189f57.mp3"
+        }
+      ]
     },
     {
       "order": 47,
@@ -3338,8 +8112,120 @@
       "exampleNorwegian": "Jeg hører musikk fra naboen.",
       "exampleEnglish": "I hear music from the neighbour's place.",
       "note": "Høre på means listen to. Høres can mean sounds, as in det høres bra ut.",
-      "audio": "media/norsk50_hore.mp3",
-      "audioScript": "å høre. hører. hørte. har hørt. hadde hørt. skal høre. vil høre. vil ha hørt. ville høre. ville ha hørt. hør. hørt. hørende. høres. Jeg hører musikk fra naboen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å høre.",
+          "audioFile": "norsk50_hore__8cc53fd4c4b6.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg hører musikk fra naboen.",
+          "audioFile": "norsk50_hore__0ebb76271b2c.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å høre.",
+          "audioFile": "norsk50_hore__8cc53fd4c4b6.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "hører.",
+          "audioFile": "norsk50_hore__ee110a2d13b4.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "hørte.",
+          "audioFile": "norsk50_hore__8f8103177626.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har hørt.",
+          "audioFile": "norsk50_hore__26c688d34192.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde hørt.",
+          "audioFile": "norsk50_hore__328f64f62056.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal høre.",
+          "audioFile": "norsk50_hore__17af47556c78.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil høre.",
+          "audioFile": "norsk50_hore__d1feef9a1ae5.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha hørt.",
+          "audioFile": "norsk50_hore__07815064e9c6.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville høre.",
+          "audioFile": "norsk50_hore__0f9499f05045.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha hørt.",
+          "audioFile": "norsk50_hore__501b7ac12ff1.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "hør!",
+          "audioFile": "norsk50_hore__6d241c3a4aed.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "hørt.",
+          "audioFile": "norsk50_hore__50ef6456d02b.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "hørende.",
+          "audioFile": "norsk50_hore__6ee0d30049bd.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "høres.",
+          "audioFile": "norsk50_hore__815b562b82ff.mp3"
+        }
+      ]
     },
     {
       "order": 48,
@@ -3401,8 +8287,120 @@
       "exampleNorwegian": "Kan du hjelpe meg med leksene?",
       "exampleEnglish": "Can you help me with my homework?",
       "note": "Hjelpe is irregular: hjalp, hjulpet. Hjelpende often means helping or helpful.",
-      "audio": "media/norsk50_hjelpe.mp3",
-      "audioScript": "å hjelpe. hjelper. hjalp. har hjulpet. hadde hjulpet. skal hjelpe. vil hjelpe. vil ha hjulpet. ville hjelpe. ville ha hjulpet. hjelp. hjulpet. hjelpende. hjelpes. Kan du hjelpe meg med leksene?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å hjelpe.",
+          "audioFile": "norsk50_hjelpe__ff1353b7da10.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Kan du hjelpe meg med leksene?",
+          "audioFile": "norsk50_hjelpe__ae22a20fa98a.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å hjelpe.",
+          "audioFile": "norsk50_hjelpe__ff1353b7da10.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "hjelper.",
+          "audioFile": "norsk50_hjelpe__a89367a78654.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "hjalp.",
+          "audioFile": "norsk50_hjelpe__090150574958.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har hjulpet.",
+          "audioFile": "norsk50_hjelpe__1f5b3c189e4b.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde hjulpet.",
+          "audioFile": "norsk50_hjelpe__ccaaa8fc626e.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal hjelpe.",
+          "audioFile": "norsk50_hjelpe__a36fdae2ad65.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil hjelpe.",
+          "audioFile": "norsk50_hjelpe__60775706e4aa.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha hjulpet.",
+          "audioFile": "norsk50_hjelpe__ae1f3693c1fa.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville hjelpe.",
+          "audioFile": "norsk50_hjelpe__9caa8df92be4.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha hjulpet.",
+          "audioFile": "norsk50_hjelpe__183eb41287f8.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "hjelp!",
+          "audioFile": "norsk50_hjelpe__55612193d9c4.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "hjulpet.",
+          "audioFile": "norsk50_hjelpe__bc69f361fa2d.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "hjelpende.",
+          "audioFile": "norsk50_hjelpe__22f7ee9d2eba.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "hjelpes.",
+          "audioFile": "norsk50_hjelpe__7cb80736e28b.mp3"
+        }
+      ]
     },
     {
       "order": 49,
@@ -3471,8 +8469,120 @@
       "exampleNorwegian": "Jeg kjører til jobb i dag.",
       "exampleEnglish": "I am driving to work today.",
       "note": "Kjøre means drive, and can also refer to travelling in a vehicle. Requested addition: this verb is outside the first 50 verbs in the app's frequency order.",
-      "audio": "media/norsk50_kjore.mp3",
-      "audioScript": "å kjøre. kjører. kjørte. har kjørt. hadde kjørt. skal kjøre. vil kjøre. vil ha kjørt. ville kjøre. ville ha kjørt. kjør. kjørt. kjørende. kjøres. Jeg kjører til jobb i dag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å kjøre.",
+          "audioFile": "norsk50_kjore__d993c13de9f5.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Jeg kjører til jobb i dag.",
+          "audioFile": "norsk50_kjore__7637789d307d.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å kjøre.",
+          "audioFile": "norsk50_kjore__d993c13de9f5.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "kjører.",
+          "audioFile": "norsk50_kjore__ec856c65a64e.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "kjørte.",
+          "audioFile": "norsk50_kjore__6afd0e62612d.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har kjørt.",
+          "audioFile": "norsk50_kjore__c947ba044ad1.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde kjørt.",
+          "audioFile": "norsk50_kjore__ce2fdbb83466.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal kjøre.",
+          "audioFile": "norsk50_kjore__b6c984897fbb.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil kjøre.",
+          "audioFile": "norsk50_kjore__117776b61fee.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha kjørt.",
+          "audioFile": "norsk50_kjore__87c6af7a376f.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville kjøre.",
+          "audioFile": "norsk50_kjore__128148547e2d.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha kjørt.",
+          "audioFile": "norsk50_kjore__96217a94e39a.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "kjør!",
+          "audioFile": "norsk50_kjore__6d421abda8e5.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "kjørt.",
+          "audioFile": "norsk50_kjore__dd033489c026.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "kjørende.",
+          "audioFile": "norsk50_kjore__3fca8140b817.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "kjøres.",
+          "audioFile": "norsk50_kjore__6094442df85f.mp3"
+        }
+      ]
     },
     {
       "order": 50,
@@ -3533,8 +8643,120 @@
       "exampleNorwegian": "Det er tillatt å parkere her.",
       "exampleEnglish": "It is allowed to park here.",
       "note": "Tillate = allow; tillatt = allowed. Er tillatt describes being permitted. For a person being allowed to do something, få lov til å is common; see få. Requested addition outside the first 50 verbs in the app's frequency order.",
-      "audio": "media/norsk50_tillate.mp3",
-      "audioScript": "å tillate. tillater. tillot. har tillatt. hadde tillatt. skal tillate. vil tillate. vil ha tillatt. ville tillate. ville ha tillatt. tillat. tillatt. tillatende. tillates. Det er tillatt å parkere her."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "å tillate.",
+          "audioFile": "norsk50_tillate__a67c574e9eda.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Sentence",
+          "script": "Det er tillatt å parkere her.",
+          "audioFile": "norsk50_tillate__1635ef5217f8.mp3"
+        },
+        {
+          "id": "form-1-1",
+          "label": "Infinitiv",
+          "field": "Forms",
+          "script": "å tillate.",
+          "audioFile": "norsk50_tillate__a67c574e9eda.mp3"
+        },
+        {
+          "id": "form-2-1",
+          "label": "Presens",
+          "field": "Forms",
+          "script": "tillater.",
+          "audioFile": "norsk50_tillate__ee16d24c77d4.mp3"
+        },
+        {
+          "id": "form-3-1",
+          "label": "Preteritum",
+          "field": "Forms",
+          "script": "tillot.",
+          "audioFile": "norsk50_tillate__50ca364f1e0e.mp3"
+        },
+        {
+          "id": "form-4-1",
+          "label": "Presens perfektum",
+          "field": "Forms",
+          "script": "har tillatt.",
+          "audioFile": "norsk50_tillate__62536d99487f.mp3"
+        },
+        {
+          "id": "form-5-1",
+          "label": "Preteritum perfektum",
+          "field": "Forms",
+          "script": "hadde tillatt.",
+          "audioFile": "norsk50_tillate__25bc8a510056.mp3"
+        },
+        {
+          "id": "form-6-1",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "skal tillate.",
+          "audioFile": "norsk50_tillate__31d2d7ffe895.mp3"
+        },
+        {
+          "id": "form-6-2",
+          "label": "Futurum",
+          "field": "Forms",
+          "script": "vil tillate.",
+          "audioFile": "norsk50_tillate__8354ff6c9e4b.mp3"
+        },
+        {
+          "id": "form-7-1",
+          "label": "Futurum perfektum",
+          "field": "Forms",
+          "script": "vil ha tillatt.",
+          "audioFile": "norsk50_tillate__ed769a9dc825.mp3"
+        },
+        {
+          "id": "form-8-1",
+          "label": "Kondisjonalis",
+          "field": "Forms",
+          "script": "ville tillate.",
+          "audioFile": "norsk50_tillate__6d34bb540815.mp3"
+        },
+        {
+          "id": "form-9-1",
+          "label": "Kondisjonalis perfektum",
+          "field": "Forms",
+          "script": "ville ha tillatt.",
+          "audioFile": "norsk50_tillate__58c47c0e967d.mp3"
+        },
+        {
+          "id": "form-10-1",
+          "label": "Imperativ",
+          "field": "Forms",
+          "script": "tillat!",
+          "audioFile": "norsk50_tillate__288086028eae.mp3"
+        },
+        {
+          "id": "form-11-1",
+          "label": "Perfektum partisipp",
+          "field": "Forms",
+          "script": "tillatt.",
+          "audioFile": "norsk50_tillate__bb1b36262881.mp3"
+        },
+        {
+          "id": "form-12-1",
+          "label": "Presens partisipp",
+          "field": "Forms",
+          "script": "tillatende.",
+          "audioFile": "norsk50_tillate__10bf49c442f4.mp3"
+        },
+        {
+          "id": "form-13-1",
+          "label": "S-passiv",
+          "field": "Forms",
+          "script": "tillates.",
+          "audioFile": "norsk50_tillate__7f19480a1251.mp3"
+        }
+      ]
     }
   ]
 }

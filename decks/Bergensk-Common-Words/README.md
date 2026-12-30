@@ -39,7 +39,7 @@ The deck includes **faen, helvete, jævlig, jævla, forbanna, satan, dæven, pok
 
 **Audio is synthesized reading support using Piper talesyntese (no_NO). Bergen pronunciation/accent is unverified.** The recordings read the chosen dialect spelling and example, but should not be treated as authentic Bergen pronunciation recordings. This limitation appears on the cards and preview. The linked Utdanning i Bergen/Study Bergen pages provide regional speaker videos for pronunciation reference; no third-party recordings were downloaded or redistributed.
 
-The package embeds 145 MP3 clips (mono, 22.05 kHz, 64 kbps). Each completed clip was decoded and checked for signal, duration, peak/RMS level, and clipping. Human listening was unavailable in the generation session. The exact scripts, file hashes, checks, and durations are recorded in `audio-manifest.json`.
+The package embeds separate MP3 clips for each headword, selected variant/form, and example (mono, 22.05 kHz, 64 kbps). Each completed clip was decoded and checked for signal, duration, peak/RMS level, and clipping. Human listening was unavailable in the generation session. The exact scripts, file hashes, checks, and durations are recorded in `audio-manifest.json`.
 
 Open **Preview.html** in a browser to search by Bergen spelling, English, or Bokmål, flip cards, and listen. Keep the `media/` directory alongside it. Filters cover **Bergen slang**, **swears & oaths**, **short expressions**, **everyday dialect forms**, **traditional words**, and **shared Norwegian words**. Keyboard: Space to flip, left/right arrows to move, `/` to search. The preview does not save study progress.
 
@@ -49,7 +49,7 @@ In Anki's browser, useful searches include `tag:bergen_slang`, `tag:banning`, `t
 
 The `.apkg` contains the cards and audio. `Preview.html` and `media/` provide a searchable offline preview with tag filters. `Study-List.csv` is a plain bilingual list; the TSV contains HTML fields and tags for the custom note type installed by the package.
 
-`cards.json` is the editable, self-contained build input, including all HTML fields, stable note GUIDs, tags, media filenames, and plain-text audio scripts. `deck.json` specifies IDs, fields, and templates; `card.css` specifies styling. The companion structured lexical JSON preserves forms, source evidence, and selection provenance. It is a snapshot for inspection; builds read `cards.json` directly.
+`cards.json` is the editable, self-contained build input, including all HTML fields, stable note GUIDs, tags, per-part media filenames, and exact spoken scripts in `audioSegments`. `deck.json` specifies IDs, fields, and templates; `card.css` specifies styling. The companion structured lexical JSON preserves forms, source evidence, and selection provenance. It is a snapshot for inspection; builds read `cards.json` directly.
 
 See [the repository rebuild instructions](../../README.md#rebuild). To rebuild this deck after installing the root requirements:
 
@@ -57,6 +57,12 @@ See [the repository rebuild instructions](../../README.md#rebuild). To rebuild t
 .venv/bin/python scripts/build_decks.py --deck Bergensk-Common-Words
 ```
 
-The builder reuses the included audio. Add `--generate-audio` to synthesize changed scripts using the pinned Piper voice and an installed FFmpeg encoder. No original app checkout is required. `audio-manifest.json` records scripts, signatures, hashes, and signal checks; `validation.json` records package validation. Deck/model IDs and note GUIDs are stable so subsequent imports can match existing notes.
+The builder reuses the included audio. Add `--generate-audio` to synthesize changed part scripts using the pinned Piper voice and an installed FFmpeg encoder. No original app checkout is required. `audio-manifest.json` records scripts, signatures, hashes, and signal checks; `validation.json` records package validation. Deck/model IDs and note GUIDs are stable so subsequent imports can match existing notes.
 
 See [ATTRIBUTION.md](ATTRIBUTION.md), [SOURCES.md](../../SOURCES.md), and [LICENSE.md](../../LICENSE.md) for source credits, modifications, and redistribution terms.
+
+## Replay one part
+
+Click the play button beside the desired form or example. Each tense, slash-separated alternative, selected spelling variant, and example is an independent spoken part; identical forms may share the same recording. The headword button reads only the headword. Descriptive notes and absent forms have no play button.
+
+Reimport this deck's updated `.apkg` and allow note/note-type updates to apply these controls to an existing import. IDs and field layout are retained. See [update and autoplay instructions](../../README.md#updating-an-existing-import).

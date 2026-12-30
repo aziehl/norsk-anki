@@ -1,6 +1,6 @@
 # Norsk — 500 common Bokmål words
 
-Open **Norsk-500-Common-Words.apkg** in Anki to import **500 notes and 500 Norwegian → English cards**, with **500 embedded Norwegian audio clips**. This is a separate deck from the earlier 50-verb deck, with separate note IDs and media filenames.
+Open **Norsk-500-Common-Words.apkg** in Anki to import **500 notes and 500 Norwegian → English cards**, with **separate replay controls for words, forms, variants, and examples**. This is a separate deck from the earlier 50-verb deck, with separate note IDs and media filenames.
 
 Each front shows a Norwegian word, relevant forms and spelling variants, and **one Norwegian example**. Flip the card for its **English meaning and the example's English translation**. Verbs have their principal forms plus an expandable full learner paradigm; nouns show gender and singular/plural forms; adjectives show relevant agreement and comparison forms. Pronouns include useful subject, object, and possessive forms. Uninflected words are identified as such.
 
@@ -35,7 +35,7 @@ Norwegian uses the same finite verb form for every subject. Compound tense rows 
 
 ## Audio
 
-Audio uses **Piper talesyntese (no_NO)**. Each clip reads the word, selected forms or spelling variants, and the Norwegian example. Longer verb compound constructions and explanatory notes remain printed on the card. Recordings are synthetic speech, encoded as mono MP3 at 22.05 kHz / 64 kbps, and work offline after import. See [voice provenance](../../third_party/VOICE.md).
+Audio uses **Piper talesyntese (no_NO)**. The word, each displayed form/tense, selected spelling variants, and example sentence have separate clips and replay buttons. Explanatory notes remain printed on the card. Recordings are synthetic speech, encoded as mono MP3 at 22.05 kHz / 64 kbps, and work offline after import. See [voice provenance](../../third_party/VOICE.md).
 
 Every MP3 was decoded and checked for duration, non-silent signal, peak level, RMS, and clipping. Human listening was unavailable in the generation session. `audio-manifest.json` records the exact spoken script, checks, duration, and file hash of each clip.
 
@@ -43,7 +43,7 @@ Every MP3 was decoded and checked for duration, non-silent signal, peak level, R
 
 The `.apkg` contains the cards and audio. `Preview.html` and `media/` provide a searchable offline preview with tag filters. `Study-List.csv` is a plain bilingual list; the TSV contains HTML fields and tags for the custom note type installed by the package.
 
-`cards.json` is the editable, self-contained build input, including all HTML fields, stable note GUIDs, tags, media filenames, and plain-text audio scripts. `deck.json` specifies IDs, fields, and templates; `card.css` specifies styling. The companion structured lexical JSON preserves forms, source evidence, and selection provenance. It is a snapshot for inspection; builds read `cards.json` directly.
+`cards.json` is the editable, self-contained build input, including all HTML fields, stable note GUIDs, tags, per-part media filenames, and exact spoken scripts in `audioSegments`. `deck.json` specifies IDs, fields, and templates; `card.css` specifies styling. The companion structured lexical JSON preserves forms, source evidence, and selection provenance. It is a snapshot for inspection; builds read `cards.json` directly.
 
 See [the repository rebuild instructions](../../README.md#rebuild). To rebuild this deck after installing the root requirements:
 
@@ -51,6 +51,12 @@ See [the repository rebuild instructions](../../README.md#rebuild). To rebuild t
 .venv/bin/python scripts/build_decks.py --deck Norsk-500-Common-Words
 ```
 
-The builder reuses the included audio. Add `--generate-audio` to synthesize changed scripts using the pinned Piper voice and an installed FFmpeg encoder. No original app checkout is required. `audio-manifest.json` records scripts, signatures, hashes, and signal checks; `validation.json` records package validation. Deck/model IDs and note GUIDs are stable so subsequent imports can match existing notes.
+The builder reuses the included audio. Add `--generate-audio` to synthesize changed part scripts using the pinned Piper voice and an installed FFmpeg encoder. No original app checkout is required. `audio-manifest.json` records scripts, signatures, hashes, and signal checks; `validation.json` records package validation. Deck/model IDs and note GUIDs are stable so subsequent imports can match existing notes.
 
 See [ATTRIBUTION.md](ATTRIBUTION.md), [SOURCES.md](../../SOURCES.md), and [LICENSE.md](../../LICENSE.md) for source credits, modifications, and redistribution terms.
+
+## Replay one part
+
+Click the play button beside the desired form or example. Each tense, slash-separated alternative, selected spelling variant, and example is an independent spoken part; identical forms may share the same recording. The headword button reads only the headword. Descriptive notes and absent forms have no play button.
+
+Reimport this deck's updated `.apkg` and allow note/note-type updates to apply these controls to an existing import. IDs and field layout are retained. See [update and autoplay instructions](../../README.md#updating-an-existing-import).

@@ -19,6 +19,7 @@ import zipfile
 from pathlib import Path
 
 import genanki
+from split_audio import plain_text, validate_segments
 
 ROOT = Path(__file__).resolve().parents[1]
 DECKS = ROOT / "decks"
@@ -42,9 +43,9 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def audio_signature(card, voice):
-    settings = {"script": card["audioScript"], "voice": voice, "synthesis": SYNTHESIS,
-                "engine": "piper-tts==1.9.3", "encoding": "mp3-mono-22050-64k-v1"}
+def audio_signature(script, voice):
+    settings = {"script": script, "voice": voice, "synthesis": SYNTHESIS,
+                "engine": "piper-tts==1.9.3", "encoding": "mp3-mono-22050-64k-pad100-150-v2"}
     return hashlib.sha256(json.dumps(settings, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
 
 
@@ -84,11 +85,11 @@ def inspect_audio(path, encoder):
             "rmsDbFS": round(20 * math.log10(rms / 32768), 2), "clippedSamples": clipped}
 
 
-def ensure_audio(card, folder, manifest, info, args, voice_holder):
-    name = card["audioFile"]
+def ensure_audio(part, folder, manifest, info, args, voice_holder):
+    name = part["audioFile"]
     require(Path(name).name == name and name.endswith(".mp3"), "Invalid media filename")
     target = folder / "media" / name
-    signature = audio_signature(card, info)
+    signature = audio_signature(part["script"], info)
     previous = manifest.get(name, {})
     valid = (target.exists() and previous.get("signature") == signature
              and previous.get("sha256") == sha256(target))
@@ -101,15 +102,23 @@ def ensure_audio(card, folder, manifest, info, args, voice_holder):
         with tempfile.TemporaryDirectory() as temp:
             raw = Path(temp) / "speech.wav"
             with wave.open(str(raw), "wb") as wav:
-                voice_holder[0].synthesize_wav(card["audioScript"], wav,
+                voice_holder[0].synthesize_wav(part["script"], wav,
                                               syn_config=SynthesisConfig(**SYNTHESIS))
+            # Small margins preserve word attacks/tails on very short isolated forms.
+            with wave.open(str(raw), "rb") as wav:
+                params, frames = wav.getparams(), wav.readframes(wav.getnframes())
+            with wave.open(str(raw), "wb") as wav:
+                wav.setparams(params)
+                wav.writeframes(b"\0" * (int(params.framerate * 0.1) * params.sampwidth * params.nchannels))
+                wav.writeframes(frames)
+                wav.writeframes(b"\0" * (int(params.framerate * 0.15) * params.sampwidth * params.nchannels))
             pending = target.with_suffix(".pending.mp3")
             subprocess.run([args.encoder, "-v", "error", "-y", "-i", str(raw),
                             "-c:a", "libmp3lame", "-b:a", "64k", "-ac", "1", "-ar", "22050",
                             str(pending)], check=True, capture_output=True, timeout=60)
             checks = inspect_audio(pending, args.encoder)
             pending.replace(target)
-        manifest[name] = {"script": card["audioScript"], "signature": signature,
+        manifest[name] = {"script": part["script"], "signature": signature,
                           "voice": info["name"], "modelRevision": info["revision"],
                           "synthesis": SYNTHESIS, **checks}
         write_json(folder / "audio-manifest.json", manifest)
@@ -124,8 +133,9 @@ def render(template, fields):
     for key, value in fields.items():
         result = result.replace("{{" + key + "}}", value)
     require(not re.search(r"\{\{[^}]+\}\}", result), "Unresolved card template field")
-    return re.sub(r"\[sound:([^]]+)\]", lambda m: '<audio controls preload="none" src="media/'
-                  + html.escape(m.group(1), quote=True) + '"></audio>', result)
+    return re.sub(r"\[sound:([^]]+)\]", lambda m: '<button class="audio-replay" type="button" data-audio="'
+                  + html.escape(m.group(1), quote=True)
+                  + '" aria-label="Replay this spoken part">▶</button>', result)
 
 
 def write_preview(folder, schema, cards, css):
@@ -155,11 +165,18 @@ Source credits are on each card and in ATTRIBUTION.md. This preview does not sav
 <script>const cards=__DATA__;
 const search=document.getElementById('search'),tag=document.getElementById('tag'),word=document.getElementById('word'),
 card=document.getElementById('card'),status=document.getElementById('status'),flip=document.getElementById('flip');
-let ids=[],current=0,back=false;
+let ids=[],current=0,back=false,player=null,playingButton=null;
+function stopPlayback(){if(player){player.pause();player.removeAttribute('src');player.load();player=null}
+if(playingButton){playingButton.classList.remove('playing');playingButton.setAttribute('aria-pressed','false');playingButton=null}}
+card.addEventListener('click',e=>{const b=e.target.closest('.audio-replay');if(!b)return;stopPlayback();
+const a=document.createElement('audio');a.src='media/'+b.dataset.audio;a.preload='none';player=a;playingButton=b;
+b.classList.add('playing');b.setAttribute('aria-pressed','true');a.onended=()=>{if(player===a)stopPlayback()};
+a.play().catch(()=>{if(player===a){stopPlayback();status.textContent='Unable to play this clip. Keep media/ next to the preview.'}})});
 for(const name of [...new Set(cards.flatMap(c=>c.tags))].sort()){const o=document.createElement('option');o.value=name;o.textContent=name;tag.append(o)}
-function draw(){for(const a of card.querySelectorAll('audio'))a.pause();
+function draw(){stopPlayback();
 if(!ids.length){card.textContent='No matching cards.';status.textContent='0';return}
 const i=ids[current];word.value=i;card.innerHTML=back?cards[i].back:cards[i].front;
+for(const b of card.querySelectorAll('.audio-replay')){const p=b.closest('.audio-part');if(p)b.setAttribute('aria-label','Replay '+p.dataset.audioLabel)}
 flip.textContent=back?'Show Norwegian':'Show English';status.textContent=(current+1)+' / '+ids.length}
 function apply(){const q=search.value.toLocaleLowerCase('nb');ids=cards.map((c,i)=>({c,i})).filter(({c})=>c.search.includes(q)&&(!tag.value||c.tags.includes(tag.value))).map(({i})=>i);
 word.replaceChildren();for(const i of ids){const o=document.createElement('option');o.value=i;o.textContent=(i+1)+' · '+cards[i].label;word.append(o)}current=0;back=false;draw()}
@@ -187,10 +204,12 @@ def validate_package(path, folder, schema, cards, media):
                         "Incorrect " + table + " count")
             require(db.execute("select count(distinct guid) from notes").fetchone()[0] == len(cards),
                     "Duplicate note GUID")
-            for (fields,) in db.execute("select flds from notes"):
+            expected = {c["guid"]: c for c in cards}
+            for guid, fields in db.execute("select guid, flds from notes"):
                 values = fields.split("\x1f")
                 require(len(values) == len(schema["fields"]), "Field count mismatch")
-                require(len(re.findall(r"\[sound:[^]]+\]", fields)) == 1, "Missing audio reference")
+                references = re.findall(r"\[sound:([^]]+)\]", fields)
+                require(set(references) == set(validate_segments(expected[guid])), "Missing part replay control")
                 for name in re.findall(r"\[sound:([^]]+)\]", fields):
                     require(name in packaged_media.values(), "Missing embedded audio")
         for member, name in packaged_media.items():
@@ -217,7 +236,8 @@ def build(folder, args, voice_holder):
                           templates=schema["templates"], css=css,
                           sort_field_index=schema["sortFieldIndex"])
     deck = genanki.Deck(schema["deckID"], schema["title"], description=schema["description"])
-    media = []
+    media_by_name = {}
+    previous_files = set(manifest)
     for i, card in enumerate(cards, 1):
         require(set(card["fields"]) == set(schema["fields"]), "Source field mismatch")
         required = ["Order", "English", "Translation", "Audio",
@@ -225,14 +245,16 @@ def build(folder, args, voice_holder):
                     "Example" if "Example" in card["fields"] else "Sentence",
                     "Sources" if "Sources" in card["fields"] else "Source"]
         require(all(card["fields"][f].strip() for f in required), "Empty required card field")
-        require(card["fields"]["Audio"] == "[sound:" + card["audioFile"] + "]", "Source audio mismatch")
-        require(bool(card["audioScript"].strip()), "Empty speech script")
-        media.append(ensure_audio(card, folder, manifest, info, args, voice_holder))
+        validate_segments(card)
+        for part in card["audioSegments"]:
+            if part["audioFile"] not in media_by_name:
+                media_by_name[part["audioFile"]] = ensure_audio(part, folder, manifest, info, args, voice_holder)
         deck.add_note(genanki.Note(model=model, fields=[card["fields"][f] for f in schema["fields"]],
                                   guid=card["guid"], tags=card["tags"], due=card["due"]))
         if i % 25 == 0 or i == len(cards):
             print(folder.name + ": " + str(i) + "/" + str(len(cards)), flush=True)
-    write_json(manifest_path, {c["audioFile"]: manifest[c["audioFile"]] for c in cards})
+    media = list(media_by_name.values())
+    write_json(manifest_path, {p.name: manifest[p.name] for p in media})
     package = genanki.Package(deck)
     package.media_files = [str(p) for p in media]
     path = folder / schema["package"]
@@ -253,11 +275,17 @@ def build(folder, args, voice_holder):
     with (folder / "Study-List.csv").open("w", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(["Norwegian", "English", "Example", "Translation"])
-        writer.writerows([[html.unescape(c["fields"].get("Word", c["fields"].get("Lemma"))),
-                           html.unescape(c["fields"]["English"]),
-                           html.unescape(c["fields"].get("Example", c["fields"].get("Sentence"))),
-                           html.unescape(c["fields"]["Translation"])] for c in cards])
+        writer.writerows([[plain_text(c["fields"].get("Word", c["fields"].get("Lemma"))),
+                           plain_text(c["fields"]["English"]),
+                           plain_text(c["fields"].get("Example", c["fields"].get("Sentence"))),
+                           plain_text(c["fields"]["Translation"])] for c in cards])
+    # Retire only recordings known to the previous manifest after a successful build.
+    for name in previous_files - set(media_by_name):
+        require(Path(name).name == name and name.endswith(".mp3"), "Invalid retired media filename")
+        (folder / "media" / name).unlink(missing_ok=True)
     report = {"notes": len(cards), "cards": len(cards), "embeddedAudioFiles": len(media),
+              "spokenParts": sum(len(c["audioSegments"]) for c in cards),
+              "independentPartControls": True, "stableNoteSchema": True,
               "sqliteIntegrity": "ok", "allMediaMatchedByteForByte": True,
               "audioTotalSeconds": round(sum(manifest[p.name]["seconds"] for p in media), 1),
               "packageBytes": path.stat().st_size, "packageSHA256": sha256(path),

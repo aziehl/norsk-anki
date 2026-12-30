@@ -45,3 +45,16 @@ h2 {font-size: 12px; letter-spacing: .1em; text-transform: uppercase;
 @media(max-width: 430px) {.card {padding: 17px 11px;} h1 {font-size: 40px;}
   th, td {padding-left: 11px; padding-right: 11px;} table {font-size: 16px;}
   th {width: 47%;} .example {padding: 12px 14px;}}
+
+/* Independent replay controls for each spoken form and example. */
+.audio-label {font-size:12px;color:#60756b;vertical-align:middle}
+.audio-part {display:inline-flex;align-items:center;vertical-align:middle;margin:0 .12em}
+.form-variant {display:inline-flex;align-items:center;gap:.15em;flex-wrap:wrap;max-width:100%}
+.audio-part .replay-button {margin:0;vertical-align:middle}
+.audio-part .replay-button svg {width:27px;height:27px}
+button.audio-replay {display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;
+ padding:0;border:1px solid #8aa18e;border-radius:50%;background:#e6ece3;color:#2d5840;
+ font-size:12px;cursor:pointer;flex-shrink:0;vertical-align:middle}
+button.audio-replay:hover,button.audio-replay.playing {background:#cbdcc9}
+button.audio-replay:focus-visible {outline:2px solid #537c60;outline-offset:2px}
+.nightMode button.audio-replay,.night_mode button.audio-replay {background:#273c30;color:#d4e2cf;border-color:#7e9c81}

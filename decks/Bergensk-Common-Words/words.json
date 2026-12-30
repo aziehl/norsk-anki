@@ -86,8 +86,29 @@
       ],
       "pos": "dialect",
       "order": 1,
-      "audio": "media/bergensk_eg_d8c59e.mp3",
-      "audioScript": "eg. Eg bor i Bergen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "eg.",
+          "audioFile": "bergensk_eg_d8c59e__ec51d50f6d69.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg bor i Bergen.",
+          "audioFile": "bergensk_eg_d8c59e__42deeb7bca86.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "e.",
+          "audioFile": "bergensk_eg_d8c59e__4b237bf5b4c1.mp3"
+        }
+      ]
     },
     {
       "lemma": "ka",
@@ -114,8 +135,22 @@
       ],
       "pos": "dialect",
       "order": 2,
-      "audio": "media/bergensk_ka_3ebb1c.mp3",
-      "audioScript": "ka. Ka vil du ha te middag?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "ka.",
+          "audioFile": "bergensk_ka_3ebb1c__dee51d74cd1a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Ka vil du ha te middag?",
+          "audioFile": "bergensk_ka_3ebb1c__d5b9f04f4118.mp3"
+        }
+      ]
     },
     {
       "lemma": "kor",
@@ -142,8 +177,22 @@
       ],
       "pos": "dialect",
       "order": 3,
-      "audio": "media/bergensk_kor_6c7031.mp3",
-      "audioScript": "kor. Kor ligger den nye butikken?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kor.",
+          "audioFile": "bergensk_kor_6c7031__b0e681318e56.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Kor ligger den nye butikken?",
+          "audioFile": "bergensk_kor_6c7031__f5816a3c9c0f.mp3"
+        }
+      ]
     },
     {
       "lemma": "kordan",
@@ -173,8 +222,29 @@
       ],
       "pos": "dialect",
       "order": 4,
-      "audio": "media/bergensk_kordan_e84926.mp3",
-      "audioScript": "kordan. Kordan kommer eg meg te sentrum?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kordan.",
+          "audioFile": "bergensk_kordan_e84926__bb6b38b9200f.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Kordan kommer eg meg te sentrum?",
+          "audioFile": "bergensk_kordan_e84926__1192298b4b34.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kossen.",
+          "audioFile": "bergensk_kordan_e84926__4bc55351930b.mp3"
+        }
+      ]
     },
     {
       "lemma": "koffer",
@@ -205,8 +275,36 @@
       ],
       "pos": "dialect",
       "order": 5,
-      "audio": "media/bergensk_koffer_8b538c.mp3",
-      "audioScript": "koffer. Koffer går bussen så tidlig?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "koffer.",
+          "audioFile": "bergensk_koffer_8b538c__b85bf0782ca5.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Koffer går bussen så tidlig?",
+          "audioFile": "bergensk_koffer_8b538c__1a48cecec739.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "koffor.",
+          "audioFile": "bergensk_koffer_8b538c__35ae6faee5b7.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "koffår.",
+          "audioFile": "bergensk_koffer_8b538c__1b22db840a41.mp3"
+        }
+      ]
     },
     {
       "lemma": "kem",
@@ -235,8 +333,29 @@
       ],
       "pos": "dialect",
       "order": 6,
-      "audio": "media/bergensk_kem_208015.mp3",
-      "audioScript": "kem. Kem e det som banker på?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kem.",
+          "audioFile": "bergensk_kem_208015__92192e5b2fb1.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Kem e det som banker på?",
+          "audioFile": "bergensk_kem_208015__f24d77bd3d16.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kæm.",
+          "audioFile": "bergensk_kem_208015__5041e36e2447.mp3"
+        }
+      ]
     },
     {
       "lemma": "kalla",
@@ -266,8 +385,29 @@
       ],
       "pos": "dialect",
       "order": 7,
-      "audio": "media/bergensk_kalla_2e3b8c.mp3",
-      "audioScript": "kalla. Kalla bil har du kjøpt?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kalla.",
+          "audioFile": "bergensk_kalla_2e3b8c__b94583ccb1ec.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Kalla bil har du kjøpt?",
+          "audioFile": "bergensk_kalla_2e3b8c__6a84bb381c2d.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kass.",
+          "audioFile": "bergensk_kalla_2e3b8c__2c72d3cd0e0e.mp3"
+        }
+      ]
     },
     {
       "lemma": "hon",
@@ -297,8 +437,29 @@
       ],
       "pos": "dialect",
       "order": 8,
-      "audio": "media/bergensk_hon_0c11c4.mp3",
-      "audioScript": "hon. Hon venter på oss utenfor."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "hon.",
+          "audioFile": "bergensk_hon_0c11c4__7db4000a9a5f.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Hon venter på oss utenfor.",
+          "audioFile": "bergensk_hon_0c11c4__9422e5722d3e.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "honn.",
+          "audioFile": "bergensk_hon_0c11c4__791588822827.mp3"
+        }
+      ]
     },
     {
       "lemma": "dokkar",
@@ -329,8 +490,36 @@
       ],
       "pos": "dialect",
       "order": 9,
-      "audio": "media/bergensk_dokkar_ee93e9.mp3",
-      "audioScript": "dokkar. Skal dokkar være med på tur?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "dokkar.",
+          "audioFile": "bergensk_dokkar_ee93e9__4327465c1bc1.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Skal dokkar være med på tur?",
+          "audioFile": "bergensk_dokkar_ee93e9__4b12c65b22e8.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "dokker.",
+          "audioFile": "bergensk_dokkar_ee93e9__3d438a52ca31.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "dåkkar.",
+          "audioFile": "bergensk_dokkar_ee93e9__61b5dc658f2d.mp3"
+        }
+      ]
     },
     {
       "lemma": "hannes",
@@ -360,8 +549,29 @@
       ],
       "pos": "dialect",
       "order": 10,
-      "audio": "media/bergensk_hannes_6f4560.mp3",
-      "audioScript": "hannes. Eg har lånt sykkelen hannes."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "hannes.",
+          "audioFile": "bergensk_hannes_6f4560__0d9d1d1adf96.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg har lånt sykkelen hannes.",
+          "audioFile": "bergensk_hannes_6f4560__d1b73f8fba10.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "hannæs.",
+          "audioFile": "bergensk_hannes_6f4560__d3987f745e0b.mp3"
+        }
+      ]
     },
     {
       "lemma": "honnes",
@@ -391,8 +601,29 @@
       ],
       "pos": "dialect",
       "order": 11,
-      "audio": "media/bergensk_honnes_8bdd42.mp3",
-      "audioScript": "honnes. Jakken honnes henger ved døren."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "honnes.",
+          "audioFile": "bergensk_honnes_8bdd42__f4a80bb17d26.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Jakken honnes henger ved døren.",
+          "audioFile": "bergensk_honnes_8bdd42__4297257f000f.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "honnæs.",
+          "audioFile": "bergensk_honnes_8bdd42__52b20166086e.mp3"
+        }
+      ]
     },
     {
       "lemma": "dies",
@@ -422,8 +653,29 @@
       ],
       "pos": "dialect",
       "order": 12,
-      "audio": "media/bergensk_dies_fff9f2.mp3",
-      "audioScript": "dies. Det e bilen dies som står der."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "dies.",
+          "audioFile": "bergensk_dies_fff9f2__ddeb034b93f8.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det e bilen dies som står der.",
+          "audioFile": "bergensk_dies_fff9f2__8ee4963562f4.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "diæs.",
+          "audioFile": "bergensk_dies_fff9f2__6b6b15a5e1ee.mp3"
+        }
+      ]
     },
     {
       "lemma": "nokke",
@@ -453,8 +705,29 @@
       ],
       "pos": "dialect",
       "order": 13,
-      "audio": "media/bergensk_nokke_c913e4.mp3",
-      "audioScript": "nokke. Vil du ha nokke å drikke?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "nokke.",
+          "audioFile": "bergensk_nokke_c913e4__d04bafa4d1df.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Vil du ha nokke å drikke?",
+          "audioFile": "bergensk_nokke_c913e4__443208635c54.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "nåkke.",
+          "audioFile": "bergensk_nokke_c913e4__dbe15bab9839.mp3"
+        }
+      ]
     },
     {
       "lemma": "nokken",
@@ -484,8 +757,29 @@
       ],
       "pos": "dialect",
       "order": 14,
-      "audio": "media/bergensk_nokken_fce944.mp3",
-      "audioScript": "nokken. E det nokken som vil bli med?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "nokken.",
+          "audioFile": "bergensk_nokken_fce944__a758f287cced.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "E det nokken som vil bli med?",
+          "audioFile": "bergensk_nokken_fce944__d3e865c20f6f.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "nåkken.",
+          "audioFile": "bergensk_nokken_fce944__78a392e8f8ec.mp3"
+        }
+      ]
     },
     {
       "lemma": "ikkje",
@@ -517,8 +811,43 @@
       ],
       "pos": "dialect",
       "order": 15,
-      "audio": "media/bergensk_ikkje_62292b.mp3",
-      "audioScript": "ikkje. Eg finner ikkje nøklene mine."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "ikkje.",
+          "audioFile": "bergensk_ikkje_62292b__209d594f9aea.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg finner ikkje nøklene mine.",
+          "audioFile": "bergensk_ikkje_62292b__534164daec16.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "isje.",
+          "audioFile": "bergensk_ikkje_62292b__c7c57390e072.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "issje.",
+          "audioFile": "bergensk_ikkje_62292b__07446bc619f0.mp3"
+        },
+        {
+          "id": "variants-3-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "ikke.",
+          "audioFile": "bergensk_ikkje_62292b__01603b84e3e0.mp3"
+        }
+      ]
     },
     {
       "lemma": "e",
@@ -548,8 +877,29 @@
       ],
       "pos": "dialect",
       "order": 16,
-      "audio": "media/bergensk_e_3f79bb.mp3",
-      "audioScript": "e. Eg e klar te å gå."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "e.",
+          "audioFile": "bergensk_e_3f79bb__4b237bf5b4c1.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg e klar te å gå.",
+          "audioFile": "bergensk_e_3f79bb__c92e19576cc0.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "e'.",
+          "audioFile": "bergensk_e_3f79bb__8c8682fdf2f2.mp3"
+        }
+      ]
     },
     {
       "lemma": "va",
@@ -578,8 +928,29 @@
       ],
       "pos": "dialect",
       "order": 17,
-      "audio": "media/bergensk_va_198dea.mp3",
-      "audioScript": "va. Det va fint vær i går."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "va.",
+          "audioFile": "bergensk_va_198dea__f0463cd877bc.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det va fint vær i går.",
+          "audioFile": "bergensk_va_198dea__8384286372b7.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "va'.",
+          "audioFile": "bergensk_va_198dea__cf88a1d008d5.mp3"
+        }
+      ]
     },
     {
       "lemma": "ska",
@@ -608,8 +979,29 @@
       ],
       "pos": "dialect",
       "order": 18,
-      "audio": "media/bergensk_ska_15d3a5.mp3",
-      "audioScript": "ska. Vi ska møtes ved stasjonen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "ska.",
+          "audioFile": "bergensk_ska_15d3a5__c95c335dde6b.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Vi ska møtes ved stasjonen.",
+          "audioFile": "bergensk_ska_15d3a5__5cec4b017014.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "ska'.",
+          "audioFile": "bergensk_ska_15d3a5__44fb23b1cf98.mp3"
+        }
+      ]
     },
     {
       "lemma": "te",
@@ -636,8 +1028,22 @@
       ],
       "pos": "dialect",
       "order": 19,
-      "audio": "media/bergensk_te_2d6c9a.mp3",
-      "audioScript": "te. Eg går te butikken no."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "te.",
+          "audioFile": "bergensk_te_2d6c9a__c8514b7ce92b.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg går te butikken no.",
+          "audioFile": "bergensk_te_2d6c9a__e0810cfba814.mp3"
+        }
+      ]
     },
     {
       "lemma": "no",
@@ -663,8 +1069,22 @@
       ],
       "pos": "dialect",
       "order": 20,
-      "audio": "media/bergensk_no_939029.mp3",
-      "audioScript": "no. No må vi finne bussen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "no.",
+          "audioFile": "bergensk_no_939029__3b20ece829b0.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "No må vi finne bussen.",
+          "audioFile": "bergensk_no_939029__b1cf1cf12f91.mp3"
+        }
+      ]
     },
     {
       "lemma": "då",
@@ -690,8 +1110,22 @@
       ],
       "pos": "dialect",
       "order": 21,
-      "audio": "media/bergensk_da_8dd8ce.mp3",
-      "audioScript": "då. Då eg kom, va alle klare."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "då.",
+          "audioFile": "bergensk_da_8dd8ce__7d7165ff3ce2.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Då eg kom, va alle klare.",
+          "audioFile": "bergensk_da_8dd8ce__3b8186194f2b.mp3"
+        }
+      ]
     },
     {
       "lemma": "heme",
@@ -722,8 +1156,29 @@
       ],
       "pos": "dialect",
       "order": 22,
-      "audio": "media/bergensk_heme_a83310.mp3",
-      "audioScript": "heme. Eg blir heme i kveld."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "heme.",
+          "audioFile": "bergensk_heme_a83310__36d92ed0365a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg blir heme i kveld.",
+          "audioFile": "bergensk_heme_a83310__10c901ba3432.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "hemme.",
+          "audioFile": "bergensk_heme_a83310__01a7dbfa2a9f.mp3"
+        }
+      ]
     },
     {
       "lemma": "ner",
@@ -749,8 +1204,22 @@
       ],
       "pos": "dialect",
       "order": 23,
-      "audio": "media/bergensk_ner_c8e676.mp3",
-      "audioScript": "ner. Vi går ner te sjøen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "ner.",
+          "audioFile": "bergensk_ner_c8e676__abed8bbd7bb0.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Vi går ner te sjøen.",
+          "audioFile": "bergensk_ner_c8e676__b2c64b0a2402.mp3"
+        }
+      ]
     },
     {
       "lemma": "vekke",
@@ -779,8 +1248,29 @@
       ],
       "pos": "dialect",
       "order": 24,
-      "audio": "media/bergensk_vekke_4fb2d1.mp3",
-      "audioScript": "vekke. Nøklene mine e helt vekke."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "vekke.",
+          "audioFile": "bergensk_vekke_4fb2d1__501ae5ef80b6.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Nøklene mine e helt vekke.",
+          "audioFile": "bergensk_vekke_4fb2d1__39b230131d87.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "vekk.",
+          "audioFile": "bergensk_vekke_4fb2d1__bfe483724e11.mp3"
+        }
+      ]
     },
     {
       "lemma": "åsså",
@@ -806,8 +1296,22 @@
       ],
       "pos": "dialect",
       "order": 25,
-      "audio": "media/bergensk_assa_f4244f.mp3",
-      "audioScript": "åsså. Eg vil åsså være med."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "åsså.",
+          "audioFile": "bergensk_assa_f4244f__282abe3aa25e.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg vil åsså være med.",
+          "audioFile": "bergensk_assa_f4244f__f8dd3e8fcba2.mp3"
+        }
+      ]
     },
     {
       "lemma": "vi'kje",
@@ -836,8 +1340,29 @@
       ],
       "pos": "dialect",
       "order": 26,
-      "audio": "media/bergensk_vi_kje_d13c6a.mp3",
-      "audioScript": "vi'kje. Eg vi'kje gå ut i regnet."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "vi'kje.",
+          "audioFile": "bergensk_vi_kje_d13c6a__56f4e0f76ff0.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg vi'kje gå ut i regnet.",
+          "audioFile": "bergensk_vi_kje_d13c6a__68439b8e6a4d.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "vikkje.",
+          "audioFile": "bergensk_vi_kje_d13c6a__fee36163d535.mp3"
+        }
+      ]
     },
     {
       "lemma": "va'kje",
@@ -866,8 +1391,29 @@
       ],
       "pos": "dialect",
       "order": 27,
-      "audio": "media/bergensk_va_kje_27c986.mp3",
-      "audioScript": "va'kje. Det va'kje meningen å komme seint."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "va'kje.",
+          "audioFile": "bergensk_va_kje_27c986__7d42ae95c93c.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det va'kje meningen å komme seint.",
+          "audioFile": "bergensk_va_kje_27c986__73aa0e3c73e3.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "vakkje.",
+          "audioFile": "bergensk_va_kje_27c986__50d8cca78f02.mp3"
+        }
+      ]
     },
     {
       "lemma": "ha'kje",
@@ -896,8 +1442,29 @@
       ],
       "pos": "dialect",
       "order": 28,
-      "audio": "media/bergensk_ha_kje_0c02f7.mp3",
-      "audioScript": "ha'kje. Eg ha'kje med meg paraplyen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "ha'kje.",
+          "audioFile": "bergensk_ha_kje_0c02f7__d83ec912c257.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg ha'kje med meg paraplyen.",
+          "audioFile": "bergensk_ha_kje_0c02f7__4ef2f3eb0874.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "hakkje.",
+          "audioFile": "bergensk_ha_kje_0c02f7__4e94da2f8dac.mp3"
+        }
+      ]
     },
     {
       "lemma": "gid'kje",
@@ -926,8 +1493,29 @@
       ],
       "pos": "dialect",
       "order": 29,
-      "audio": "media/bergensk_gid_kje_090fdd.mp3",
-      "audioScript": "gid'kje. Eg gid'kje å vente lenger."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "gid'kje.",
+          "audioFile": "bergensk_gid_kje_090fdd__59976fb9764f.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg gid'kje å vente lenger.",
+          "audioFile": "bergensk_gid_kje_090fdd__35bdc00c4106.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "gidkje.",
+          "audioFile": "bergensk_gid_kje_090fdd__4c74a9c0a674.mp3"
+        }
+      ]
     },
     {
       "lemma": "tjommi",
@@ -960,8 +1548,43 @@
       ],
       "pos": "dialect",
       "order": 30,
-      "audio": "media/bergensk_tjommi_360a27.mp3",
-      "audioScript": "tjommi. Tjommien min bor rett borti gaten."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "tjommi.",
+          "audioFile": "bergensk_tjommi_360a27__10c97f3e74fc.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Tjommien min bor rett borti gaten.",
+          "audioFile": "bergensk_tjommi_360a27__650f70c727df.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kjommi.",
+          "audioFile": "bergensk_tjommi_360a27__1c4799bcf40c.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "tjommien.",
+          "audioFile": "bergensk_tjommi_360a27__52dc9d421acc.mp3"
+        },
+        {
+          "id": "variants-3-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "tjommier.",
+          "audioFile": "bergensk_tjommi_360a27__124fa0673cc0.mp3"
+        }
+      ]
     },
     {
       "lemma": "hallaien",
@@ -992,8 +1615,29 @@
       ],
       "pos": "dialect",
       "order": 31,
-      "audio": "media/bergensk_hallaien_54e9ac.mp3",
-      "audioScript": "hallaien. Hallaien, lenge siden eg har sett deg!"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "hallaien.",
+          "audioFile": "bergensk_hallaien_54e9ac__4ee32a41ff65.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Hallaien, lenge siden eg har sett deg!",
+          "audioFile": "bergensk_hallaien_54e9ac__fc05667b434d.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "hallaisen.",
+          "audioFile": "bergensk_hallaien_54e9ac__6ee22a3b254d.mp3"
+        }
+      ]
     },
     {
       "lemma": "boss",
@@ -1024,8 +1668,29 @@
       ],
       "pos": "dialect",
       "order": 32,
-      "audio": "media/bergensk_boss_a5e7c0.mp3",
-      "audioScript": "boss. Kan du ta med bosset ut?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "boss.",
+          "audioFile": "bergensk_boss_a5e7c0__adb646261d88.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Kan du ta med bosset ut?",
+          "audioFile": "bergensk_boss_a5e7c0__5a5d37362711.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "bosset.",
+          "audioFile": "bergensk_boss_a5e7c0__a23c35227de6.mp3"
+        }
+      ]
     },
     {
       "lemma": "bekkalokk",
@@ -1055,8 +1720,29 @@
       ],
       "pos": "dialect",
       "order": 33,
-      "audio": "media/bergensk_bekkalokk_3b2581.mp3",
-      "audioScript": "bekkalokk. Det ligger et bekkalokk midt i veien."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "bekkalokk.",
+          "audioFile": "bergensk_bekkalokk_3b2581__eee941a50985.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det ligger et bekkalokk midt i veien.",
+          "audioFile": "bergensk_bekkalokk_3b2581__3ad20e19d15c.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "bekkalok.",
+          "audioFile": "bergensk_bekkalokk_3b2581__6b4b9a436ebf.mp3"
+        }
+      ]
     },
     {
       "lemma": "smau",
@@ -1086,8 +1772,29 @@
       ],
       "pos": "dialect",
       "order": 34,
-      "audio": "media/bergensk_smau_5540d2.mp3",
-      "audioScript": "smau. Vi gikk gjennom et smau bak husene."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "smau.",
+          "audioFile": "bergensk_smau_5540d2__fcf63cd4a37d.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Vi gikk gjennom et smau bak husene.",
+          "audioFile": "bergensk_smau_5540d2__f5b416f24905.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "smauet.",
+          "audioFile": "bergensk_smau_5540d2__315e08d98f76.mp3"
+        }
+      ]
     },
     {
       "lemma": "disse",
@@ -1117,8 +1824,29 @@
       ],
       "pos": "dialect",
       "order": 35,
-      "audio": "media/bergensk_disse_26fecb.mp3",
-      "audioScript": "disse. Barnet sitter på en disse i parken."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "disse.",
+          "audioFile": "bergensk_disse_26fecb__93b579f49d22.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Barnet sitter på en disse i parken.",
+          "audioFile": "bergensk_disse_26fecb__6c04f1a87e63.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "dissen.",
+          "audioFile": "bergensk_disse_26fecb__049d54abd94c.mp3"
+        }
+      ]
     },
     {
       "lemma": "undikk",
@@ -1148,8 +1876,29 @@
       ],
       "pos": "dialect",
       "order": 36,
-      "audio": "media/bergensk_undikk_114598.mp3",
-      "audioScript": "undikk. Eg må pakke en ren undikk."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "undikk.",
+          "audioFile": "bergensk_undikk_114598__11af11b278cd.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg må pakke en ren undikk.",
+          "audioFile": "bergensk_undikk_114598__eec054225938.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "undikken.",
+          "audioFile": "bergensk_undikk_114598__12a7a0f473d1.mp3"
+        }
+      ]
     },
     {
       "lemma": "labber",
@@ -1176,8 +1925,22 @@
       ],
       "pos": "dialect",
       "order": 37,
-      "audio": "media/bergensk_labber_6dd349.mp3",
-      "audioScript": "labber. Eg trenger tørre labber etter turen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "labber.",
+          "audioFile": "bergensk_labber_6dd349__9d518c657a5a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg trenger tørre labber etter turen.",
+          "audioFile": "bergensk_labber_6dd349__cb243aa51a1a.mp3"
+        }
+      ]
     },
     {
       "lemma": "kjik",
@@ -1208,8 +1971,36 @@
       ],
       "pos": "dialect",
       "order": 38,
-      "audio": "media/bergensk_kjik_b56f88.mp3",
-      "audioScript": "kjik. Hon kommer sammen med kjiket sitt."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kjik.",
+          "audioFile": "bergensk_kjik_b56f88__e879fe38c1dc.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Hon kommer sammen med kjiket sitt.",
+          "audioFile": "bergensk_kjik_b56f88__89c13f40fb83.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kjiik.",
+          "audioFile": "bergensk_kjik_b56f88__dcdb1bb9adfb.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kjiket.",
+          "audioFile": "bergensk_kjik_b56f88__62ed9a69595c.mp3"
+        }
+      ]
     },
     {
       "lemma": "kjuagutt",
@@ -1239,8 +2030,29 @@
       ],
       "pos": "dialect",
       "order": 39,
-      "audio": "media/bergensk_kjuagutt_de5482.mp3",
-      "audioScript": "kjuagutt. Han va en ekte kjuagutt som liten."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kjuagutt.",
+          "audioFile": "bergensk_kjuagutt_de5482__19c634c982a0.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Han va en ekte kjuagutt som liten.",
+          "audioFile": "bergensk_kjuagutt_de5482__929ca271ced3.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kjuagutten.",
+          "audioFile": "bergensk_kjuagutt_de5482__8c02af97269b.mp3"
+        }
+      ]
     },
     {
       "lemma": "madammen",
@@ -1267,8 +2079,22 @@
       ],
       "pos": "dialect",
       "order": 40,
-      "audio": "media/bergensk_madammen_c6ebe6.mp3",
-      "audioScript": "madammen. Eg må høre med madammen først."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "madammen.",
+          "audioFile": "bergensk_madammen_c6ebe6__f4e56d8a3788.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg må høre med madammen først.",
+          "audioFile": "bergensk_madammen_c6ebe6__fdacd2ee88b8.mp3"
+        }
+      ]
     },
     {
       "lemma": "naien",
@@ -1295,8 +2121,22 @@
       ],
       "pos": "dialect",
       "order": 41,
-      "audio": "media/bergensk_naien_23e375.mp3",
-      "audioScript": "naien. Eg fryser på naien i vinden."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "naien.",
+          "audioFile": "bergensk_naien_23e375__45b31a53e23f.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg fryser på naien i vinden.",
+          "audioFile": "bergensk_naien_23e375__93abd4efbb31.mp3"
+        }
+      ]
     },
     {
       "lemma": "bennaren",
@@ -1323,8 +2163,22 @@
       ],
       "pos": "dialect",
       "order": 42,
-      "audio": "media/bergensk_bennaren_4cfea7.mp3",
-      "audioScript": "bennaren. Vi stopper på bennaren før vi drar."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "bennaren.",
+          "audioFile": "bergensk_bennaren_4cfea7__12bf6ac27e36.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Vi stopper på bennaren før vi drar.",
+          "audioFile": "bergensk_bennaren_4cfea7__c1907975d697.mp3"
+        }
+      ]
     },
     {
       "lemma": "buddaren",
@@ -1351,8 +2205,22 @@
       ],
       "pos": "dialect",
       "order": 43,
-      "audio": "media/bergensk_buddaren_aad16a.mp3",
-      "audioScript": "buddaren. Eg stikker innom buddaren på veien."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "buddaren.",
+          "audioFile": "bergensk_buddaren_aad16a__9556e3cc5976.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg stikker innom buddaren på veien.",
+          "audioFile": "bergensk_buddaren_aad16a__e3c810244a90.mp3"
+        }
+      ]
     },
     {
       "lemma": "snop",
@@ -1380,8 +2248,22 @@
       ],
       "pos": "dialect",
       "order": 44,
-      "audio": "media/bergensk_snop_2e7d26.mp3",
-      "audioScript": "snop. Vi kjøper litt snop te helgen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "snop.",
+          "audioFile": "bergensk_snop_2e7d26__907623d3fdfe.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Vi kjøper litt snop te helgen.",
+          "audioFile": "bergensk_snop_2e7d26__129312af2877.mp3"
+        }
+      ]
     },
     {
       "lemma": "blautis",
@@ -1408,8 +2290,22 @@
       ],
       "pos": "dialect",
       "order": 45,
-      "audio": "media/bergensk_blautis_8561ce.mp3",
-      "audioScript": "blautis. Det blir blautis i gebursdagen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "blautis.",
+          "audioFile": "bergensk_blautis_8561ce__c5e47ae5f66f.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det blir blautis i gebursdagen.",
+          "audioFile": "bergensk_blautis_8561ce__c3d3bd406d72.mp3"
+        }
+      ]
     },
     {
       "lemma": "tebrød",
@@ -1436,8 +2332,22 @@
       ],
       "pos": "dialect",
       "order": 46,
-      "audio": "media/bergensk_tebrod_87b818.mp3",
-      "audioScript": "tebrød. Eg tar et tebrød te kaffien."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "tebrød.",
+          "audioFile": "bergensk_tebrod_87b818__719f395bdef9.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg tar et tebrød te kaffien.",
+          "audioFile": "bergensk_tebrod_87b818__f6e42128e913.mp3"
+        }
+      ]
     },
     {
       "lemma": "sos",
@@ -1464,8 +2374,22 @@
       ],
       "pos": "dialect",
       "order": 47,
-      "audio": "media/bergensk_sos_c09461.mp3",
-      "audioScript": "sos. Vil du ha mer sos på maten?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "sos.",
+          "audioFile": "bergensk_sos_c09461__2039469503da.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Vil du ha mer sos på maten?",
+          "audioFile": "bergensk_sos_c09461__6511766b275f.mp3"
+        }
+      ]
     },
     {
       "lemma": "myggel",
@@ -1492,8 +2416,22 @@
       ],
       "pos": "dialect",
       "order": 48,
-      "audio": "media/bergensk_myggel_93796e.mp3",
-      "audioScript": "myggel. Det e myggel på det gamle brødet."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "myggel.",
+          "audioFile": "bergensk_myggel_93796e__54ab4169b604.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det e myggel på det gamle brødet.",
+          "audioFile": "bergensk_myggel_93796e__0a5a7cf07111.mp3"
+        }
+      ]
     },
     {
       "lemma": "nøyel",
@@ -1523,8 +2461,29 @@
       ],
       "pos": "dialect",
       "order": 49,
-      "audio": "media/bergensk_noyel_0d23fb.mp3",
-      "audioScript": "nøyel. Eg trenger en nøyel te døren."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "nøyel.",
+          "audioFile": "bergensk_noyel_0d23fb__4d712cc29cd4.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg trenger en nøyel te døren.",
+          "audioFile": "bergensk_noyel_0d23fb__d6dc19feb7b8.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "nøylar.",
+          "audioFile": "bergensk_noyel_0d23fb__da1c1243cbd5.mp3"
+        }
+      ]
     },
     {
       "lemma": "brele",
@@ -1551,8 +2510,22 @@
       ],
       "pos": "dialect",
       "order": 50,
-      "audio": "media/bergensk_brele_9c4b98.mp3",
-      "audioScript": "brele. Hunden liker å brele når vi kommer hem."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "brele.",
+          "audioFile": "bergensk_brele_9c4b98__7189ba342c7e.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Hunden liker å brele når vi kommer hem.",
+          "audioFile": "bergensk_brele_9c4b98__5592e6e055f4.mp3"
+        }
+      ]
     },
     {
       "lemma": "belite",
@@ -1583,8 +2556,36 @@
       ],
       "pos": "dialect",
       "order": 51,
-      "audio": "media/bergensk_belite_f2da09.mp3",
-      "audioScript": "belite. Du må belite deg når du taper."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "belite.",
+          "audioFile": "bergensk_belite_f2da09__c64af2a47c22.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Du må belite deg når du taper.",
+          "audioFile": "bergensk_belite_f2da09__b82c4f17c056.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "beliter.",
+          "audioFile": "bergensk_belite_f2da09__6650385e70fd.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "belitar.",
+          "audioFile": "bergensk_belite_f2da09__238d3f341ec8.mp3"
+        }
+      ]
     },
     {
       "lemma": "tidi",
@@ -1614,8 +2615,29 @@
       ],
       "pos": "dialect",
       "order": 52,
-      "audio": "media/bergensk_tidi_c6aef3.mp3",
-      "audioScript": "tidi. Han fortalte en grådig tidi historie."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "tidi.",
+          "audioFile": "bergensk_tidi_c6aef3__7f7ccbc7cfaa.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Han fortalte en grådig tidi historie.",
+          "audioFile": "bergensk_tidi_c6aef3__5308efba541a.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "tidig.",
+          "audioFile": "bergensk_tidi_c6aef3__27335da2a480.mp3"
+        }
+      ]
     },
     {
       "lemma": "grådig",
@@ -1642,8 +2664,22 @@
       ],
       "pos": "dialect",
       "order": 53,
-      "audio": "media/bergensk_gradig_ed0a56.mp3",
-      "audioScript": "grådig. Det e grådig fint vær i dag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "grådig.",
+          "audioFile": "bergensk_gradig_ed0a56__d75453ae9305.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det e grådig fint vær i dag.",
+          "audioFile": "bergensk_gradig_ed0a56__f915f4b4e6e4.mp3"
+        }
+      ]
     },
     {
       "lemma": "løyen",
@@ -1673,8 +2709,29 @@
       ],
       "pos": "dialect",
       "order": 54,
-      "audio": "media/bergensk_loyen_5060e9.mp3",
-      "audioScript": "løyen. Det va en løyen lyd fra motoren."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "løyen.",
+          "audioFile": "bergensk_loyen_5060e9__e6edb9033bcd.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det va en løyen lyd fra motoren.",
+          "audioFile": "bergensk_loyen_5060e9__69e887953f7a.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "løye.",
+          "audioFile": "bergensk_loyen_5060e9__73bf99c96b86.mp3"
+        }
+      ]
     },
     {
       "lemma": "løkrull",
@@ -1702,8 +2759,22 @@
       ],
       "pos": "dialect",
       "order": 55,
-      "audio": "media/bergensk_lokrull_ef0a50.mp3",
-      "audioScript": "løkrull. Ikkje vær en løkrull i trafikken."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "løkrull.",
+          "audioFile": "bergensk_lokrull_ef0a50__ac62400627fb.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Ikkje vær en løkrull i trafikken.",
+          "audioFile": "bergensk_lokrull_ef0a50__f15b9c351dd1.mp3"
+        }
+      ]
     },
     {
       "lemma": "homlepong",
@@ -1731,8 +2802,22 @@
       ],
       "pos": "dialect",
       "order": 56,
-      "audio": "media/bergensk_homlepong_29948d.mp3",
-      "audioScript": "homlepong. Den homlepongen glemte sin egen sekk."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "homlepong.",
+          "audioFile": "bergensk_homlepong_29948d__ff6f384d3e60.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Den homlepongen glemte sin egen sekk.",
+          "audioFile": "bergensk_homlepong_29948d__fc23645097ae.mp3"
+        }
+      ]
     },
     {
       "lemma": "rabbagast",
@@ -1759,8 +2844,22 @@
       ],
       "pos": "dialect",
       "order": 57,
-      "audio": "media/bergensk_rabbagast_4068db.mp3",
-      "audioScript": "rabbagast. Den lille rabbagasten sitter aldri i ro."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "rabbagast.",
+          "audioFile": "bergensk_rabbagast_4068db__bdc0f069331a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Den lille rabbagasten sitter aldri i ro.",
+          "audioFile": "bergensk_rabbagast_4068db__61055157f9b1.mp3"
+        }
+      ]
     },
     {
       "lemma": "brelete",
@@ -1787,8 +2886,22 @@
       ],
       "pos": "dialect",
       "order": 58,
-      "audio": "media/bergensk_brelete_951495.mp3",
-      "audioScript": "brelete. Katten blir brelete når eg sitter i sofaen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "brelete.",
+          "audioFile": "bergensk_brelete_951495__e0dddb4ff732.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Katten blir brelete når eg sitter i sofaen.",
+          "audioFile": "bergensk_brelete_951495__26c0b67cb445.mp3"
+        }
+      ]
     },
     {
       "lemma": "luddig",
@@ -1818,8 +2931,29 @@
       ],
       "pos": "dialect",
       "order": 59,
-      "audio": "media/bergensk_luddig_8a1d1e.mp3",
-      "audioScript": "luddig. Det va luddig å ta med ekstra labber."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "luddig.",
+          "audioFile": "bergensk_luddig_8a1d1e__710547ba97bf.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det va luddig å ta med ekstra labber.",
+          "audioFile": "bergensk_luddig_8a1d1e__136282834ccb.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "luddi.",
+          "audioFile": "bergensk_luddig_8a1d1e__a9df8a314b86.mp3"
+        }
+      ]
     },
     {
       "lemma": "månebedotten",
@@ -1846,8 +2980,22 @@
       ],
       "pos": "dialect",
       "order": 60,
-      "audio": "media/bergensk_manebedotten_e199b0.mp3",
-      "audioScript": "månebedotten. Eg ble månebedotten da eg så gaven."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "månebedotten.",
+          "audioFile": "bergensk_manebedotten_e199b0__806d78022b5e.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg ble månebedotten da eg så gaven.",
+          "audioFile": "bergensk_manebedotten_e199b0__75e6dd21cf63.mp3"
+        }
+      ]
     },
     {
       "lemma": "molefonken",
@@ -1874,8 +3022,22 @@
       ],
       "pos": "dialect",
       "order": 61,
-      "audio": "media/bergensk_molefonken_1d273d.mp3",
-      "audioScript": "molefonken. Han ble molefonken da turen ble avlyst."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "molefonken.",
+          "audioFile": "bergensk_molefonken_1d273d__4822abba6903.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Han ble molefonken da turen ble avlyst.",
+          "audioFile": "bergensk_molefonken_1d273d__9a77c4f71879.mp3"
+        }
+      ]
     },
     {
       "lemma": "sløkket",
@@ -1906,8 +3068,29 @@
       ],
       "pos": "dialect",
       "order": 62,
-      "audio": "media/bergensk_slokket_79718f.mp3",
-      "audioScript": "sløkket. Eg va helt sløkket og tok feil buss."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "sløkket.",
+          "audioFile": "bergensk_slokket_79718f__e13b220bf66f.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg va helt sløkket og tok feil buss.",
+          "audioFile": "bergensk_slokket_79718f__87790f5eb120.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "sløkt.",
+          "audioFile": "bergensk_slokket_79718f__799022dc37c1.mp3"
+        }
+      ]
     },
     {
       "lemma": "kjitli",
@@ -1937,8 +3120,29 @@
       ],
       "pos": "dialect",
       "order": 63,
-      "audio": "media/bergensk_kjitli_1770e9.mp3",
-      "audioScript": "kjitli. Eg e kjitli under føttene."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kjitli.",
+          "audioFile": "bergensk_kjitli_1770e9__9990f03bb97c.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg e kjitli under føttene.",
+          "audioFile": "bergensk_kjitli_1770e9__c1b731098531.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kjitlig.",
+          "audioFile": "bergensk_kjitli_1770e9__1a8148f23732.mp3"
+        }
+      ]
     },
     {
       "lemma": "knas",
@@ -1965,8 +3169,22 @@
       ],
       "pos": "dialect",
       "order": 64,
-      "audio": "media/bergensk_knas_340fe6.mp3",
-      "audioScript": "knas. Han e en knas kar å jobbe med."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "knas.",
+          "audioFile": "bergensk_knas_340fe6__7908e24931ba.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Han e en knas kar å jobbe med.",
+          "audioFile": "bergensk_knas_340fe6__aeca0dc7f570.mp3"
+        }
+      ]
     },
     {
       "lemma": "kleimet",
@@ -1993,8 +3211,22 @@
       ],
       "pos": "dialect",
       "order": 65,
-      "audio": "media/bergensk_kleimet_4b6586.mp3",
-      "audioScript": "kleimet. Eg blir kleimet på hendene av deigen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kleimet.",
+          "audioFile": "bergensk_kleimet_4b6586__046657849e05.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg blir kleimet på hendene av deigen.",
+          "audioFile": "bergensk_kleimet_4b6586__d216f2e11fa8.mp3"
+        }
+      ]
     },
     {
       "lemma": "hottalaus",
@@ -2021,8 +3253,22 @@
       ],
       "pos": "dialect",
       "order": 66,
-      "audio": "media/bergensk_hottalaus_964b89.mp3",
-      "audioScript": "hottalaus. Eg e litt hottalaus når eg e trøtt."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "hottalaus.",
+          "audioFile": "bergensk_hottalaus_964b89__612acd69f978.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg e litt hottalaus når eg e trøtt.",
+          "audioFile": "bergensk_hottalaus_964b89__88256bb28794.mp3"
+        }
+      ]
     },
     {
       "lemma": "pikyranes",
@@ -2054,8 +3300,36 @@
       ],
       "pos": "dialect",
       "order": 67,
-      "audio": "media/bergensk_pikyranes_3c07d0.mp3",
-      "audioScript": "pikyranes. Det e et pikyranes lite rom."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "pikyranes.",
+          "audioFile": "bergensk_pikyranes_3c07d0__69bdc4072fef.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det e et pikyranes lite rom.",
+          "audioFile": "bergensk_pikyranes_3c07d0__9fc5963e07f9.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "pikyrande.",
+          "audioFile": "bergensk_pikyranes_3c07d0__a45a0b8ab9ca.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "pikyrandes.",
+          "audioFile": "bergensk_pikyranes_3c07d0__9783028acaa5.mp3"
+        }
+      ]
     },
     {
       "lemma": "opplett",
@@ -2082,8 +3356,22 @@
       ],
       "pos": "dialect",
       "order": 68,
-      "audio": "media/bergensk_opplett_32b254.mp3",
-      "audioScript": "opplett. No e det opplett, så vi kan gå ut."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "opplett.",
+          "audioFile": "bergensk_opplett_32b254__95ea226a6ab8.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "No e det opplett, så vi kan gå ut.",
+          "audioFile": "bergensk_opplett_32b254__22ec73874d2f.mp3"
+        }
+      ]
     },
     {
       "lemma": "valleslette",
@@ -2110,8 +3398,22 @@
       ],
       "pos": "dialect",
       "order": 69,
-      "audio": "media/bergensk_valleslette_f007b5.mp3",
-      "audioScript": "valleslette. Det kom valleslette på turen i går."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "valleslette.",
+          "audioFile": "bergensk_valleslette_f007b5__f98fd5315f59.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det kom valleslette på turen i går.",
+          "audioFile": "bergensk_valleslette_f007b5__fbcdb7041487.mp3"
+        }
+      ]
     },
     {
       "lemma": "pøse",
@@ -2142,8 +3444,29 @@
       ],
       "pos": "dialect",
       "order": 70,
-      "audio": "media/bergensk_pose_350a32.mp3",
-      "audioScript": "pøse. Det kommer te å pøse i hele kveld."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "pøse.",
+          "audioFile": "bergensk_pose_350a32__9aceb09b9422.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det kommer te å pøse i hele kveld.",
+          "audioFile": "bergensk_pose_350a32__bf9d98f791a3.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "pøser.",
+          "audioFile": "bergensk_pose_350a32__b020b0397547.mp3"
+        }
+      ]
     },
     {
       "lemma": "sneken",
@@ -2170,8 +3493,22 @@
       ],
       "pos": "dialect",
       "order": 71,
-      "audio": "media/bergensk_sneken_da5a47.mp3",
-      "audioScript": "sneken. Vinden e grådig sneken i dag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "sneken.",
+          "audioFile": "bergensk_sneken_da5a47__96bf9d230826.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Vinden e grådig sneken i dag.",
+          "audioFile": "bergensk_sneken_da5a47__c5922c9b78fc.mp3"
+        }
+      ]
     },
     {
       "lemma": "kveppe",
@@ -2198,8 +3535,22 @@
       ],
       "pos": "dialect",
       "order": 72,
-      "audio": "media/bergensk_kveppe_9aa4dd.mp3",
-      "audioScript": "kveppe. Eg kommer te å kveppe hvis du roper."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kveppe.",
+          "audioFile": "bergensk_kveppe_9aa4dd__cf979ae82fd2.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg kommer te å kveppe hvis du roper.",
+          "audioFile": "bergensk_kveppe_9aa4dd__a6512aad7038.mp3"
+        }
+      ]
     },
     {
       "lemma": "drøle",
@@ -2226,8 +3577,22 @@
       ],
       "pos": "dialect",
       "order": 73,
-      "audio": "media/bergensk_drole_7bf3bd.mp3",
-      "audioScript": "drøle. Du må slutte å drøle no."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "drøle.",
+          "audioFile": "bergensk_drole_7bf3bd__6fe2575937f9.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Du må slutte å drøle no.",
+          "audioFile": "bergensk_drole_7bf3bd__66d72ed23a5a.mp3"
+        }
+      ]
     },
     {
       "lemma": "tyte",
@@ -2257,8 +3622,29 @@
       ],
       "pos": "dialect",
       "order": 74,
-      "audio": "media/bergensk_tyte_88a056.mp3",
-      "audioScript": "tyte. Kan du slutte å tyte et øyeblikk?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "tyte.",
+          "audioFile": "bergensk_tyte_88a056__f0f15e8b35ab.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Kan du slutte å tyte et øyeblikk?",
+          "audioFile": "bergensk_tyte_88a056__21d9fafac937.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "tyter.",
+          "audioFile": "bergensk_tyte_88a056__1a84891d9d03.mp3"
+        }
+      ]
     },
     {
       "lemma": "hipse",
@@ -2285,8 +3671,22 @@
       ],
       "pos": "dialect",
       "order": 75,
-      "audio": "media/bergensk_hipse_df6c60.mp3",
-      "audioScript": "hipse. Kan du hipse sekken opp på hyllen?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "hipse.",
+          "audioFile": "bergensk_hipse_df6c60__37fc95cd0990.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Kan du hipse sekken opp på hyllen?",
+          "audioFile": "bergensk_hipse_df6c60__33fcdc87df1c.mp3"
+        }
+      ]
     },
     {
       "lemma": "prikkevere",
@@ -2313,8 +3713,22 @@
       ],
       "pos": "dialect",
       "order": 76,
-      "audio": "media/bergensk_prikkevere_f34d6b.mp3",
-      "audioScript": "prikkevere. Eg ska prikkevere tingene mine før vi går."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "prikkevere.",
+          "audioFile": "bergensk_prikkevere_f34d6b__ed42817a9c15.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg ska prikkevere tingene mine før vi går.",
+          "audioFile": "bergensk_prikkevere_f34d6b__2260e26f6aca.mp3"
+        }
+      ]
     },
     {
       "lemma": "sjaine",
@@ -2345,8 +3759,36 @@
       ],
       "pos": "dialect",
       "order": 77,
-      "audio": "media/bergensk_sjaine_3b973e.mp3",
-      "audioScript": "sjaine. Vi ska sjaine stuen før besøket."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "sjaine.",
+          "audioFile": "bergensk_sjaine_3b973e__812b4750f6db.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Vi ska sjaine stuen før besøket.",
+          "audioFile": "bergensk_sjaine_3b973e__9a1f57e0ffb6.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "shaine.",
+          "audioFile": "bergensk_sjaine_3b973e__60df6b742a12.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "shine.",
+          "audioFile": "bergensk_sjaine_3b973e__15e6422f86b9.mp3"
+        }
+      ]
     },
     {
       "lemma": "mast",
@@ -2379,8 +3821,43 @@
       ],
       "pos": "dialect",
       "order": 78,
-      "audio": "media/bergensk_mast_5dc740.mp3",
-      "audioScript": "mast. Eg mast nøklene på veien."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "mast.",
+          "audioFile": "bergensk_mast_5dc740__58ff910568fa.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg mast nøklene på veien.",
+          "audioFile": "bergensk_mast_5dc740__9fd326c30a9b.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "miste.",
+          "audioFile": "bergensk_mast_5dc740__8c8c1a2aa4f4.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "mistar.",
+          "audioFile": "bergensk_mast_5dc740__8a0eaa6668b0.mp3"
+        },
+        {
+          "id": "variants-3-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "muste.",
+          "audioFile": "bergensk_mast_5dc740__b022cf3bbf3c.mp3"
+        }
+      ]
     },
     {
       "lemma": "dotte",
@@ -2411,8 +3888,29 @@
       ],
       "pos": "dialect",
       "order": 79,
-      "audio": "media/bergensk_dotte_498468.mp3",
-      "audioScript": "dotte. Eplet har dotte på golvet."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "dotte.",
+          "audioFile": "bergensk_dotte_498468__c74b4ae95ac7.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eplet har dotte på golvet.",
+          "audioFile": "bergensk_dotte_498468__f5dfad2ad9c5.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "dòtte.",
+          "audioFile": "bergensk_dotte_498468__38303b61192e.mp3"
+        }
+      ]
     },
     {
       "lemma": "stompen",
@@ -2439,8 +3937,22 @@
       ],
       "pos": "dialect",
       "order": 80,
-      "audio": "media/bergensk_stompen_735b90.mp3",
-      "audioScript": "stompen. Hon datt på stompen i snøen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "stompen.",
+          "audioFile": "bergensk_stompen_735b90__b28bb18188e8.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Hon datt på stompen i snøen.",
+          "audioFile": "bergensk_stompen_735b90__a5eb23e6187a.mp3"
+        }
+      ]
     },
     {
       "lemma": "pakkenellik",
@@ -2471,8 +3983,36 @@
       ],
       "pos": "dialect",
       "order": 81,
-      "audio": "media/bergensk_pakkenellik_e95177.mp3",
-      "audioScript": "pakkenellik. Ta med deg pakkenellikene no."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "pakkenellik.",
+          "audioFile": "bergensk_pakkenellik_e95177__a4a85c52a4df.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Ta med deg pakkenellikene no.",
+          "audioFile": "bergensk_pakkenellik_e95177__b9be1f242295.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "pakkenelliker.",
+          "audioFile": "bergensk_pakkenellik_e95177__33ba9f5ab30e.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "pakkenellikene.",
+          "audioFile": "bergensk_pakkenellik_e95177__d5471e82a5a8.mp3"
+        }
+      ]
     },
     {
       "lemma": "mårning",
@@ -2499,8 +4039,22 @@
       ],
       "pos": "dialect",
       "order": 82,
-      "audio": "media/bergensk_marning_bf4df0.mp3",
-      "audioScript": "mårning. Mårning, tjommi, kor ska du?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "mårning.",
+          "audioFile": "bergensk_marning_bf4df0__bdb43119f072.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Mårning, tjommi, kor ska du?",
+          "audioFile": "bergensk_marning_bf4df0__de734afee90a.mp3"
+        }
+      ]
     },
     {
       "lemma": "slitan",
@@ -2531,8 +4085,36 @@
       ],
       "pos": "dialect",
       "order": 83,
-      "audio": "media/bergensk_slitan_c41e97.mp3",
-      "audioScript": "slitan. Slitan med den nye jakken!"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "slitan.",
+          "audioFile": "bergensk_slitan_c41e97__eefd9cc5fd90.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Slitan med den nye jakken!",
+          "audioFile": "bergensk_slitan_c41e97__9715df648b41.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "slit'an.",
+          "audioFile": "bergensk_slitan_c41e97__416f02903e4b.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "slit’an.",
+          "audioFile": "bergensk_slitan_c41e97__30db4871f9fd.mp3"
+        }
+      ]
     },
     {
       "lemma": "hussko",
@@ -2559,8 +4141,22 @@
       ],
       "pos": "dialect",
       "order": 84,
-      "audio": "media/bergensk_hussko_306bd6.mp3",
-      "audioScript": "hussko. Eg tar på meg hussko når eg kommer hem."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "hussko.",
+          "audioFile": "bergensk_hussko_306bd6__c353ee0636f0.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg tar på meg hussko når eg kommer hem.",
+          "audioFile": "bergensk_hussko_306bd6__1b761fd300f0.mp3"
+        }
+      ]
     },
     {
       "lemma": "hovve",
@@ -2587,8 +4183,22 @@
       ],
       "pos": "dialect",
       "order": 85,
-      "audio": "media/bergensk_hovve_3aa551.mp3",
-      "audioScript": "hovve. No har eg vondt i hovve."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "hovve.",
+          "audioFile": "bergensk_hovve_3aa551__aacc795b0161.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "No har eg vondt i hovve.",
+          "audioFile": "bergensk_hovve_3aa551__0d40d559995e.mp3"
+        }
+      ]
     },
     {
       "lemma": "kromler",
@@ -2615,8 +4225,22 @@
       ],
       "pos": "dialect",
       "order": 86,
-      "audio": "media/bergensk_kromler_c9164d.mp3",
-      "audioScript": "kromler. Det ligger kromler på bordet."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kromler.",
+          "audioFile": "bergensk_kromler_c9164d__b07a0153eb08.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det ligger kromler på bordet.",
+          "audioFile": "bergensk_kromler_c9164d__f4e4ce4aeb2b.mp3"
+        }
+      ]
     },
     {
       "lemma": "e'kje",
@@ -2646,8 +4270,36 @@
       ],
       "pos": "dialect",
       "order": 87,
-      "audio": "media/bergensk_e_kje_16b565.mp3",
-      "audioScript": "e'kje. Eg e'kje klar enno."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "e'kje.",
+          "audioFile": "bergensk_e_kje_16b565__ef34998f15c7.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg e'kje klar enno.",
+          "audioFile": "bergensk_e_kje_16b565__24c06c1f06bf.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "ekkje.",
+          "audioFile": "bergensk_e_kje_16b565__fe3275def298.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "ekke.",
+          "audioFile": "bergensk_e_kje_16b565__9bf23cf8fd4d.mp3"
+        }
+      ]
     },
     {
       "lemma": "ska'kje",
@@ -2677,8 +4329,36 @@
       ],
       "pos": "dialect",
       "order": 88,
-      "audio": "media/bergensk_ska_kje_7d2f0f.mp3",
-      "audioScript": "ska'kje. Vi ska'kje ta bussen i dag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "ska'kje.",
+          "audioFile": "bergensk_ska_kje_7d2f0f__b101b8f76a8b.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Vi ska'kje ta bussen i dag.",
+          "audioFile": "bergensk_ska_kje_7d2f0f__0e80c11f997a.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "skakkje.",
+          "audioFile": "bergensk_ska_kje_7d2f0f__591a5c010a05.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "skakke.",
+          "audioFile": "bergensk_ska_kje_7d2f0f__a7bad13296e6.mp3"
+        }
+      ]
     },
     {
       "lemma": "kan'kje",
@@ -2708,8 +4388,36 @@
       ],
       "pos": "dialect",
       "order": 89,
-      "audio": "media/bergensk_kan_kje_fe477a.mp3",
-      "audioScript": "kan'kje. Eg kan'kje komme før klokken seks."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kan'kje.",
+          "audioFile": "bergensk_kan_kje_fe477a__c19330dd68dc.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg kan'kje komme før klokken seks.",
+          "audioFile": "bergensk_kan_kje_fe477a__a2b8abbb542c.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kankje.",
+          "audioFile": "bergensk_kan_kje_fe477a__2f2ecd63f36d.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kanke.",
+          "audioFile": "bergensk_kan_kje_fe477a__286b95848cf9.mp3"
+        }
+      ]
     },
     {
       "lemma": "må'kje",
@@ -2739,8 +4447,36 @@
       ],
       "pos": "dialect",
       "order": 90,
-      "audio": "media/bergensk_ma_kje_e330f5.mp3",
-      "audioScript": "må'kje. Du må'kje glemme nøklene."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "må'kje.",
+          "audioFile": "bergensk_ma_kje_e330f5__b068ba54f81c.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Du må'kje glemme nøklene.",
+          "audioFile": "bergensk_ma_kje_e330f5__ae88ca85b109.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "måkkje.",
+          "audioFile": "bergensk_ma_kje_e330f5__a18ed566d342.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "måkke.",
+          "audioFile": "bergensk_ma_kje_e330f5__13ebc874942b.mp3"
+        }
+      ]
     },
     {
       "lemma": "brelonge",
@@ -2771,8 +4507,29 @@
       ],
       "pos": "dialect",
       "order": 91,
-      "audio": "media/bergensk_brelonge_47e051.mp3",
-      "audioScript": "brelonge. Den lille brelongen ville sitte på fanget."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "brelonge.",
+          "audioFile": "bergensk_brelonge_47e051__0547298b50e7.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Den lille brelongen ville sitte på fanget.",
+          "audioFile": "bergensk_brelonge_47e051__95e6fad929b7.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "brelunge.",
+          "audioFile": "bergensk_brelonge_47e051__8295896eb331.mp3"
+        }
+      ]
     },
     {
       "lemma": "rævadilter",
@@ -2803,8 +4560,29 @@
       ],
       "pos": "dialect",
       "order": 92,
-      "audio": "media/bergensk_raevadilter_ec5ef5.mp3",
-      "audioScript": "rævadilter. Han va en rævadilter etter de store guttene."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "rævadilter.",
+          "audioFile": "bergensk_raevadilter_ec5ef5__64086418a4b7.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Han va en rævadilter etter de store guttene.",
+          "audioFile": "bergensk_raevadilter_ec5ef5__7cbec159550c.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "rævedilter.",
+          "audioFile": "bergensk_raevadilter_ec5ef5__650041c59079.mp3"
+        }
+      ]
     },
     {
       "lemma": "idde",
@@ -2832,8 +4610,22 @@
       ],
       "pos": "dialect",
       "order": 93,
-      "audio": "media/bergensk_idde_b2eb28.mp3",
-      "audioScript": "idde. Ikkje vær en idde og glem billetten."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "idde.",
+          "audioFile": "bergensk_idde_b2eb28__c4cf1aa8184e.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Ikkje vær en idde og glem billetten.",
+          "audioFile": "bergensk_idde_b2eb28__120800dd3417.mp3"
+        }
+      ]
     },
     {
       "lemma": "knollen",
@@ -2860,8 +4652,22 @@
       ],
       "pos": "dialect",
       "order": 94,
-      "audio": "media/bergensk_knollen_a2b202.mp3",
-      "audioScript": "knollen. Eg slo knollen i hyllen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "knollen.",
+          "audioFile": "bergensk_knollen_a2b202__02fa71f07abf.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg slo knollen i hyllen.",
+          "audioFile": "bergensk_knollen_a2b202__22b81e573c7c.mp3"
+        }
+      ]
     },
     {
       "lemma": "snått",
@@ -2888,8 +4694,22 @@
       ],
       "pos": "dialect",
       "order": 95,
-      "audio": "media/bergensk_snatt_d1c4b4.mp3",
-      "audioScript": "snått. Ungen hadde snått under naien."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "snått.",
+          "audioFile": "bergensk_snatt_d1c4b4__b010e54143e4.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Ungen hadde snått under naien.",
+          "audioFile": "bergensk_snatt_d1c4b4__8487c8efaec2.mp3"
+        }
+      ]
     },
     {
       "lemma": "staddaen",
@@ -2919,8 +4739,29 @@
       ],
       "pos": "dialect",
       "order": 96,
-      "audio": "media/bergensk_staddaen_dc9cfa.mp3",
-      "audioScript": "staddaen. Vi ska på staddaen på søndag."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "staddaen.",
+          "audioFile": "bergensk_staddaen_dc9cfa__c999b648a693.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Vi ska på staddaen på søndag.",
+          "audioFile": "bergensk_staddaen_dc9cfa__4f79d32178b2.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "stadda'n.",
+          "audioFile": "bergensk_staddaen_dc9cfa__0f6b4a759896.mp3"
+        }
+      ]
     },
     {
       "lemma": "fakerten",
@@ -2950,8 +4791,29 @@
       ],
       "pos": "dialect",
       "order": 97,
-      "audio": "media/bergensk_fakerten_0dec21.mp3",
-      "audioScript": "fakerten. Fakerten, eg glemte å kjøpe melk."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "fakerten.",
+          "audioFile": "bergensk_fakerten_0dec21__f8cb3423ac62.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Fakerten, eg glemte å kjøpe melk.",
+          "audioFile": "bergensk_fakerten_0dec21__768cd03e1c15.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "fakarten.",
+          "audioFile": "bergensk_fakerten_0dec21__7b4632cdfdb8.mp3"
+        }
+      ]
     },
     {
       "lemma": "hellane",
@@ -2981,8 +4843,29 @@
       ],
       "pos": "dialect",
       "order": 98,
-      "audio": "media/bergensk_hellane_6f94de.mp3",
-      "audioScript": "hellane. Hellane, kor mye folk det e her!"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "hellane.",
+          "audioFile": "bergensk_hellane_6f94de__cfbdde2d1563.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Hellane, kor mye folk det e her!",
+          "audioFile": "bergensk_hellane_6f94de__94d07dfe6861.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "jehellane.",
+          "audioFile": "bergensk_hellane_6f94de__5fa1cec4a15f.mp3"
+        }
+      ]
     },
     {
       "lemma": "spante",
@@ -3009,8 +4892,22 @@
       ],
       "pos": "dialect",
       "order": 99,
-      "audio": "media/bergensk_spante_e69b93.mp3",
-      "audioScript": "spante. Eg kan spante kaffe på deg."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "spante.",
+          "audioFile": "bergensk_spante_e69b93__62ea021b8bc5.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg kan spante kaffe på deg.",
+          "audioFile": "bergensk_spante_e69b93__176f1e17e3b6.mp3"
+        }
+      ]
     },
     {
       "lemma": "sutle",
@@ -3040,8 +4937,29 @@
       ],
       "pos": "dialect",
       "order": 100,
-      "audio": "media/bergensk_sutle_18679d.mp3",
-      "audioScript": "sutle. Pass på så du ikkje sutler kaffe."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "sutle.",
+          "audioFile": "bergensk_sutle_18679d__c13de8b37a8f.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Pass på så du ikkje sutler kaffe.",
+          "audioFile": "bergensk_sutle_18679d__84a8f7ec5704.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "sutler.",
+          "audioFile": "bergensk_sutle_18679d__67209c8924d4.mp3"
+        }
+      ]
     },
     {
       "lemma": "styrt",
@@ -3068,8 +4986,22 @@
       ],
       "pos": "dialect",
       "order": 101,
-      "audio": "media/bergensk_styrt_c89e5b.mp3",
-      "audioScript": "styrt. Eg trenger en styrt etter treningen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "styrt.",
+          "audioFile": "bergensk_styrt_c89e5b__e24f89801aad.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg trenger en styrt etter treningen.",
+          "audioFile": "bergensk_styrt_c89e5b__1b5e6634a138.mp3"
+        }
+      ]
     },
     {
       "lemma": "snadder",
@@ -3096,8 +5028,22 @@
       ],
       "pos": "dialect",
       "order": 102,
-      "audio": "media/bergensk_snadder_81dc4d.mp3",
-      "audioScript": "snadder. Den maten va skikkelig snadder."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "snadder.",
+          "audioFile": "bergensk_snadder_81dc4d__c537b6ab013c.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Den maten va skikkelig snadder.",
+          "audioFile": "bergensk_snadder_81dc4d__8f3d06faf8cb.mp3"
+        }
+      ]
     },
     {
       "lemma": "snasken",
@@ -3126,8 +5072,22 @@
       ],
       "pos": "dialect",
       "order": 103,
-      "audio": "media/bergensk_snasken_206259.mp3",
-      "audioScript": "snasken. Han fikk et insekt rett i snasken."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "snasken.",
+          "audioFile": "bergensk_snasken_206259__82cb9049df93.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Han fikk et insekt rett i snasken.",
+          "audioFile": "bergensk_snasken_206259__1f335c0e453d.mp3"
+        }
+      ]
     },
     {
       "lemma": "kjåka",
@@ -3154,8 +5114,22 @@
       ],
       "pos": "dialect",
       "order": 104,
-      "audio": "media/bergensk_kjaka_7dafad.mp3",
-      "audioScript": "kjåka. Bussen va kjåka full av folk."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kjåka.",
+          "audioFile": "bergensk_kjaka_7dafad__ad65b4fef10a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Bussen va kjåka full av folk.",
+          "audioFile": "bergensk_kjaka_7dafad__27bc8d182dd8.mp3"
+        }
+      ]
     },
     {
       "lemma": "kjaks",
@@ -3182,8 +5156,22 @@
       ],
       "pos": "dialect",
       "order": 105,
-      "audio": "media/bergensk_kjaks_2ef272.mp3",
-      "audioScript": "kjaks. Det ble mye kjaks om en liten ting."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kjaks.",
+          "audioFile": "bergensk_kjaks_2ef272__c578c8a1353b.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det ble mye kjaks om en liten ting.",
+          "audioFile": "bergensk_kjaks_2ef272__ff01db76774a.mp3"
+        }
+      ]
     },
     {
       "lemma": "flonkane",
@@ -3210,8 +5198,22 @@
       ],
       "pos": "dialect",
       "order": 106,
-      "audio": "media/bergensk_flonkane_c96456.mp3",
-      "audioScript": "flonkane. Den jakken e flonkane ny."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "flonkane.",
+          "audioFile": "bergensk_flonkane_c96456__786598aff37d.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Den jakken e flonkane ny.",
+          "audioFile": "bergensk_flonkane_c96456__9ebb71caf03e.mp3"
+        }
+      ]
     },
     {
       "lemma": "daier",
@@ -3244,8 +5246,36 @@
       ],
       "pos": "dialect",
       "order": 107,
-      "audio": "media/bergensk_daier_8d38b2.mp3",
-      "audioScript": "daier. Eg trenger en bh som passer te daiene."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "daier.",
+          "audioFile": "bergensk_daier_8d38b2__31d974fc8bfa.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg trenger en bh som passer te daiene.",
+          "audioFile": "bergensk_daier_8d38b2__5fca6fe22109.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "daiene.",
+          "audioFile": "bergensk_daier_8d38b2__40733c099ab2.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "daiar.",
+          "audioFile": "bergensk_daier_8d38b2__3e88f58e062b.mp3"
+        }
+      ]
     },
     {
       "lemma": "småtøs",
@@ -3272,8 +5302,22 @@
       ],
       "pos": "dialect",
       "order": 108,
-      "audio": "media/bergensk_smatos_d708be.mp3",
-      "audioScript": "småtøs. En småtøs vinket te oss fra vinduet."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "småtøs.",
+          "audioFile": "bergensk_smatos_d708be__cf97796f2d66.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "En småtøs vinket te oss fra vinduet.",
+          "audioFile": "bergensk_smatos_d708be__f713dc059b29.mp3"
+        }
+      ]
     },
     {
       "lemma": "råtapeis",
@@ -3301,8 +5345,22 @@
       ],
       "pos": "dialect",
       "order": 109,
-      "audio": "media/bergensk_ratapeis_b5dfa9.mp3",
-      "audioScript": "råtapeis. Den råtapeisen ville ikkje hjelpe te."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "råtapeis.",
+          "audioFile": "bergensk_ratapeis_b5dfa9__bbd052e03731.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Den råtapeisen ville ikkje hjelpe te.",
+          "audioFile": "bergensk_ratapeis_b5dfa9__3dea566b98be.mp3"
+        }
+      ]
     },
     {
       "lemma": "rannar",
@@ -3332,8 +5390,29 @@
       ],
       "pos": "dialect",
       "order": 110,
-      "audio": "media/bergensk_rannar_0fcfc7.mp3",
-      "audioScript": "rannar. Eg har matpakken i rannaren."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "rannar.",
+          "audioFile": "bergensk_rannar_0fcfc7__ab02df7d9648.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg har matpakken i rannaren.",
+          "audioFile": "bergensk_rannar_0fcfc7__634b3088f3d9.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "rannaren.",
+          "audioFile": "bergensk_rannar_0fcfc7__be6b68699d00.mp3"
+        }
+      ]
     },
     {
       "lemma": "faen",
@@ -3361,8 +5440,22 @@
       ],
       "pos": "dialect",
       "order": 111,
-      "audio": "media/bergensk_faen_95931f.mp3",
-      "audioScript": "faen. Faen, eg glemte billetten heme."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "faen.",
+          "audioFile": "bergensk_faen_95931f__972f02bbcb51.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Faen, eg glemte billetten heme.",
+          "audioFile": "bergensk_faen_95931f__cbac1a252c7d.mp3"
+        }
+      ]
     },
     {
       "lemma": "helvete",
@@ -3393,8 +5486,29 @@
       ],
       "pos": "dialect",
       "order": 112,
-      "audio": "media/bergensk_helvete_39ff25.mp3",
-      "audioScript": "helvete. Helvete, no gikk den siste bussen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "helvete.",
+          "audioFile": "bergensk_helvete_39ff25__0ad3d5916d61.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Helvete, no gikk den siste bussen.",
+          "audioFile": "bergensk_helvete_39ff25__304bbde8c6fb.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "helvetes.",
+          "audioFile": "bergensk_helvete_39ff25__977866097c1d.mp3"
+        }
+      ]
     },
     {
       "lemma": "jævlig",
@@ -3426,8 +5540,36 @@
       ],
       "pos": "dialect",
       "order": 113,
-      "audio": "media/bergensk_jaevlig_93e22d.mp3",
-      "audioScript": "jævlig. Det e jævlig kaldt ute no."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "jævlig.",
+          "audioFile": "bergensk_jaevlig_93e22d__fe8573c3f89a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det e jævlig kaldt ute no.",
+          "audioFile": "bergensk_jaevlig_93e22d__acf72d8ad912.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "jævli.",
+          "audioFile": "bergensk_jaevlig_93e22d__18cd16b51994.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "jæla.",
+          "audioFile": "bergensk_jaevlig_93e22d__3b48a5dc2264.mp3"
+        }
+      ]
     },
     {
       "lemma": "jævla",
@@ -3455,8 +5597,22 @@
       ],
       "pos": "dialect",
       "order": 114,
-      "audio": "media/bergensk_jaevla_7cf6e9.mp3",
-      "audioScript": "jævla. Det va en jævla lang kø utenfor."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "jævla.",
+          "audioFile": "bergensk_jaevla_7cf6e9__9b3a608f51b0.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det va en jævla lang kø utenfor.",
+          "audioFile": "bergensk_jaevla_7cf6e9__eeaf45f7ac1c.mp3"
+        }
+      ]
     },
     {
       "lemma": "forbanna",
@@ -3487,8 +5643,29 @@
       ],
       "pos": "dialect",
       "order": 115,
-      "audio": "media/bergensk_forbanna_01d2f5.mp3",
-      "audioScript": "forbanna. Eg ble forbanna da eg så rotet."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "forbanna.",
+          "audioFile": "bergensk_forbanna_01d2f5__30232e69c14e.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg ble forbanna da eg så rotet.",
+          "audioFile": "bergensk_forbanna_01d2f5__86cc0be79629.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "forbannet.",
+          "audioFile": "bergensk_forbanna_01d2f5__ab73ed631012.mp3"
+        }
+      ]
     },
     {
       "lemma": "satan",
@@ -3516,8 +5693,22 @@
       ],
       "pos": "dialect",
       "order": 116,
-      "audio": "media/bergensk_satan_381591.mp3",
-      "audioScript": "satan. Satan, det va kaldt i sjøen!"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "satan.",
+          "audioFile": "bergensk_satan_381591__e5c2a994736d.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Satan, det va kaldt i sjøen!",
+          "audioFile": "bergensk_satan_381591__12158ca9b622.mp3"
+        }
+      ]
     },
     {
       "lemma": "dæven",
@@ -3545,8 +5736,22 @@
       ],
       "pos": "dialect",
       "order": 117,
-      "audio": "media/bergensk_daeven_aabc48.mp3",
-      "audioScript": "dæven. Dæven, kor fort du løper!"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "dæven.",
+          "audioFile": "bergensk_daeven_aabc48__8760287beb7a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Dæven, kor fort du løper!",
+          "audioFile": "bergensk_daeven_aabc48__fad9fe181dbd.mp3"
+        }
+      ]
     },
     {
       "lemma": "pokker",
@@ -3574,8 +5779,22 @@
       ],
       "pos": "dialect",
       "order": 118,
-      "audio": "media/bergensk_pokker_e937c8.mp3",
-      "audioScript": "pokker. Pokker, eg fant feil nøkkel."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "pokker.",
+          "audioFile": "bergensk_pokker_e937c8__f6b94b51efa1.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Pokker, eg fant feil nøkkel.",
+          "audioFile": "bergensk_pokker_e937c8__dc105f6ce632.mp3"
+        }
+      ]
     },
     {
       "lemma": "søren",
@@ -3603,8 +5822,22 @@
       ],
       "pos": "dialect",
       "order": 119,
-      "audio": "media/bergensk_soren_6bea01.mp3",
-      "audioScript": "søren. Søren, butikken e stengt."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "søren.",
+          "audioFile": "bergensk_soren_6bea01__4ef3827db0d1.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Søren, butikken e stengt.",
+          "audioFile": "bergensk_soren_6bea01__abef41196f30.mp3"
+        }
+      ]
     },
     {
       "lemma": "fader",
@@ -3632,8 +5865,22 @@
       ],
       "pos": "dialect",
       "order": 120,
-      "audio": "media/bergensk_fader_1466df.mp3",
-      "audioScript": "fader. Fader, for en kø det e her!"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "fader.",
+          "audioFile": "bergensk_fader_1466df__4888d2d75c4c.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Fader, for en kø det e her!",
+          "audioFile": "bergensk_fader_1466df__fcf7b8b6811d.mp3"
+        }
+      ]
     },
     {
       "lemma": "dritt",
@@ -3661,8 +5908,22 @@
       ],
       "pos": "dialect",
       "order": 121,
-      "audio": "media/bergensk_dritt_fd140b.mp3",
-      "audioScript": "dritt. Det programmet e bare dritt."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "dritt.",
+          "audioFile": "bergensk_dritt_fd140b__56a4476f809a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det programmet e bare dritt.",
+          "audioFile": "bergensk_dritt_fd140b__9cbd80edcd66.mp3"
+        }
+      ]
     },
     {
       "lemma": "skit",
@@ -3693,8 +5954,29 @@
       ],
       "pos": "dialect",
       "order": 122,
-      "audio": "media/bergensk_skit_81b4d4.mp3",
-      "audioScript": "skit. Det e bare skit i den posen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "skit.",
+          "audioFile": "bergensk_skit_81b4d4__9149136b78e8.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det e bare skit i den posen.",
+          "audioFile": "bergensk_skit_81b4d4__cdba2366746e.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "skitt.",
+          "audioFile": "bergensk_skit_81b4d4__558eff90eb02.mp3"
+        }
+      ]
     },
     {
       "lemma": "ræv",
@@ -3725,8 +6007,29 @@
       ],
       "pos": "dialect",
       "order": 123,
-      "audio": "media/bergensk_raev_ce3f1d.mp3",
-      "audioScript": "ræv. Eg e våt på ræven etter turen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "ræv.",
+          "audioFile": "bergensk_raev_ce3f1d__9acb1d3ced9a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg e våt på ræven etter turen.",
+          "audioFile": "bergensk_raev_ce3f1d__5d23e0e4b486.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "ræven.",
+          "audioFile": "bergensk_raev_ce3f1d__9b6b5a733ace.mp3"
+        }
+      ]
     },
     {
       "lemma": "ræva",
@@ -3754,8 +6057,22 @@
       ],
       "pos": "dialect",
       "order": 124,
-      "audio": "media/bergensk_raeva_d73f98.mp3",
-      "audioScript": "ræva. Det va en ræva film."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "ræva.",
+          "audioFile": "bergensk_raeva_d73f98__9cc32f3f912d.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det va en ræva film.",
+          "audioFile": "bergensk_raeva_d73f98__fe2513e28bb3.mp3"
+        }
+      ]
     },
     {
       "lemma": "kuk",
@@ -3786,8 +6103,29 @@
       ],
       "pos": "dialect",
       "order": 125,
-      "audio": "media/bergensk_kuk_195206.mp3",
-      "audioScript": "kuk. Slutt å oppføre deg som en kuk."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kuk.",
+          "audioFile": "bergensk_kuk_195206__de72697b18fe.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Slutt å oppføre deg som en kuk.",
+          "audioFile": "bergensk_kuk_195206__ab9c6ca8531a.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kukk.",
+          "audioFile": "bergensk_kuk_195206__57a5a888c18c.mp3"
+        }
+      ]
     },
     {
       "lemma": "pikk",
@@ -3815,8 +6153,22 @@
       ],
       "pos": "dialect",
       "order": 126,
-      "audio": "media/bergensk_pikk_ac504f.mp3",
-      "audioScript": "pikk. Eg vil ikkje være en pikk mot folk."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "pikk.",
+          "audioFile": "bergensk_pikk_ac504f__c8d7662381b0.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg vil ikkje være en pikk mot folk.",
+          "audioFile": "bergensk_pikk_ac504f__34cbb1722bb5.mp3"
+        }
+      ]
     },
     {
       "lemma": "fitte",
@@ -3844,8 +6196,22 @@
       ],
       "pos": "dialect",
       "order": 127,
-      "audio": "media/bergensk_fitte_22873e.mp3",
-      "audioScript": "fitte. Ikkje kall hon en fitte."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "fitte.",
+          "audioFile": "bergensk_fitte_22873e__54b0aefc6a38.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Ikkje kall hon en fitte.",
+          "audioFile": "bergensk_fitte_22873e__67dfa90e6888.mp3"
+        }
+      ]
     },
     {
       "lemma": "føkk",
@@ -3877,8 +6243,36 @@
       ],
       "pos": "dialect",
       "order": 128,
-      "audio": "media/bergensk_fokk_681f47.mp3",
-      "audioScript": "føkk. Føkk, eg sølte kaffe på jakken."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "føkk.",
+          "audioFile": "bergensk_fokk_681f47__8fd1b229eb8c.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Føkk, eg sølte kaffe på jakken.",
+          "audioFile": "bergensk_fokk_681f47__1b603c156a80.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "fuck.",
+          "audioFile": "bergensk_fokk_681f47__c23def45ab28.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "fakk.",
+          "audioFile": "bergensk_fokk_681f47__6e673275814e.mp3"
+        }
+      ]
     },
     {
       "lemma": "bæsj",
@@ -3906,8 +6300,22 @@
       ],
       "pos": "dialect",
       "order": 129,
-      "audio": "media/bergensk_baesj_0ab0aa.mp3",
-      "audioScript": "bæsj. Det ligger bæsj på stien."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "bæsj.",
+          "audioFile": "bergensk_baesj_0ab0aa__9f2aa59da773.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det ligger bæsj på stien.",
+          "audioFile": "bergensk_baesj_0ab0aa__e9e4b59575f1.mp3"
+        }
+      ]
     },
     {
       "lemma": "dust",
@@ -3935,8 +6343,22 @@
       ],
       "pos": "dialect",
       "order": 130,
-      "audio": "media/bergensk_dust_abb327.mp3",
-      "audioScript": "dust. Eg følte meg som en dust da eg tok feil buss."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "dust.",
+          "audioFile": "bergensk_dust_abb327__d400e09c459d.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg følte meg som en dust da eg tok feil buss.",
+          "audioFile": "bergensk_dust_abb327__a80694704390.mp3"
+        }
+      ]
     },
     {
       "lemma": "Gå mann!",
@@ -3969,8 +6391,29 @@
       ],
       "pos": "dialect",
       "order": 131,
-      "audio": "media/bergensk__a_mann__b07e13.mp3",
-      "audioScript": "Gå mann. Gå mann, det va en grådig stor båt!"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "Gå mann!",
+          "audioFile": "bergensk__a_mann__b07e13__b07e135b986c.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Gå mann, det va en grådig stor båt!",
+          "audioFile": "bergensk__a_mann__b07e13__f4a9dd1b27aa.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "gåmann.",
+          "audioFile": "bergensk__a_mann__b07e13__a484e24b2722.mp3"
+        }
+      ]
     },
     {
       "lemma": "knall i padden",
@@ -3999,8 +6442,22 @@
       ],
       "pos": "dialect",
       "order": 132,
-      "audio": "media/bergensk_knall_i_padden_06096b.mp3",
-      "audioScript": "knall i padden. Det va knall i padden på konserten!"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "knall i padden.",
+          "audioFile": "bergensk_knall_i_padden_06096b__22a119443345.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Det va knall i padden på konserten!",
+          "audioFile": "bergensk_knall_i_padden_06096b__1d74e900b124.mp3"
+        }
+      ]
     },
     {
       "lemma": "den e brun",
@@ -4031,8 +6488,29 @@
       ],
       "pos": "dialect",
       "order": 133,
-      "audio": "media/bergensk_den_e_brun_e1ca4b.mp3",
-      "audioScript": "den e brun. Den e brun, vi møtes klokken seks."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "den e brun.",
+          "audioFile": "bergensk_den_e_brun_e1ca4b__f37135cc10d7.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Den e brun, vi møtes klokken seks.",
+          "audioFile": "bergensk_den_e_brun_e1ca4b__e7952bb14ab8.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "den e' brun.",
+          "audioFile": "bergensk_den_e_brun_e1ca4b__bf9aac718725.mp3"
+        }
+      ]
     },
     {
       "lemma": "kjusa deg",
@@ -4060,8 +6538,22 @@
       ],
       "pos": "dialect",
       "order": 134,
-      "audio": "media/bergensk_kjusa_deg_7c22c3.mp3",
-      "audioScript": "kjusa deg. Kjusa deg som ska te Spania!"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kjusa deg.",
+          "audioFile": "bergensk_kjusa_deg_7c22c3__f414d36b9814.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Kjusa deg som ska te Spania!",
+          "audioFile": "bergensk_kjusa_deg_7c22c3__52571a799add.mp3"
+        }
+      ]
     },
     {
       "lemma": "kule an",
@@ -4093,8 +6585,36 @@
       ],
       "pos": "dialect",
       "order": 135,
-      "audio": "media/bergensk_kule_an_736814.mp3",
-      "audioScript": "kule an. I dag ska eg bare kule an."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "kule an.",
+          "audioFile": "bergensk_kule_an_736814__74ae9f23b9c7.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "I dag ska eg bare kule an.",
+          "audioFile": "bergensk_kule_an_736814__3a17bf2bedb1.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kul'an.",
+          "audioFile": "bergensk_kule_an_736814__ca0e9d0982fd.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "kulan.",
+          "audioFile": "bergensk_kule_an_736814__75d56b92d75b.mp3"
+        }
+      ]
     },
     {
       "lemma": "dryl'an!",
@@ -4125,8 +6645,29 @@
       ],
       "pos": "dialect",
       "order": 136,
-      "audio": "media/bergensk_dryl_an__78626e.mp3",
-      "audioScript": "dryl'an. Dryl'an, bussen går om fem minutter!"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "dryl'an!",
+          "audioFile": "bergensk_dryl_an__78626e__78626e2ba468.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Dryl'an, bussen går om fem minutter!",
+          "audioFile": "bergensk_dryl_an__78626e__37062f2eb396.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "drylan.",
+          "audioFile": "bergensk_dryl_an__78626e__dc5cacdaea6b.mp3"
+        }
+      ]
     },
     {
       "lemma": "på gefylen",
@@ -4154,8 +6695,22 @@
       ],
       "pos": "dialect",
       "order": 137,
-      "audio": "media/bergensk_pa_gefylen_55a06d.mp3",
-      "audioScript": "på gefylen. Eg lager sos på gefylen."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "på gefylen.",
+          "audioFile": "bergensk_pa_gefylen_55a06d__10c62fb42017.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg lager sos på gefylen.",
+          "audioFile": "bergensk_pa_gefylen_55a06d__0358b6ed0505.mp3"
+        }
+      ]
     },
     {
       "lemma": "de bøss",
@@ -4184,8 +6739,22 @@
       ],
       "pos": "dialect",
       "order": 138,
-      "audio": "media/bergensk_de_boss_8e9980.mp3",
-      "audioScript": "de bøss. Eg e ikkje de bøss trøtt."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "de bøss.",
+          "audioFile": "bergensk_de_boss_8e9980__f661916455f8.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Eg e ikkje de bøss trøtt.",
+          "audioFile": "bergensk_de_boss_8e9980__f0a624cef1e4.mp3"
+        }
+      ]
     },
     {
       "lemma": "gå te pises",
@@ -4218,8 +6787,29 @@
       ],
       "pos": "dialect",
       "order": 139,
-      "audio": "media/bergensk_ga_te_pises_3c4a3a.mp3",
-      "audioScript": "gå te pises. Paraplyen kan gå te pises i vinden."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "gå te pises.",
+          "audioFile": "bergensk_ga_te_pises_3c4a3a__8b908520df2e.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Paraplyen kan gå te pises i vinden.",
+          "audioFile": "bergensk_ga_te_pises_3c4a3a__cc6b19bdb948.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "gå te pisis.",
+          "audioFile": "bergensk_ga_te_pises_3c4a3a__5bacdecb2f2e.mp3"
+        }
+      ]
     },
     {
       "lemma": "stompe kompen",
@@ -4248,8 +6838,22 @@
       ],
       "pos": "dialect",
       "order": 140,
-      "audio": "media/bergensk_stompe_kompen_009013.mp3",
-      "audioScript": "stompe kompen. Ungen liker å stompe kompen på matten."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "stompe kompen.",
+          "audioFile": "bergensk_stompe_kompen_009013__1dc76c581d41.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Ungen liker å stompe kompen på matten.",
+          "audioFile": "bergensk_stompe_kompen_009013__ce0da6203e64.mp3"
+        }
+      ]
     },
     {
       "lemma": "høg på peren",
@@ -4281,8 +6885,29 @@
       ],
       "pos": "dialect",
       "order": 141,
-      "audio": "media/bergensk_hog_pa_peren_70f979.mp3",
-      "audioScript": "høg på peren. Ikkje vær så høg på peren."
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "høg på peren.",
+          "audioFile": "bergensk_hog_pa_peren_70f979__cfbdbe94e585.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Ikkje vær så høg på peren.",
+          "audioFile": "bergensk_hog_pa_peren_70f979__fa999f7aa472.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "høy på peren.",
+          "audioFile": "bergensk_hog_pa_peren_70f979__2e6346ae7a4d.mp3"
+        }
+      ]
     },
     {
       "lemma": "hon'n pitle!",
@@ -4314,8 +6939,29 @@
       ],
       "pos": "dialect",
       "order": 142,
-      "audio": "media/bergensk_hon_n_pitle__799c1d.mp3",
-      "audioScript": "hon'n pitle. Hon'n pitle, det va lenge siden!"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "hon'n pitle!",
+          "audioFile": "bergensk_hon_n_pitle__799c1d__799c1d4babdb.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Hon'n pitle, det va lenge siden!",
+          "audioFile": "bergensk_hon_n_pitle__799c1d__a15465f23bab.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "honen pitle.",
+          "audioFile": "bergensk_hon_n_pitle__799c1d__e976a1ffde8c.mp3"
+        }
+      ]
     },
     {
       "lemma": "Ka skjer?",
@@ -4343,8 +6989,22 @@
       ],
       "pos": "dialect",
       "order": 143,
-      "audio": "media/bergensk__a_skjer__c6bd5b.mp3",
-      "audioScript": "Ka skjer?. Ka skjer på staddaen i dag?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "Ka skjer?",
+          "audioFile": "bergensk__a_skjer__c6bd5b__c6bd5bfdf63a.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Ka skjer på staddaen i dag?",
+          "audioFile": "bergensk__a_skjer__c6bd5b__af319baa9106.mp3"
+        }
+      ]
     },
     {
       "lemma": "Koffer ikkje?",
@@ -4376,8 +7036,36 @@
       ],
       "pos": "dialect",
       "order": 144,
-      "audio": "media/bergensk__offer_ikkje__778273.mp3",
-      "audioScript": "Koffer ikkje?. Koffer ikkje bli med oss?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "Koffer ikkje?",
+          "audioFile": "bergensk__offer_ikkje__778273__778273260fb0.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Koffer ikkje bli med oss?",
+          "audioFile": "bergensk__offer_ikkje__778273__a98d3a512c02.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "koffor ikkje.",
+          "audioFile": "bergensk__offer_ikkje__778273__823477068e71.mp3"
+        },
+        {
+          "id": "variants-2-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "koffår ikkje.",
+          "audioFile": "bergensk__offer_ikkje__778273__8c2bda7c84fc.mp3"
+        }
+      ]
     },
     {
       "lemma": "Ka e tiss?",
@@ -4409,8 +7097,29 @@
       ],
       "pos": "dialect",
       "order": 145,
-      "audio": "media/bergensk__a_e_tiss__cdb005.mp3",
-      "audioScript": "Ka e tiss?. Ka e tiss borte ved porten?"
+      "audioSegments": [
+        {
+          "id": "word",
+          "label": "Uttale",
+          "field": "Audio",
+          "script": "Ka e tiss?",
+          "audioFile": "bergensk__a_e_tiss__cdb005__cdb005720df0.mp3"
+        },
+        {
+          "id": "example",
+          "label": "Eksempel",
+          "field": "Example",
+          "script": "Ka e tiss borte ved porten?",
+          "audioFile": "bergensk__a_e_tiss__cdb005__7779aa243fd4.mp3"
+        },
+        {
+          "id": "variants-1-1",
+          "label": "Variant",
+          "field": "Variants",
+          "script": "ka e' tiss.",
+          "audioFile": "bergensk__a_e_tiss__cdb005__869540313478.mp3"
+        }
+      ]
     }
   ],
   "voice": "Piper talesyntese (no_NO), synthetic speech; length scale 1.1; Bergen accent unverified where applicable"

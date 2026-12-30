@@ -18,3 +18,5 @@ Modifications include selecting learner senses, separating homonyms, correcting 
 
 
 Deck content and lexical adaptations: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Frequency evidence credits **Robyn Speer** and the upstream sources retained in [wordfreq-NOTICE.md](../../third_party/wordfreq-NOTICE.md). The public audio replaces the local Nora recordings; those recordings are not included.
+
+Audio update: each displayed form/tense, selected spelling variant, and example is synthesized as a separate replayable part using the same pinned voice. Examples, lexical sources, and attribution remain as recorded above.
