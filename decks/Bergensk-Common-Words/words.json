@@ -7122,5 +7122,6 @@
       ]
     }
   ],
-  "voice": "Piper talesyntese (no_NO), synthetic speech; length scale 1.1; Bergen accent unverified where applicable"
+  "voice": "Piper talesyntese (no_NO), synthetic speech; length scale 1.1; Bergen accent unverified where applicable",
+  "license": "CC-BY-SA-4.0"
 }

@@ -66,3 +66,7 @@ See [ATTRIBUTION.md](ATTRIBUTION.md), [SOURCES.md](../../SOURCES.md), and [LICEN
 Click the play button beside the desired form or example. Each tense, slash-separated alternative, selected spelling variant, and example is an independent spoken part; identical forms may share the same recording. The headword button reads only the headword. Descriptive notes and absent forms have no play button.
 
 Reimport this deck's updated `.apkg` and allow note/note-type updates to apply these controls to an existing import. IDs and field layout are retained. See [update and autoplay instructions](../../README.md#updating-an-existing-import).
+
+## Free reuse
+
+Software and presentation are **MIT**; study content and generated audio are **CC BY-SA 4.0**. Both permit commercial use, modification, and redistribution under their terms. Keep the applicable notices and source credits, and follow ShareAlike for content adaptations. See [LICENSE.txt](LICENSE.txt) and [the license guide](../../LICENSE.md).

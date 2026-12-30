@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Norsk Anki contributors
 """Migrate whole-card recordings to independently replayable forms and examples."""
 
 import copy

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Norsk Anki contributors
+
 import copy
 import sys
 import unittest

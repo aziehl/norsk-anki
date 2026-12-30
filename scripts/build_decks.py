@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Norsk Anki contributors
 """Build the three Anki decks from the editable, self-contained card snapshots."""
 
 import argparse
@@ -147,7 +149,12 @@ def write_preview(folder, schema, cards, css):
             for c in cards]
     payload = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     title = html.escape(schema["title"])
-    preview = """<!doctype html><html lang="en"><meta charset="utf-8">
+    preview = """<!doctype html>
+<!-- Software/presentation: MIT; study content/audio: CC-BY-SA-4.0.
+Content license: https://creativecommons.org/licenses/by-sa/4.0/
+__SOFTWARE_LICENSE__
+-->
+<html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>__TITLE__</title>
 <style>__CSS__
 body{margin:0;background:#f3f1e9;color:#183b36;font:16px system-ui}
@@ -186,7 +193,8 @@ flip.onclick=()=>{back=!back;draw()};document.getElementById('prev').onclick=()=
 document.addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName))return;
 if(e.code==='Space'){e.preventDefault();flip.click()}if(e.code==='ArrowLeft')move(-1);if(e.code==='ArrowRight')move(1);if(e.key==='/'){e.preventDefault();search.focus()}});apply();</script></html>
 """
-    preview = preview.replace("__TITLE__", title).replace("__CSS__", css).replace("__DATA__", payload)
+    preview = (preview.replace("__TITLE__", title).replace("__CSS__", css).replace("__DATA__", payload)
+               .replace("__SOFTWARE_LICENSE__", (ROOT / "LICENSE").read_text(encoding="utf-8").rstrip()))
     (folder / "Preview.html").write_text(preview, encoding="utf-8")
 
 

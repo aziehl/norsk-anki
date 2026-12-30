@@ -53,4 +53,6 @@ Build-time tools: [genanki 0.13.1](https://github.com/kerrickstaley/genanki) (MI
 
 ## Redistribution
 
+This collection is free software and open educational content. Original software, card templates/styles, and preview JavaScript are MIT-licensed. Deck content and generated audio are CC BY-SA 4.0. Both permit commercial use, modification, and redistribution under their respective terms. [LICENSE.md](LICENSE.md) specifies the component scopes; these grants retain the upstream attribution and ShareAlike obligations described here.
+
 Retain the source credits, modification notices, per-card Wiktionary links/history, and applicable CC BY-SA 4.0 terms when redistributing deck content or adaptations. The deck selection and editorial presentation are modifications of the attributed inputs. License links and full CC BY-SA 4.0 legal text are included under [licenses/](licenses/). Third-party source notices retain their own terms. Sources do not sponsor or endorse these decks.

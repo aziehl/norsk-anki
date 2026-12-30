@@ -1,5 +1,7 @@
 # Norsk Anki
 
+**Free software and open educational content:** [MIT software](LICENSE) · [CC BY-SA 4.0 decks and audio](LICENSE.md). Personal, educational, and commercial use, modification, and redistribution are permitted under these terms.
+
 Three Norwegian → English flashcard decks, with forms, one example sentence per card, an English meaning and example translation on the back, and embedded Norwegian speech.
 
 | Deck | Cards | Download |
@@ -22,7 +24,7 @@ Audio is newly synthesized with **Piper talesyntese (no_NO)**. Each headword, di
 
 [SOURCES.md](SOURCES.md) records source versions, credits, modifications, and licenses. Each deck has an `ATTRIBUTION.md`, and every card includes its references. Wiktionary contributor/history links and ShareAlike notices are retained. Required **Robyn Speer / wordfreq**, upstream corpus, and Universal Dependencies credits are included. All example sentences and translations were written for these decks; Tatoeba examples and external pronunciation recordings are not included.
 
-Deck content and lexical adaptations are **CC BY-SA 4.0**; build code is **MIT**. See [LICENSE.md](LICENSE.md). Speech model and dataset provenance are documented separately in [third_party/VOICE.md](third_party/VOICE.md). Upstream references do not imply endorsement.
+Software, card templates/styles, and browser-preview JavaScript are **MIT**. Deck content, examples/translations, and generated speech are **CC BY-SA 4.0**. Both licenses allow commercial use. Retain the applicable notices and source credits, and distribute content adaptations under the required ShareAlike terms. See [LICENSE.md](LICENSE.md) for the component-by-component scope and full license texts. Speech model and dataset provenance are documented separately in [third_party/VOICE.md](third_party/VOICE.md). Upstream references do not imply endorsement.
 
 ## Rebuild
 
