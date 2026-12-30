@@ -1,0 +1,2467 @@
+{
+  "bergensk_eg_d8c59e.mp3": {
+    "script": "eg. Eg bor i Bergen.",
+    "signature": "c7f4cc88555d1d1298627a9035a802be794a87dcd330761a6b5b5b26d27c7158",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.562,
+    "bytes": 21359,
+    "sha256": "ecfe7a79ab2b81ee124a0fd9bfa8ef662496c30770d6942e90c5288ceb851370",
+    "peakDbFS": -2.43,
+    "rmsDbFS": -19.35,
+    "clippedSamples": 0
+  },
+  "bergensk_ka_3ebb1c.mp3": {
+    "script": "ka. Ka vil du ha te middag?",
+    "signature": "b010fffbc3ba3ac821aeb411ba6354eb0fc61fdf514efbd0b223e96b066d276b",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.479,
+    "bytes": 20524,
+    "sha256": "67e022933224b9e3152a262023520eb8f1c095f52f0549933d1bee6cd3cdde84",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -20.02,
+    "clippedSamples": 0
+  },
+  "bergensk_kor_6c7031.mp3": {
+    "script": "kor. Kor ligger den nye butikken?",
+    "signature": "5a9285dc760aaf0f8f0b499ffacd6c08b8a806076ccc5e0262428428b320a41f",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.7,
+    "bytes": 22404,
+    "sha256": "e4ac5e6d564a259bad46a5e109987c5ec7d5641aabe6e7a6c7f899641ddc5dbe",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -18.22,
+    "clippedSamples": 0
+  },
+  "bergensk_kordan_e84926.mp3": {
+    "script": "kordan. Kordan kommer eg meg te sentrum?",
+    "signature": "a7824a8ab39258e41a790f30a0461935443bb232291167fa377b73f5fbb4bf82",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.048,
+    "bytes": 25121,
+    "sha256": "894d8b27b28b70b131e2a50cbf63bbeb1ceecae0bb7afd6ef79190dff1852690",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -18.82,
+    "clippedSamples": 0
+  },
+  "bergensk_koffer_8b538c.mp3": {
+    "script": "koffer. Koffer går bussen så tidlig?",
+    "signature": "94705cf6cd5a3838bd5c37033bf98f7b1a20394055ff3a9df762eede6408d6f7",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.176,
+    "bytes": 26166,
+    "sha256": "221488da1b701e883940cc19e767e812b943169964df869aa66936926ba83948",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -19.42,
+    "clippedSamples": 0
+  },
+  "bergensk_kem_208015.mp3": {
+    "script": "kem. Kem e det som banker på?",
+    "signature": "9a5018238dc1ec8ca6376bde9eead61e556166f3cef9888ce3a3c7d37ad70440",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.876,
+    "bytes": 23867,
+    "sha256": "6ee687839cd25639a3145ff453b311443624edb9447c61f18cf4e54831aa9907",
+    "peakDbFS": -2.29,
+    "rmsDbFS": -19.4,
+    "clippedSamples": 0
+  },
+  "bergensk_kalla_2e3b8c.mp3": {
+    "script": "kalla. Kalla bil har du kjøpt?",
+    "signature": "6aa99b8716b7d630c0b0dfdec255194016d1f7618c03508b8a8f6aaa393591d8",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.793,
+    "bytes": 23031,
+    "sha256": "b8dacec4788eef29d5340d3fad587ddd5c228766dc3a772c8e5ab939d6ecd806",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -21.0,
+    "clippedSamples": 0
+  },
+  "bergensk_hon_0c11c4.mp3": {
+    "script": "hon. Hon venter på oss utenfor.",
+    "signature": "02c5ac9a8cdd5f7b79f21beb330bed2297153db13fe138da7981dd746715f73a",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.932,
+    "bytes": 24285,
+    "sha256": "6e7f8d4267217dd0d06f0c41f3ca9f9591b312cd835452ab934e0c8506106154",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -19.41,
+    "clippedSamples": 0
+  },
+  "bergensk_dokkar_ee93e9.mp3": {
+    "script": "dokkar. Skal dokkar være med på tur?",
+    "signature": "b8da7a6305f16e25082eef1005c5515aa42e4f1018170cb3cd353b0c7a6f77d8",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.06,
+    "bytes": 25330,
+    "sha256": "b2d2971d21377fe5031b63b4f98cd5f33753ce89bde1564ee46b9fa23526793e",
+    "peakDbFS": -2.4,
+    "rmsDbFS": -19.93,
+    "clippedSamples": 0
+  },
+  "bergensk_hannes_6f4560.mp3": {
+    "script": "hannes. Eg har lånt sykkelen hannes.",
+    "signature": "04cf4e4a0b8974ff104ec707ec97dec3c246eca1804d7599661f3c415cb31e45",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.315,
+    "bytes": 27211,
+    "sha256": "4edfe6b0eae905e5ec627db8d700643801661fb3b6b0f7d2d63adfe8096289bd",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -17.44,
+    "clippedSamples": 0
+  },
+  "bergensk_honnes_8bdd42.mp3": {
+    "script": "honnes. Jakken honnes henger ved døren.",
+    "signature": "df41befcf9248ad65bec31880d9dc20be97ce3866040b31e4c13ba9dc87cc83e",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.361,
+    "bytes": 27629,
+    "sha256": "a5cd2abf9f38a29b37033eb93327fba29739c53f49bf8737a4f7e9e9e0b8bb6d",
+    "peakDbFS": -2.3,
+    "rmsDbFS": -18.83,
+    "clippedSamples": 0
+  },
+  "bergensk_dies_fff9f2.mp3": {
+    "script": "dies. Det e bilen dies som står der.",
+    "signature": "76bdeccaa626263d6834b0b03cdfe9c9ba27b8802a321d02f91e55efea4acbab",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.141,
+    "bytes": 25957,
+    "sha256": "959160a3db8e1232ef78fd6104067850ce5b0e6de82762b4f389f781da8e537e",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -18.48,
+    "clippedSamples": 0
+  },
+  "bergensk_nokke_c913e4.mp3": {
+    "script": "nokke. Vil du ha nokke å drikke?",
+    "signature": "7ff5ccd99442915f64b9cf079e40056acd3df592cfce1a23eb203c8cb48144a6",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.723,
+    "bytes": 22613,
+    "sha256": "6b24e360643964a3c1a05dd3c0d1c764920a0333028e83220608cb3fcddbf8b6",
+    "peakDbFS": -2.43,
+    "rmsDbFS": -18.68,
+    "clippedSamples": 0
+  },
+  "bergensk_nokken_fce944.mp3": {
+    "script": "nokken. E det nokken som vil bli med?",
+    "signature": "56e02cc0c86df4ab3365b1b7afbbf4af8eb46136e1dbaa126488c9f6d241ea5d",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.932,
+    "bytes": 24285,
+    "sha256": "9bfe87f7163ebee6477b2999b2b9e8929cc24a29bf8acf89bcacb5086e6c931e",
+    "peakDbFS": -2.3,
+    "rmsDbFS": -19.25,
+    "clippedSamples": 0
+  },
+  "bergensk_ikkje_62292b.mp3": {
+    "script": "ikkje. Eg finner ikkje nøklene mine.",
+    "signature": "cb12e737155144e98084b5c144b0cd7735fe4c32c61fa9f0e3e3861abd08b0bc",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.085,
+    "bytes": 25539,
+    "sha256": "33a6bdc7fcbfec7ef1ab395b58b6a823ef6b3063f53c9b592a41e0cf27f55ad4",
+    "peakDbFS": -2.33,
+    "rmsDbFS": -18.33,
+    "clippedSamples": 0
+  },
+  "bergensk_e_3f79bb.mp3": {
+    "script": "e. Eg e klar te å gå.",
+    "signature": "81823a9f3a7159adc29c2ac00f2055881f11ee2575c512ab5c752bcda841d6dd",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.234,
+    "bytes": 26584,
+    "sha256": "f15f380af48ab6aad5938be0ef7481f6efa5f4e1c9c67f83c08f3de01560c541",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -17.71,
+    "clippedSamples": 0
+  },
+  "bergensk_va_198dea.mp3": {
+    "script": "va. Det va fint vær i går.",
+    "signature": "9e950f524b23103efead862c635777f91c8142c72d00a1de7f4b14017c05e9f2",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.793,
+    "bytes": 23031,
+    "sha256": "b5851cf38eb51993b29f4507263d41511787ee6e00885dd18f4bdeb3ac4b3c97",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -18.74,
+    "clippedSamples": 0
+  },
+  "bergensk_ska_15d3a5.mp3": {
+    "script": "ska. Vi ska møtes ved stasjonen.",
+    "signature": "d7e60be0187355999377063256f962672eac8d0f50f879c1613df4d30ca4f414",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.118,
+    "bytes": 25748,
+    "sha256": "e752b136716662976dc3926da7eb80621806cb526d228ac37ace93efd901c6dc",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -19.78,
+    "clippedSamples": 0
+  },
+  "bergensk_te_2d6c9a.mp3": {
+    "script": "te. Eg går te butikken no.",
+    "signature": "45db037121d32860ec6a8fcd7c50ce668e0c312cf7c6ff79361fb61afa53a03c",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.711,
+    "bytes": 22404,
+    "sha256": "4739583e1959ad9f31a0782221f3b15a2d5dd1e14876e3559f4ed45ad649bc1d",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -19.08,
+    "clippedSamples": 0
+  },
+  "bergensk_no_939029.mp3": {
+    "script": "no. No må vi finne bussen.",
+    "signature": "71cf61c32ebfc4436073dba56af63bc7f511acb1a8c9867e57f9d19808cf5089",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.746,
+    "bytes": 22822,
+    "sha256": "d1cb776e6645107be0c3599ca98a25cb0542ae05f156398a3d6f55ac8ebc29c5",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -17.46,
+    "clippedSamples": 0
+  },
+  "bergensk_da_8dd8ce.mp3": {
+    "script": "då. Då eg kom, va alle klare.",
+    "signature": "15b36bd9c9ab6c6e5b5d332ceae589c0ce2a609ced7f0461def570462a8c8f80",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.582,
+    "bytes": 29510,
+    "sha256": "532ef0baf760c97c9b1b6c0451ebe45cca02e8615dd0859c23a258d1e2ab07d7",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -17.59,
+    "clippedSamples": 0
+  },
+  "bergensk_heme_a83310.mp3": {
+    "script": "heme. Eg blir heme i kveld.",
+    "signature": "6fc10183652900e5fd8cffd344ba92e1a9db69accb92aab3fec013cf496c8606",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.876,
+    "bytes": 23867,
+    "sha256": "c97d49efc6161ae079127ca6a742f7ca4eee02dcf8211780cd4c3f11a67e5972",
+    "peakDbFS": -2.24,
+    "rmsDbFS": -18.39,
+    "clippedSamples": 0
+  },
+  "bergensk_ner_c8e676.mp3": {
+    "script": "ner. Vi går ner te sjøen.",
+    "signature": "88838bd9ddd007f429f9003f23cab3d0f080345d4f474fb86cc77e4a52f57f1e",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.793,
+    "bytes": 23031,
+    "sha256": "9b69a5212ace2afa52e5f63c28b0912128aa88e80735dc36e7202603b1996f06",
+    "peakDbFS": -2.33,
+    "rmsDbFS": -17.65,
+    "clippedSamples": 0
+  },
+  "bergensk_vekke_4fb2d1.mp3": {
+    "script": "vekke. Nøklene mine e helt vekke.",
+    "signature": "f597e9da1eac38d95895bb09aa0a6e6e7d3199b4d03529945f4b6fef9a2f1451",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.489,
+    "bytes": 28674,
+    "sha256": "1baf55637fd84ad36b44223edbe15952626908ea8ec13c9c69ad6d9a3721b652",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -19.44,
+    "clippedSamples": 0
+  },
+  "bergensk_assa_f4244f.mp3": {
+    "script": "åsså. Eg vil åsså være med.",
+    "signature": "0a7d138cdb2ebcd8a9b12f99b16b1e29e0e2a222119e4666c6963f874f2abb7d",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.676,
+    "bytes": 22195,
+    "sha256": "d56ce0068b9b0c05d4d0ca304dcf6e6e65214a7c89f746c33e1eb4435aac8bdc",
+    "peakDbFS": -2.4,
+    "rmsDbFS": -17.75,
+    "clippedSamples": 0
+  },
+  "bergensk_vi_kje_d13c6a.mp3": {
+    "script": "vi'kje. Eg vi'kje gå ut i regnet.",
+    "signature": "ddf3d7a32de918cd6e7556063397456f32f8d3e68e6a89a0b2b6fc576982f2bd",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.582,
+    "bytes": 29510,
+    "sha256": "02cd2425035aab58c8b311f29252e572b621c1cc745a777c0791e0c4fd67af0a",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -18.3,
+    "clippedSamples": 0
+  },
+  "bergensk_va_kje_27c986.mp3": {
+    "script": "va'kje. Det va'kje meningen å komme seint.",
+    "signature": "719ffc3989965ab9578226a4ba9b0b9a40a44b906eeb7a334f8d32dcbcdacfc4",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.524,
+    "bytes": 28883,
+    "sha256": "c2a95b27da133ef3e7a639f0e805c4ca8399da4c71ae3f8d7d44572a1e57481c",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -19.42,
+    "clippedSamples": 0
+  },
+  "bergensk_ha_kje_0c02f7.mp3": {
+    "script": "ha'kje. Eg ha'kje med meg paraplyen.",
+    "signature": "146e79f4352add899f1dbd7b6f62dbb431387b92456b2d331b213907945342b0",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.385,
+    "bytes": 27838,
+    "sha256": "5643818295e89832f69fd9c791e118bb28c471e0c92d289dc06770ec0e2db17f",
+    "peakDbFS": -2.26,
+    "rmsDbFS": -17.86,
+    "clippedSamples": 0
+  },
+  "bergensk_gid_kje_090fdd.mp3": {
+    "script": "gid'kje. Eg gid'kje å vente lenger.",
+    "signature": "a4d229db9c403aed917ea664944e7102c684ac6e7dcf135caa0ad0714ae0d679",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.211,
+    "bytes": 26375,
+    "sha256": "e7663ff6598a605ccb6945beb13c5b40e06e591a9909df796effb49f13ea5625",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -17.47,
+    "clippedSamples": 0
+  },
+  "bergensk_tjommi_360a27.mp3": {
+    "script": "tjommi. Tjommien min bor rett borti gaten.",
+    "signature": "dfb28811e66a632e07b33791c90dee246c07b9b96c4e93f0158344221bdbd448",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.338,
+    "bytes": 27420,
+    "sha256": "bddc6782faeb988b06e4130935b05a2ef16600c1e64f7dc7bcf04d0a642f1584",
+    "peakDbFS": -2.21,
+    "rmsDbFS": -17.38,
+    "clippedSamples": 0
+  },
+  "bergensk_hallaien_54e9ac.mp3": {
+    "script": "hallaien. Hallaien, lenge siden eg har sett deg!",
+    "signature": "179bda385a34d305267c4a43b98a41f4f1e37739333dca8d606d77a05b501394",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.35,
+    "bytes": 27629,
+    "sha256": "8922b3e49154a82c1054b737e543cb7806e3e0ce8fbbc1b5649bc74e79303d81",
+    "peakDbFS": -2.29,
+    "rmsDbFS": -16.86,
+    "clippedSamples": 0
+  },
+  "bergensk_boss_a5e7c0.mp3": {
+    "script": "boss. Kan du ta med bosset ut?",
+    "signature": "253cea26a7f265df09250f7bd5337e38f72d16d28a47cc52b2b54bc0bd2040a5",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.876,
+    "bytes": 23867,
+    "sha256": "6548a91a23401df555de62d3ee9ebe04babce7cca3f47195a36d6628c84709c5",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -20.47,
+    "clippedSamples": 0
+  },
+  "bergensk_bekkalokk_3b2581.mp3": {
+    "script": "bekkalokk. Det ligger et bekkalokk midt i veien.",
+    "signature": "b563856c98faf5d7cc5dba27b885ccfe959c4c83f9bf575fb5f1f70beabf0a0f",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.536,
+    "bytes": 29092,
+    "sha256": "b2a8ba630895b1da484f075de4e24f07dfe078afff5e5f334897dcdfac3a7f5d",
+    "peakDbFS": -2.22,
+    "rmsDbFS": -19.76,
+    "clippedSamples": 0
+  },
+  "bergensk_smau_5540d2.mp3": {
+    "script": "smau. Vi gikk gjennom et smau bak husene.",
+    "signature": "cd55c8f513ddcef9fbae80d1110c483c682ed568a9ea0305470a575cf2a46de1",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.663,
+    "bytes": 30137,
+    "sha256": "653044dcac6233d88103295c5c6ed226ec9ad3e7ccf48b7169c5fd4d6aa9736a",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -17.32,
+    "clippedSamples": 0
+  },
+  "bergensk_disse_26fecb.mp3": {
+    "script": "disse. Barnet sitter på en disse i parken.",
+    "signature": "65f65d98bdf871483f01257ed85f56ac2c0e9796d4cc732af513ae3470dc66ef",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.559,
+    "bytes": 29301,
+    "sha256": "f140e8ad04a9d2f4f8a54dff6c6c2fd42557861489f7c7050b955add8521eda5",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -19.1,
+    "clippedSamples": 0
+  },
+  "bergensk_undikk_114598.mp3": {
+    "script": "undikk. Eg må pakke en ren undikk.",
+    "signature": "b45b77d9ae77e7ad511bc0153a92f347e9df4ba159124f33e6c268a6df9dd2d9",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.338,
+    "bytes": 27420,
+    "sha256": "7584b327b41cfae3919787ea0accdaa8654a0d13facb9a8b5c0f8542a3b944bd",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -17.39,
+    "clippedSamples": 0
+  },
+  "bergensk_labber_6dd349.mp3": {
+    "script": "labber. Eg trenger tørre labber etter turen.",
+    "signature": "37e258f61c2d5ace97cd1c54f3aa68dde36065bbd36963276cb2c32aebc441c4",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.547,
+    "bytes": 29092,
+    "sha256": "8181bb2e12d86e88cb36ce81826b00ef66183ed5d6e8a4bb3b3162baf7f357ce",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -18.9,
+    "clippedSamples": 0
+  },
+  "bergensk_kjik_b56f88.mp3": {
+    "script": "kjik. Hon kommer sammen med kjiket sitt.",
+    "signature": "aa754f90cb11531c65c7dc2da83c13f9984db5af23e15a01d6e549d723ef7a33",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.617,
+    "bytes": 29719,
+    "sha256": "69c72e7c9fefc7a302055c869be3bee5954653fbe53249a7e7c5c482ce35e35b",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -19.48,
+    "clippedSamples": 0
+  },
+  "bergensk_kjuagutt_de5482.mp3": {
+    "script": "kjuagutt. Han va en ekte kjuagutt som liten.",
+    "signature": "83d350b489be7b00846ce58fd3aba85d10070f9963916decc117e11c64ce28a6",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.954,
+    "bytes": 32435,
+    "sha256": "ec8e540db0984b0345a66074c317cbf6584f94774547bbcb57f2df1dc49cc2d8",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -17.45,
+    "clippedSamples": 0
+  },
+  "bergensk_madammen_c6ebe6.mp3": {
+    "script": "madammen. Eg må høre med madammen først.",
+    "signature": "a2a49112e5fc04966eeb4733a590969f552a284bfefd9be09efcd82d3011ab2b",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.466,
+    "bytes": 28465,
+    "sha256": "bd0f5fd31a2dfb85b0877188170a18763421916eeaf7b8542c1a832e8948a358",
+    "peakDbFS": -2.41,
+    "rmsDbFS": -16.68,
+    "clippedSamples": 0
+  },
+  "bergensk_naien_23e375.mp3": {
+    "script": "naien. Eg fryser på naien i vinden.",
+    "signature": "14d781d2d95654efb8958c23911089010567ed5ea9f0d92e7d36b23ace1de38f",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.42,
+    "bytes": 28047,
+    "sha256": "4173a5d2b32038ee469b8c082cd9ee4e2264e10c71d227215e02b097f8796273",
+    "peakDbFS": -2.46,
+    "rmsDbFS": -17.12,
+    "clippedSamples": 0
+  },
+  "bergensk_bennaren_4cfea7.mp3": {
+    "script": "bennaren. Vi stopper på bennaren før vi drar.",
+    "signature": "a684a031ab230d45021b3410c2bf46f9cd86e51470afaebff34f86068dfba501",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.42,
+    "bytes": 28047,
+    "sha256": "b75c40b1a307c01d717e7042a493cef045704308d468bc7bc7b23934e9aa7c79",
+    "peakDbFS": -2.41,
+    "rmsDbFS": -17.39,
+    "clippedSamples": 0
+  },
+  "bergensk_buddaren_aad16a.mp3": {
+    "script": "buddaren. Eg stikker innom buddaren på veien.",
+    "signature": "b6b879e351952ee8fe16892b48cad57ef7f43c9325e884ec46085ad0cfa6fe10",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.524,
+    "bytes": 28883,
+    "sha256": "b542b3b519605c964a0eb46dc1697dba19059821550296126b06a938bbf0e705",
+    "peakDbFS": -2.3,
+    "rmsDbFS": -17.57,
+    "clippedSamples": 0
+  },
+  "bergensk_snop_2e7d26.mp3": {
+    "script": "snop. Vi kjøper litt snop te helgen.",
+    "signature": "802b0d3a9f42b688d0b16c1d90e595c03b045dac6a3f19acbc9ac4619ce09d1b",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.361,
+    "bytes": 27629,
+    "sha256": "3cca9574a9d2dd93d9bc1d77a464ea726c76bc843afda1fba2b42a43c67d84e4",
+    "peakDbFS": -2.31,
+    "rmsDbFS": -19.06,
+    "clippedSamples": 0
+  },
+  "bergensk_blautis_8561ce.mp3": {
+    "script": "blautis. Det blir blautis i gebursdagen.",
+    "signature": "44b8f24c7a1ab9fbae5693ca53c0f3ec37fd7b77861f1fbf25a92aeac7080285",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.663,
+    "bytes": 30137,
+    "sha256": "254db46feae8cd82bce100b09f9b9ef8696ee3b854b1158d363affbb0f492122",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -17.98,
+    "clippedSamples": 0
+  },
+  "bergensk_tebrod_87b818.mp3": {
+    "script": "tebrød. Eg tar et tebrød te kaffien.",
+    "signature": "fa33d8ba03ff765a6388ccc9c2c393edf134fa881b32e55cc3c24ab092bff4c2",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.234,
+    "bytes": 26584,
+    "sha256": "8755d795ae560223f7ac2e24ee1c93337a6d5ede4d19b380ae90a69d835baa90",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -19.71,
+    "clippedSamples": 0
+  },
+  "bergensk_sos_c09461.mp3": {
+    "script": "sos. Vil du ha mer sos på maten?",
+    "signature": "b01a60b89ae86cd6a74a7421e169bb1a7c8baa1df6f69cc646a904b987256ea0",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.118,
+    "bytes": 25748,
+    "sha256": "d25b3d86f06b35809f34ce3eaf8afe0846a2b97a1f544e1408b5c85470e4d073",
+    "peakDbFS": -2.24,
+    "rmsDbFS": -19.3,
+    "clippedSamples": 0
+  },
+  "bergensk_myggel_93796e.mp3": {
+    "script": "myggel. Det e myggel på det gamle brødet.",
+    "signature": "d3b61ac6885f3ce0eb84c5250a9c4ca50d547c14b48cc96adcd9b79c422ef86f",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.385,
+    "bytes": 27838,
+    "sha256": "e754691b63142aa554d000d200810772ef634981318cf883a15065b8247d7132",
+    "peakDbFS": -2.4,
+    "rmsDbFS": -17.33,
+    "clippedSamples": 0
+  },
+  "bergensk_noyel_0d23fb.mp3": {
+    "script": "nøyel. Eg trenger en nøyel te døren.",
+    "signature": "44d6df0ae0d75a666f8ada492af2ed5263f056c4b4271b6a1c852b7551a6ca73",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.385,
+    "bytes": 27838,
+    "sha256": "4d0f6dc3f0ccfa1c5dc7f15c5815e75046e01a0f7cd4407b2e15507f1934ffba",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -17.08,
+    "clippedSamples": 0
+  },
+  "bergensk_brele_9c4b98.mp3": {
+    "script": "brele. Hunden liker å brele når vi kommer hem.",
+    "signature": "67968e87821272038e536b93b3567f1e0c57a57d340ce4ef6896774386a20183",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.327,
+    "bytes": 27420,
+    "sha256": "f008076fc9129531eaffda60c6f239a8809d28710c1f19475c95b356c16af545",
+    "peakDbFS": -2.43,
+    "rmsDbFS": -17.5,
+    "clippedSamples": 0
+  },
+  "bergensk_belite_f2da09.mp3": {
+    "script": "belite. Du må belite deg når du taper.",
+    "signature": "973b438aa5c4888943b0dc65af2b9ecc34a3dfba7dde50471b002f7e5780e172",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.294,
+    "bytes": 27211,
+    "sha256": "861af80b0a99b92456212b3c4c63a861808d90f41b86f5b98074f50f185a02c9",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -18.54,
+    "clippedSamples": 0
+  },
+  "bergensk_tidi_c6aef3.mp3": {
+    "script": "tidi. Han fortalte en grådig tidi historie.",
+    "signature": "fbdaad350a1eb037453001c6bad687ba02da39a8d1bf6e8bc3f3d1b1f2322857",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.466,
+    "bytes": 28465,
+    "sha256": "d78c824010bb4f908d4ada1bed71abce752eb775ac3d29c156a4b79bddd37820",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -17.71,
+    "clippedSamples": 0
+  },
+  "bergensk_gradig_ed0a56.mp3": {
+    "script": "grådig. Det e grådig fint vær i dag.",
+    "signature": "2514e0d621a1926c0ba6b530e46cebef622219a9f7e134580729a33dd8db7546",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.524,
+    "bytes": 28883,
+    "sha256": "632f2e1ddb63f2569f384e6d0a890a2833fcff0147c15dae223e7fcc377112ea",
+    "peakDbFS": -2.31,
+    "rmsDbFS": -18.0,
+    "clippedSamples": 0
+  },
+  "bergensk_loyen_5060e9.mp3": {
+    "script": "løyen. Det va en løyen lyd fra motoren.",
+    "signature": "043ba349890d9f1786ab803d74f03ac05e8b3142b6f79323807547cd7a78365a",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.582,
+    "bytes": 29510,
+    "sha256": "c1459971805a7be6409c5d4e081a4ab8de424312494569537495388894a004be",
+    "peakDbFS": -2.44,
+    "rmsDbFS": -17.54,
+    "clippedSamples": 0
+  },
+  "bergensk_lokrull_ef0a50.mp3": {
+    "script": "løkrull. Ikkje vær en løkrull i trafikken.",
+    "signature": "85de3be32b55c2b7309de8337afcfa601fd984ba736bc16c3e047621d2422fb2",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.594,
+    "bytes": 29510,
+    "sha256": "08fae5315d4704eef1e99afd75d6192695c59a2920b739b6638fd59d4070e2a0",
+    "peakDbFS": -2.29,
+    "rmsDbFS": -18.19,
+    "clippedSamples": 0
+  },
+  "bergensk_homlepong_29948d.mp3": {
+    "script": "homlepong. Den homlepongen glemte sin egen sekk.",
+    "signature": "84a8f0452577461c5a262574a71f6f61fc6475a31d4e3ebd138d0c09fee36589",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.896,
+    "bytes": 32017,
+    "sha256": "793d8e8da72e4c759e8b6ec3fb55de83b00b43c1d02eef056babc5268bb733d8",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -17.89,
+    "clippedSamples": 0
+  },
+  "bergensk_rabbagast_4068db.mp3": {
+    "script": "rabbagast. Den lille rabbagasten sitter aldri i ro.",
+    "signature": "86c251e2f8fa82aaf84198fdb84707eb60c93653df936e54a0bc7111e0cc93e3",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.186,
+    "bytes": 34316,
+    "sha256": "ba94839213528a7024ddea467e9d36d4adc505ab2ea2744d48c1854fcb975858",
+    "peakDbFS": -2.41,
+    "rmsDbFS": -18.55,
+    "clippedSamples": 0
+  },
+  "bergensk_brelete_951495.mp3": {
+    "script": "brelete. Katten blir brelete når eg sitter i sofaen.",
+    "signature": "d9d18842b0c1b8c68c6cd05fafab3f31507a4a463762914c5309944108dd227c",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.058,
+    "bytes": 33271,
+    "sha256": "03e424312c73b6c0d0a9b28d114b1969abfe7dc763246c08f53dd4b263cb59b3",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -18.61,
+    "clippedSamples": 0
+  },
+  "bergensk_luddig_8a1d1e.mp3": {
+    "script": "luddig. Det va luddig å ta med ekstra labber.",
+    "signature": "3bb729e6b356adcf7d0ea4f75f2cb6e41525821afb555f91990e42f0d8a70f9c",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.478,
+    "bytes": 28674,
+    "sha256": "2bcbe8307504a8ff53383143fc4a02313690500789fa12a70d1deba31a09b6af",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -19.55,
+    "clippedSamples": 0
+  },
+  "bergensk_manebedotten_e199b0.mp3": {
+    "script": "månebedotten. Eg ble månebedotten da eg så gaven.",
+    "signature": "ebeea082cc9a4cd89412e0bfa865adb16921a04ca6ca9b57b2ed7bc025346b7d",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.07,
+    "bytes": 33271,
+    "sha256": "d6d038d0075019c42d156bd45cc7c6470ad3335304c297086ae72963fdf9e15c",
+    "peakDbFS": -2.33,
+    "rmsDbFS": -17.67,
+    "clippedSamples": 0
+  },
+  "bergensk_molefonken_1d273d.mp3": {
+    "script": "molefonken. Han ble molefonken da turen ble avlyst.",
+    "signature": "bd53d8f103c42bc5d50be6d52143c18a879c8d176e973476628c43906b562e13",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.234,
+    "bytes": 34734,
+    "sha256": "5c94a0e32c17bc501a9836dd8bee0d3a0907638211ad532946747f33d960f9a2",
+    "peakDbFS": -2.23,
+    "rmsDbFS": -17.41,
+    "clippedSamples": 0
+  },
+  "bergensk_slokket_79718f.mp3": {
+    "script": "sløkket. Eg va helt sløkket og tok feil buss.",
+    "signature": "982da0e6bc018c2bc7733a15b1aab1574a8a962ed21b71d312687bd33192e25b",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.0,
+    "bytes": 32853,
+    "sha256": "3953155a0ca5f279959e39f42b06e0ce17efb7f0751b4af5f364b40a2e8642ce",
+    "peakDbFS": -2.21,
+    "rmsDbFS": -19.38,
+    "clippedSamples": 0
+  },
+  "bergensk_kjitli_1770e9.mp3": {
+    "script": "kjitli. Eg e kjitli under føttene.",
+    "signature": "5deeb0f2f435e95f51c8efb9b9711106da70058cd69e8a2a623238460594dd31",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.315,
+    "bytes": 27211,
+    "sha256": "1b414908e093bf90db68dbb263312bb52c687c3baaa338310276dddd0a1e9659",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -18.43,
+    "clippedSamples": 0
+  },
+  "bergensk_knas_340fe6.mp3": {
+    "script": "knas. Han e en knas kar å jobbe med.",
+    "signature": "466112d445d4000db508ca513c31385cd1d17dccbf8c21d33f516ee2c4fc6e79",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.234,
+    "bytes": 26584,
+    "sha256": "74023c210ddee26a0f6518b42677b22d0449effc4052eb82b930f1d9af14b45b",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -18.06,
+    "clippedSamples": 0
+  },
+  "bergensk_kleimet_4b6586.mp3": {
+    "script": "kleimet. Eg blir kleimet på hendene av deigen.",
+    "signature": "15a49b0d9ea5b67726f5bea5ef026081ece442e477974d505643756f8770e182",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.489,
+    "bytes": 28674,
+    "sha256": "0286ec207d80de53946a58c48a0f7b04875af651a0575a7b0bc402d1eb696b65",
+    "peakDbFS": -2.12,
+    "rmsDbFS": -18.71,
+    "clippedSamples": 0
+  },
+  "bergensk_hottalaus_964b89.mp3": {
+    "script": "hottalaus. Eg e litt hottalaus når eg e trøtt.",
+    "signature": "a79208feff00cae749417d1ba5b798ab98d3729f842bd144e607067780155c2b",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.07,
+    "bytes": 33271,
+    "sha256": "541a06ebdd88762bd3ac431ccd31c08be5782b0209acfbd6d6a55085f713db8d",
+    "peakDbFS": -2.4,
+    "rmsDbFS": -18.29,
+    "clippedSamples": 0
+  },
+  "bergensk_pikyranes_3c07d0.mp3": {
+    "script": "pikyranes. Det e et pikyranes lite rom.",
+    "signature": "296c3455ec422cec8ec472ab16beb4a58018858bbe553be25e7c3f581a0ed1da",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.93,
+    "bytes": 32226,
+    "sha256": "9816b6b64fa43bec04e6bbf6cee38d4f2dd0bb22ca8d16e26210b676b0949c20",
+    "peakDbFS": -2.3,
+    "rmsDbFS": -18.43,
+    "clippedSamples": 0
+  },
+  "bergensk_opplett_32b254.mp3": {
+    "script": "opplett. No e det opplett, så vi kan gå ut.",
+    "signature": "35f3928b790210185968640d5c8df4f3c16069367b8a7bdf5ebc7f1f1094a507",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.896,
+    "bytes": 32017,
+    "sha256": "5e0a8406586d499c461f9435feccabfdb8c376b3ef4706bb8bd063f0591fd18b",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -20.08,
+    "clippedSamples": 0
+  },
+  "bergensk_valleslette_f007b5.mp3": {
+    "script": "valleslette. Det kom valleslette på turen i går.",
+    "signature": "b9ae66b3a68911ff1a8f2725bd34c425121655efeadd4a478d75becb0f2a88a3",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.791,
+    "bytes": 31181,
+    "sha256": "8d40fa3bd2a89d59b2630c0569835692a037f036b4dacd1c4573166f8102651d",
+    "peakDbFS": -2.31,
+    "rmsDbFS": -18.95,
+    "clippedSamples": 0
+  },
+  "bergensk_pose_350a32.mp3": {
+    "script": "pøse. Det kommer te å pøse i hele kveld.",
+    "signature": "4e65b3f8ec68e4e7447158e06631781b058f381795705f7ac4d5f66e9d3daeba",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.338,
+    "bytes": 27420,
+    "sha256": "93cfb626bda2541c4b9c03e8ba06150b537f178918d778e9b4fa8cabc5aa804f",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -18.48,
+    "clippedSamples": 0
+  },
+  "bergensk_sneken_da5a47.mp3": {
+    "script": "sneken. Vinden e grådig sneken i dag.",
+    "signature": "a88ff242ea1e69f022c820f7c447c478740e8e2e74221ad7b318f22a2345f501",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.698,
+    "bytes": 30346,
+    "sha256": "ad6c0e1ae3c271273029635caff2677c7e87a72c98d3d5f25bd726fcdb024e87",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -17.64,
+    "clippedSamples": 0
+  },
+  "bergensk_kveppe_9aa4dd.mp3": {
+    "script": "kveppe. Eg kommer te å kveppe hvis du roper.",
+    "signature": "4925b3bfa0904546afd843bb261ed885a69d2a1445b799248c6b61afd4bbaae1",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.269,
+    "bytes": 27002,
+    "sha256": "e0d7452d5fd75ff63d54c7ebce02732051ffaa8b23af36af167a4116c55990f0",
+    "peakDbFS": -2.28,
+    "rmsDbFS": -20.04,
+    "clippedSamples": 0
+  },
+  "bergensk_drole_7bf3bd.mp3": {
+    "script": "drøle. Du må slutte å drøle no.",
+    "signature": "1c720db5290fdf099449d5e7aa43562f5d4b873730ac6cb9a7dad37a465099aa",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.92,
+    "bytes": 24076,
+    "sha256": "86154ad9b51278f3d6c8f2e4cf61ea81c15da238287175384519637a37003227",
+    "peakDbFS": -2.32,
+    "rmsDbFS": -17.67,
+    "clippedSamples": 0
+  },
+  "bergensk_tyte_88a056.mp3": {
+    "script": "tyte. Kan du slutte å tyte et øyeblikk?",
+    "signature": "224843084641bccb0ed04ae6dfe43067fcc768c362f52080f307512638786caf",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.373,
+    "bytes": 27838,
+    "sha256": "9fb84a8afe6deac2afa9553ca58f9c74eed4a14504663a363f0fcd7cbad70d2c",
+    "peakDbFS": -2.31,
+    "rmsDbFS": -18.7,
+    "clippedSamples": 0
+  },
+  "bergensk_hipse_df6c60.mp3": {
+    "script": "hipse. Kan du hipse sekken opp på hyllen?",
+    "signature": "1860a3024113aa11bf5ddf02363932873abfa821c34c793e5a996034c98d54e1",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.269,
+    "bytes": 27002,
+    "sha256": "bc9cd569acd608decbc097e51b122a26aa6a8bc0aee30eb567ac3ddd45d3ca00",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -18.93,
+    "clippedSamples": 0
+  },
+  "bergensk_prikkevere_f34d6b.mp3": {
+    "script": "prikkevere. Eg ska prikkevere tingene mine før vi går.",
+    "signature": "3123f47783964a391924ece815625774077a5cc6d93567b8553f45f18f6bb63a",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.756,
+    "bytes": 30764,
+    "sha256": "4fdf03476cb36c0e98cb86d00ab98d0ebfcc3efcb9d7a6b59debc8b853cb42e9",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -17.78,
+    "clippedSamples": 0
+  },
+  "bergensk_sjaine_3b973e.mp3": {
+    "script": "sjaine. Vi ska sjaine stuen før besøket.",
+    "signature": "5d5068c7d8d9a26671a2d1c6ada66984611888f3e177dde1565efe45d8ead7b1",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.547,
+    "bytes": 29092,
+    "sha256": "d688b37764f41f029e29fec22e35d779b3663831b3dcc481b87d35081f715a8d",
+    "peakDbFS": -2.29,
+    "rmsDbFS": -17.62,
+    "clippedSamples": 0
+  },
+  "bergensk_mast_5dc740.mp3": {
+    "script": "mast. Eg mast nøklene på veien.",
+    "signature": "edd0780995ced70b028c813eccf497a64be41bf3b59ed62fbcbb5706f82d5f97",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.385,
+    "bytes": 27838,
+    "sha256": "245115d05ef236b725a45a35788aace73588a918a6032ac64a49f3d0ab84dcdc",
+    "peakDbFS": -2.3,
+    "rmsDbFS": -18.5,
+    "clippedSamples": 0
+  },
+  "bergensk_dotte_498468.mp3": {
+    "script": "dotte. Eplet har dotte på golvet.",
+    "signature": "929d19d0381c694101f330ff91a3c304f40f4e6bae4ec5ed3725e01e3f8f8abc",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.222,
+    "bytes": 26584,
+    "sha256": "82f1df61acb9addcd1cc98d0c3d2f6edea0edecf2d61cee59e922c5111fdc909",
+    "peakDbFS": -2.27,
+    "rmsDbFS": -19.61,
+    "clippedSamples": 0
+  },
+  "bergensk_stompen_735b90.mp3": {
+    "script": "stompen. Hon datt på stompen i snøen.",
+    "signature": "f5709a4d43e866fc397b4106a4b4dd3a24a9523b53c69ee6e2fbbdf6ba1be262",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.408,
+    "bytes": 28047,
+    "sha256": "66d12ed60eb357d9b30edb915ddb2fefcb404a78ee14c59e611d633bd6425bf0",
+    "peakDbFS": -2.27,
+    "rmsDbFS": -19.05,
+    "clippedSamples": 0
+  },
+  "bergensk_pakkenellik_e95177.mp3": {
+    "script": "pakkenellik. Ta med deg pakkenellikene no.",
+    "signature": "19c67d7b1f42da3ee351d6704f5d3f3e4c192b16c38246b9fb01f704f350cd53",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.327,
+    "bytes": 27420,
+    "sha256": "fd5b3e2a877bb694f1aa0103f557d9f389d27d967f740bb91ffc28b4ad3eb84d",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -18.5,
+    "clippedSamples": 0
+  },
+  "bergensk_marning_bf4df0.mp3": {
+    "script": "mårning. Mårning, tjommi, kor ska du?",
+    "signature": "1a468acf7161ec9cf2304495b8613d2fb8c0b3bcde4a56106e4544aa12287fcf",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.943,
+    "bytes": 24285,
+    "sha256": "c982629c79ea5b6bdf242136d23ad9b9bb1e624cbe5a6d7d524518f9d193dd3f",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -17.14,
+    "clippedSamples": 0
+  },
+  "bergensk_slitan_c41e97.mp3": {
+    "script": "slitan. Slitan med den nye jakken!",
+    "signature": "fbf4266d9f2c18ca01b81ee69ca2b2f5c8acdcc1d4ef0af426685fb0eca743e3",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.303,
+    "bytes": 27211,
+    "sha256": "cf3f023f06c51523f966f8e56468a40612159215915de5799225579110e4a3a4",
+    "peakDbFS": -2.42,
+    "rmsDbFS": -17.81,
+    "clippedSamples": 0
+  },
+  "bergensk_hussko_306bd6.mp3": {
+    "script": "hussko. Eg tar på meg hussko når eg kommer hem.",
+    "signature": "73e04a1d53f9b0be3914a3e24ac479a9567380d6578163428716292c85e4aedc",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.582,
+    "bytes": 29510,
+    "sha256": "6e971a891b710351c6ff9680dbc3047cb3c0cfe882394d180ee86c4094a42003",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -18.62,
+    "clippedSamples": 0
+  },
+  "bergensk_hovve_3aa551.mp3": {
+    "script": "hovve. No har eg vondt i hovve.",
+    "signature": "3c2b1ef234d68cd42493cbf2933f1ebe22ea93b6876d680d10f7dca63462afb6",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.99,
+    "bytes": 24703,
+    "sha256": "da4114ed78781b6733869c25df1c89f666ab4040b00105ad6e25d65217a986e2",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -18.45,
+    "clippedSamples": 0
+  },
+  "bergensk_kromler_c9164d.mp3": {
+    "script": "kromler. Det ligger kromler på bordet.",
+    "signature": "8203a7f4a9d539045d0c320cbaeed8aff5f1c13e090779bdb29eee3cf0f98fc6",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.025,
+    "bytes": 24912,
+    "sha256": "764c0ca20520aeb44cc66fe069374d4c4d04ead7861d587b953871cf71b77078",
+    "peakDbFS": -2.31,
+    "rmsDbFS": -17.62,
+    "clippedSamples": 0
+  },
+  "bergensk_e_kje_16b565.mp3": {
+    "script": "e'kje. Eg e'kje klar enno.",
+    "signature": "4d2e89abc646ce4695b28ca0d756460a3373c877075ac715bd2e4a0e3f747ed5",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.106,
+    "bytes": 25539,
+    "sha256": "41365bdc59d5a443fda9af5dd5c1ad677ac148b909fde71d9b9e805a156addd6",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -17.47,
+    "clippedSamples": 0
+  },
+  "bergensk_ska_kje_7d2f0f.mp3": {
+    "script": "ska'kje. Vi ska'kje ta bussen i dag.",
+    "signature": "980ae697f0cb1736f970f7f2b70a85d23166a498523732d12dda02002c3d1819",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.478,
+    "bytes": 28674,
+    "sha256": "816d48f3b3241d429718559903fc7d091f24597a9be5c5b6561489cf6b26f819",
+    "peakDbFS": -2.44,
+    "rmsDbFS": -19.18,
+    "clippedSamples": 0
+  },
+  "bergensk_kan_kje_fe477a.mp3": {
+    "script": "kan'kje. Eg kan'kje komme før klokken seks.",
+    "signature": "14986221070f2abefd07a1a6cc4505b687422a299ca7b01cbf8d7f4e106af9d2",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.663,
+    "bytes": 30137,
+    "sha256": "00a8647993c5016c448c550711695d7a909293959b96951111acae6977a67db3",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -19.01,
+    "clippedSamples": 0
+  },
+  "bergensk_ma_kje_e330f5.mp3": {
+    "script": "må'kje. Du må'kje glemme nøklene.",
+    "signature": "00f92b8b0d0b5d6b0f8177cf3d8df4fd7551e8145697c42afe866f7efc5c74a3",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.141,
+    "bytes": 25957,
+    "sha256": "fc849fbdd29bb5665701da20755f5388b27dde484718541728e6c48bfb8dc6fb",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -17.11,
+    "clippedSamples": 0
+  },
+  "bergensk_brelonge_47e051.mp3": {
+    "script": "brelonge. Den lille brelongen ville sitte på fanget.",
+    "signature": "62a4f635e8745a916ab54b5c83c87b9d568932b7d5dce0e1076b159ec21ddd99",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.837,
+    "bytes": 31390,
+    "sha256": "1c505e4d89b69e39538a4b57b9c2dc51d72a878ba6a170ea12460526ab00d4b3",
+    "peakDbFS": -2.18,
+    "rmsDbFS": -17.65,
+    "clippedSamples": 0
+  },
+  "bergensk_raevadilter_ec5ef5.mp3": {
+    "script": "rævadilter. Han va en rævadilter etter de store guttene.",
+    "signature": "bfe1ea9a372ca145dee016c0ade1aac0a80c1f4a166eab46f4465416c7ac8161",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.025,
+    "bytes": 33062,
+    "sha256": "4ff0a27ab73a6294d819e80684995efb909224ed899e2364b2cb0d5a436997d0",
+    "peakDbFS": -2.25,
+    "rmsDbFS": -17.84,
+    "clippedSamples": 0
+  },
+  "bergensk_idde_b2eb28.mp3": {
+    "script": "idde. Ikkje vær en idde og glem billetten.",
+    "signature": "4d4e2491cf164fa1d2219a3ada8f6a555a22c1924ff02dd2c7e767fcc1bbabcd",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.503,
+    "bytes": 28883,
+    "sha256": "6b3942db6382edacbac297353d7d0a2b5d7fe486fbc37fd557720162ed6dfd06",
+    "peakDbFS": -2.24,
+    "rmsDbFS": -17.8,
+    "clippedSamples": 0
+  },
+  "bergensk_knollen_a2b202.mp3": {
+    "script": "knollen. Eg slo knollen i hyllen.",
+    "signature": "c62b378994fe3f8e0c7984012da211cad6f2dafcdfbd58321d2e433849711e29",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.002,
+    "bytes": 24703,
+    "sha256": "885df8fa6a10870c64e485a9786bd511eff376cf84694022ec8152f804ce6473",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -17.42,
+    "clippedSamples": 0
+  },
+  "bergensk_snatt_d1c4b4.mp3": {
+    "script": "snått. Ungen hadde snått under naien.",
+    "signature": "0fbf103fbe7082bdc01de92e95744a9488c056b978f4356da3eca6d3edc2ad4c",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.28,
+    "bytes": 27002,
+    "sha256": "c28a9e33632faa6ad49d9aba704efb82310670e97bcbaa1feaa79341d21c5260",
+    "peakDbFS": -2.28,
+    "rmsDbFS": -16.6,
+    "clippedSamples": 0
+  },
+  "bergensk_staddaen_dc9cfa.mp3": {
+    "script": "staddaen. Vi ska på staddaen på søndag.",
+    "signature": "58f436e851c3c9e7adae04a6b48702ba040584a6056faeb249e9cbcf12f31d46",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.35,
+    "bytes": 27629,
+    "sha256": "e5b6a5068b53725ccb11de190265a032f81714b5fcb7b928c7079f191c5974c9",
+    "peakDbFS": -2.42,
+    "rmsDbFS": -18.97,
+    "clippedSamples": 0
+  },
+  "bergensk_fakerten_0dec21.mp3": {
+    "script": "fakerten. Fakerten, eg glemte å kjøpe melk.",
+    "signature": "4ac341dad706d5f378e9c8d5aaa4e224e73a19d08c2b62123a37999c4587bc52",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.93,
+    "bytes": 32226,
+    "sha256": "d6a3b6106a759684669ba1a5226d257510cff93ea0300bdd7ddd8513502a9aa2",
+    "peakDbFS": -2.27,
+    "rmsDbFS": -19.78,
+    "clippedSamples": 0
+  },
+  "bergensk_hellane_6f94de.mp3": {
+    "script": "hellane. Hellane, kor mye folk det e her!",
+    "signature": "0660f6e7e2a6d36b59205186efb965617ff3f0e30437482b8c2782f6fd9a56e9",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.338,
+    "bytes": 27420,
+    "sha256": "85b284e3a481d8d04d1d906a9e451cce14c93280a72232cd9cb3736caa2eac12",
+    "peakDbFS": -2.33,
+    "rmsDbFS": -18.13,
+    "clippedSamples": 0
+  },
+  "bergensk_spante_e69b93.mp3": {
+    "script": "spante. Eg kan spante kaffe på deg.",
+    "signature": "96cb7934f247094871b5a603dc540c3c88a208c25eefb98dba2826cbe9726072",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.373,
+    "bytes": 27838,
+    "sha256": "b564bc2f0368d198f4b5f159a6909def372501689047c66e0bd743477f41d225",
+    "peakDbFS": -2.41,
+    "rmsDbFS": -19.13,
+    "clippedSamples": 0
+  },
+  "bergensk_sutle_18679d.mp3": {
+    "script": "sutle. Pass på så du ikkje sutler kaffe.",
+    "signature": "25ea144360b88b0a524846c1e4942995cd0bf9587e98a8a2e23873cd903cf8a2",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.617,
+    "bytes": 29719,
+    "sha256": "d9aac4970b7dbb8e414ec4172a74a880ea610acac316cb5420cb58197723afe6",
+    "peakDbFS": -2.43,
+    "rmsDbFS": -21.32,
+    "clippedSamples": 0
+  },
+  "bergensk_styrt_c89e5b.mp3": {
+    "script": "styrt. Eg trenger en styrt etter treningen.",
+    "signature": "30b73d9d78425526467c286c32928311d76574d1871371940ab477b7cec3d38d",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.663,
+    "bytes": 30137,
+    "sha256": "6e8e22a442a684f409a4100ae4fa228b1dac35542ff7744b1b44a2e1eba7e969",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -18.51,
+    "clippedSamples": 0
+  },
+  "bergensk_snadder_81dc4d.mp3": {
+    "script": "snadder. Den maten va skikkelig snadder.",
+    "signature": "42c6e6670d22ca883b25dde1648aa320c617be86d6841007c4668cfb4090e86d",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.431,
+    "bytes": 28256,
+    "sha256": "bec126ccbb089464dee45f135b87a9742ce0f574f357244a4703547b60611c55",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -18.35,
+    "clippedSamples": 0
+  },
+  "bergensk_snasken_206259.mp3": {
+    "script": "snasken. Han fikk et insekt rett i snasken.",
+    "signature": "378cda8e5b20e95283443ec1b490af045c582cd7d7812e6c4caadb4f3aa4ea89",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.652,
+    "bytes": 29928,
+    "sha256": "4485af165d98b8d6de95adca758800b1dad4e0ca1b80b4374dcedf2b5c51710c",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -20.29,
+    "clippedSamples": 0
+  },
+  "bergensk_kjaka_7dafad.mp3": {
+    "script": "kjåka. Bussen va kjåka full av folk.",
+    "signature": "102b8709b82357e9bf856144f40f8fa0485401ee987f9bc7dc479102f001e9c2",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.408,
+    "bytes": 28047,
+    "sha256": "5ace9f9cf463a24005d1afceca5868249f12f88207289cbded4e30fd0a658425",
+    "peakDbFS": -2.27,
+    "rmsDbFS": -19.85,
+    "clippedSamples": 0
+  },
+  "bergensk_kjaks_2ef272.mp3": {
+    "script": "kjaks. Det ble mye kjaks om en liten ting.",
+    "signature": "b95299d79bbaa4d0e426949456ca8fa4afaa4f4b70e2cd13f49dcc0bf6e23166",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.687,
+    "bytes": 30346,
+    "sha256": "d572788e55a06a73d0d9d44317fb45b8cb2036f6240f0c481ab0ba26a4f5356f",
+    "peakDbFS": -2.45,
+    "rmsDbFS": -19.42,
+    "clippedSamples": 0
+  },
+  "bergensk_flonkane_c96456.mp3": {
+    "script": "flonkane. Den jakken e flonkane ny.",
+    "signature": "65ce81a0f9e627448dd5a8fa98e522956bbd854a0f8a2e7c7ab3969db53844b0",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.454,
+    "bytes": 28465,
+    "sha256": "ac94834173dce4210025136852fe942d7738910b93b509629f3f973d82f0f7d5",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -18.66,
+    "clippedSamples": 0
+  },
+  "bergensk_daier_8d38b2.mp3": {
+    "script": "daier. Eg trenger en bh som passer te daiene.",
+    "signature": "c7360abe2ed46c2af26f97b21815f3f91da299e5b6660d5a2284c748d3b2b464",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.896,
+    "bytes": 32017,
+    "sha256": "4a2e9077f544b579deb40f0c46773b546246fb1e645b51ffae6391d37dee62e8",
+    "peakDbFS": -2.29,
+    "rmsDbFS": -17.31,
+    "clippedSamples": 0
+  },
+  "bergensk_smatos_d708be.mp3": {
+    "script": "småtøs. En småtøs vinket te oss fra vinduet.",
+    "signature": "94eb6f0014cd95228f39233413d8d2f101230df5fdab38684843f39796f1c682",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.035,
+    "bytes": 33062,
+    "sha256": "6b311e39b070c8159b3b00b21aadf539f32b70ce6fbd07aafafc5d8d37118079",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -17.7,
+    "clippedSamples": 0
+  },
+  "bergensk_ratapeis_b5dfa9.mp3": {
+    "script": "råtapeis. Den råtapeisen ville ikkje hjelpe te.",
+    "signature": "4c8e1a79132b0c45204b106d27a2d5239f4a2fad4f73e19a3cde41ef1f30dc5c",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.942,
+    "bytes": 32226,
+    "sha256": "a127268b88aac2fe15d8a462c713ee25236dc85dabbabd7653847c2161077add",
+    "peakDbFS": -2.41,
+    "rmsDbFS": -17.41,
+    "clippedSamples": 0
+  },
+  "bergensk_rannar_0fcfc7.mp3": {
+    "script": "rannar. Eg har matpakken i rannaren.",
+    "signature": "36d223c7a6c983c6dd3e74fb14605469a803a7fc409a346b66e7c2615d958fa8",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.385,
+    "bytes": 27838,
+    "sha256": "f9f5338577cf6bbdb41da3975ae10bad16c56cfc53662af754a9fb3d9fd85adc",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -16.49,
+    "clippedSamples": 0
+  },
+  "bergensk_faen_95931f.mp3": {
+    "script": "faen. Faen, eg glemte billetten heme.",
+    "signature": "f79c5a99e60df19f1c583c4c9fef617423df5b514f2afcafb3ddbefb0585dc10",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.454,
+    "bytes": 28465,
+    "sha256": "6925319c4197d3a4aeeeddbf47ce3fd2de69e9a9a507cec3c80ffbbdaf7a9ff8",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -18.86,
+    "clippedSamples": 0
+  },
+  "bergensk_helvete_39ff25.mp3": {
+    "script": "helvete. Helvete, no gikk den siste bussen.",
+    "signature": "10a824ec6dc561a1bcd1b8598d864ed16ef21e3e1cfacfc927e225c937680ee9",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.698,
+    "bytes": 30346,
+    "sha256": "e5e5104f6e9afe29fb757dfd79e675506faf87a7ff8295647a60b0b76a6cd944",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -19.64,
+    "clippedSamples": 0
+  },
+  "bergensk_jaevlig_93e22d.mp3": {
+    "script": "jævlig. Det e jævlig kaldt ute no.",
+    "signature": "c13ded0808c47c8866adcd25c30afe8aa39f477a972c2c10a27fe4ed25a29e14",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.234,
+    "bytes": 26584,
+    "sha256": "1825ed8ca17f03480e461f4b1333ec77ff8a376d82d274f940192fafcb437ea6",
+    "peakDbFS": -2.32,
+    "rmsDbFS": -17.51,
+    "clippedSamples": 0
+  },
+  "bergensk_jaevla_7cf6e9.mp3": {
+    "script": "jævla. Det va en jævla lang kø utenfor.",
+    "signature": "543f7fd9f2d447c6306c9ff37586c499c9a481af1556d937da32b871999f638d",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.594,
+    "bytes": 29510,
+    "sha256": "700af7964b38a4b6b0a7c05ba789517acefa4138c5b8071876786f16dd9501a1",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -19.39,
+    "clippedSamples": 0
+  },
+  "bergensk_forbanna_01d2f5.mp3": {
+    "script": "forbanna. Eg ble forbanna da eg så rotet.",
+    "signature": "823608b63c7ad4003b0ea1dccf344d172f613a32ae8760b4a764652f4e0da89b",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.503,
+    "bytes": 28883,
+    "sha256": "12537c375f21bc0c2d585e12594c8428cd0a203cf6e10955cf401ebb7eef1bf8",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -17.25,
+    "clippedSamples": 0
+  },
+  "bergensk_satan_381591.mp3": {
+    "script": "satan. Satan, det va kaldt i sjøen!",
+    "signature": "7a34de0b98e3954855e88e9ad315001782b5c42c5f2ec293e2bef8663e13908f",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.303,
+    "bytes": 27211,
+    "sha256": "43f8453346c43c219d11f2a72bac0cee63d1d43f105451ddc68c4fc24ae1c1fc",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -19.85,
+    "clippedSamples": 0
+  },
+  "bergensk_daeven_aabc48.mp3": {
+    "script": "dæven. Dæven, kor fort du løper!",
+    "signature": "4a4ffb1ade13cb86c008c005595eb20102e90f2359773d15c4b720231f4618d1",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.025,
+    "bytes": 24912,
+    "sha256": "1e7c5f88b7aee99119b0bc8ce33839d86f57bb49c713f672a7516aea44d0b188",
+    "peakDbFS": -2.33,
+    "rmsDbFS": -18.49,
+    "clippedSamples": 0
+  },
+  "bergensk_pokker_e937c8.mp3": {
+    "script": "pokker. Pokker, eg fant feil nøkkel.",
+    "signature": "25c48b385ac99dc29497e88343e5a3758722d0be75f38827d963361692191eaa",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.164,
+    "bytes": 26166,
+    "sha256": "1a9c7eb2c933757c0f7f8e0867ea6b9198d0d1322c34f325c831650a5188ad95",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -19.34,
+    "clippedSamples": 0
+  },
+  "bergensk_soren_6bea01.mp3": {
+    "script": "søren. Søren, butikken e stengt.",
+    "signature": "fbb149755b4d1479728401d0be5b4f3c3ea467008cd210dc91d4ee2893fc6c0e",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.466,
+    "bytes": 28465,
+    "sha256": "d4a9576e9aec5548f5713b8cbe467b022798f435eb8b1da061b675aaa13f58f0",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -19.79,
+    "clippedSamples": 0
+  },
+  "bergensk_fader_1466df.mp3": {
+    "script": "fader. Fader, for en kø det e her!",
+    "signature": "d0fdb8ecb7f53b0a85488aaea195354e69f1c128aad48d11175e611407968cb9",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.164,
+    "bytes": 26166,
+    "sha256": "f5140cf612800fae4564e657d9231b0fe24ec0e5f5492887dcdf7190d1ec3668",
+    "peakDbFS": -2.29,
+    "rmsDbFS": -18.43,
+    "clippedSamples": 0
+  },
+  "bergensk_dritt_fd140b.mp3": {
+    "script": "dritt. Det programmet e bare dritt.",
+    "signature": "0658d49aec051a0e7b117c3dfe299f628d16b4895ce184dfe105d8d20c1b2fbe",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.327,
+    "bytes": 27420,
+    "sha256": "f66f2e396209597e4a3b9fbdb865805d40090593c5de9518c98b73eaadd75c1e",
+    "peakDbFS": -2.31,
+    "rmsDbFS": -20.29,
+    "clippedSamples": 0
+  },
+  "bergensk_skit_81b4d4.mp3": {
+    "script": "skit. Det e bare skit i den posen.",
+    "signature": "a5d75f318d04ae07a9645eb3d858e72786940a9b83f6b2beb92e2eaca93412e6",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.503,
+    "bytes": 28883,
+    "sha256": "2b92b3e172835115ec36242965033c5363ec45d42dd13c60dd84aac2622aa869",
+    "peakDbFS": -2.4,
+    "rmsDbFS": -18.29,
+    "clippedSamples": 0
+  },
+  "bergensk_raev_ce3f1d.mp3": {
+    "script": "ræv. Eg e våt på ræven etter turen.",
+    "signature": "5662ce044dc81475d9ac87eac2c4002dc55867ca54329ee1ec78852b3d74f721",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.408,
+    "bytes": 28047,
+    "sha256": "072199878a86160becc666b0e920a4e29258fb9ee8975d231bf1999d34c28a17",
+    "peakDbFS": -2.31,
+    "rmsDbFS": -18.43,
+    "clippedSamples": 0
+  },
+  "bergensk_raeva_d73f98.mp3": {
+    "script": "ræva. Det va en ræva film.",
+    "signature": "0f6e49c2cebfb4c00370e61ff5e5edcc45a7d17d08e621f09f8bb6c88145ee65",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.816,
+    "bytes": 23240,
+    "sha256": "260697c3864a0dd2e25e5cb96a6aad1f05680821e90f0e49b93828acc5858b54",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -18.49,
+    "clippedSamples": 0
+  },
+  "bergensk_kuk_195206.mp3": {
+    "script": "kuk. Slutt å oppføre deg som en kuk.",
+    "signature": "69e68d8a28dbfa64302b2138e73b8c1d23a4f4eaaafb5fb8258fbf747ff69950",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.454,
+    "bytes": 28465,
+    "sha256": "ff9b16379f969b01adc03e7081da067d83586b4e079d4950445989550152f01d",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -19.85,
+    "clippedSamples": 0
+  },
+  "bergensk_pikk_ac504f.mp3": {
+    "script": "pikk. Eg vil ikkje være en pikk mot folk.",
+    "signature": "cd028715d6299243154125c6aa81061321ef7c0d78d4da659e85fe3d068e5bba",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.385,
+    "bytes": 27838,
+    "sha256": "cebfb1584463cf9759df323746f8fe303a6dbe37928c7464d5f9e5abce77a013",
+    "peakDbFS": -2.32,
+    "rmsDbFS": -19.25,
+    "clippedSamples": 0
+  },
+  "bergensk_fitte_22873e.mp3": {
+    "script": "fitte. Ikkje kall hon en fitte.",
+    "signature": "23730821a1f50c182cf99958666152a83d9c56da06ef5871aa4bc4adf207c71f",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.141,
+    "bytes": 25957,
+    "sha256": "957a91f0a4681b6d7d31f9f63737bf0435862a2af237ac31e6d82db6f63f2551",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -19.68,
+    "clippedSamples": 0
+  },
+  "bergensk_fokk_681f47.mp3": {
+    "script": "føkk. Føkk, eg sølte kaffe på jakken.",
+    "signature": "7716975b6c7c02c9c69de7bb451f642c648fd9b3693967ff3decb2a21e0c48c5",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.28,
+    "bytes": 27002,
+    "sha256": "09308c8551b18c0656c8818d69ece05ff3d4b315b547d2d3787443cbae65a851",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -22.24,
+    "clippedSamples": 0
+  },
+  "bergensk_baesj_0ab0aa.mp3": {
+    "script": "bæsj. Det ligger bæsj på stien.",
+    "signature": "ee1c9e8ab4ee591c84745225bfcffa64bb37104522a45557e6bdf016dab92187",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.909,
+    "bytes": 24076,
+    "sha256": "f812b17ed4bc7f7618f341bfdc7d1d460eef3168ffe792cceb42fdfab0e168e8",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -19.99,
+    "clippedSamples": 0
+  },
+  "bergensk_dust_abb327.mp3": {
+    "script": "dust. Eg følte meg som en dust da eg tok feil buss.",
+    "signature": "68df30faed208d7ce77d304ce0b651dd7951bc239168a924cac8194d71873842",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.43,
+    "bytes": 36197,
+    "sha256": "a3e03e58e51272242354684e98a803b30893508a83c081c0b3e88bde085b144b",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -20.16,
+    "clippedSamples": 0
+  },
+  "bergensk__a_mann__b07e13.mp3": {
+    "script": "Gå mann. Gå mann, det va en grådig stor båt!",
+    "signature": "b66b78eeeefaebfa626bfe24a5b47544cce7904836ad6b2d2cef5fa81f902d3d",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.398,
+    "bytes": 28047,
+    "sha256": "01d2a27c6d5ea3df9ea2f21f29d47ac5453c9ded6df4356068255f15bf600598",
+    "peakDbFS": -2.32,
+    "rmsDbFS": -17.24,
+    "clippedSamples": 0
+  },
+  "bergensk_knall_i_padden_06096b.mp3": {
+    "script": "knall i padden. Det va knall i padden på konserten!",
+    "signature": "f818e7b96f37ecd5c902c2a819dcd09a4d96bb521227b82ac96631958199fe55",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.768,
+    "bytes": 30973,
+    "sha256": "8329ff25c2fedaa47cac2d2beb3a070c56d88c677cfbd4cc68359b491664408c",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -19.61,
+    "clippedSamples": 0
+  },
+  "bergensk_den_e_brun_e1ca4b.mp3": {
+    "script": "den e brun. Den e brun, vi møtes klokken seks.",
+    "signature": "9126a6e97e3763df18e368475a9874e961f0a485381ef1115f6b7b882ffd65a3",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.116,
+    "bytes": 33689,
+    "sha256": "a590e33cfa278250c75121cd6168c5105240d8ddc572e6ecdd90843304c28bd6",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -19.01,
+    "clippedSamples": 0
+  },
+  "bergensk_kjusa_deg_7c22c3.mp3": {
+    "script": "kjusa deg. Kjusa deg som ska te Spania!",
+    "signature": "6845718ef687a404d6abb7abf0d255cec200bfbec5e917699b3ab2b1852604b5",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.617,
+    "bytes": 29719,
+    "sha256": "938676c886042341f5dd23d8ffc7f87e639e780c6d9fb512d18569b4e1783ee3",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -18.33,
+    "clippedSamples": 0
+  },
+  "bergensk_kule_an_736814.mp3": {
+    "script": "kule an. I dag ska eg bare kule an.",
+    "signature": "d186421423dcdc6fc16a337b900e36c053b908365849082f3b10db939cbbe47f",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.478,
+    "bytes": 28674,
+    "sha256": "e9b6f7ed941751c23248343b86410638b48c4d7cf19d2d43da7984873e1c3a0f",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -17.71,
+    "clippedSamples": 0
+  },
+  "bergensk_dryl_an__78626e.mp3": {
+    "script": "dryl'an. Dryl'an, bussen går om fem minutter!",
+    "signature": "3a6400152c2839efc4e503bd2e2beae92ac61547ab6e8704993572d13edbec5d",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.652,
+    "bytes": 29928,
+    "sha256": "ea8956362dcaebec8c7c8dcf0f8d46f42ddb08dc91723a91f6547869d8a470d1",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -17.9,
+    "clippedSamples": 0
+  },
+  "bergensk_pa_gefylen_55a06d.mp3": {
+    "script": "på gefylen. Eg lager sos på gefylen.",
+    "signature": "dea786731515e750f76ec2d6ba11f7ef6d4bd0907e72dd1e2b4c669c80f86dd8",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.35,
+    "bytes": 27629,
+    "sha256": "250860bc1b0e3d9ab2fa70d6c46405eef74e4f46dce607e2aafa34bc5caccb77",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -19.02,
+    "clippedSamples": 0
+  },
+  "bergensk_de_boss_8e9980.mp3": {
+    "script": "de bøss. Eg e ikkje de bøss trøtt.",
+    "signature": "73e768a5f73adf1d4868f28d1cd5634b8bce03d3712482bfaec89abd91c56beb",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.431,
+    "bytes": 28256,
+    "sha256": "38ec909b1483b01dea9e4ae7bd7ca6e9079338b1dff05f86d5c66127b3061ec7",
+    "peakDbFS": -2.2,
+    "rmsDbFS": -19.69,
+    "clippedSamples": 0
+  },
+  "bergensk_ga_te_pises_3c4a3a.mp3": {
+    "script": "gå te pises. Paraplyen kan gå te pises i vinden.",
+    "signature": "30c616b34c153055ed68bb662699c026e87a383135727dcb53fef16ff050ac91",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.151,
+    "bytes": 33898,
+    "sha256": "cc1f9a386eadd8e9cb1a180a203a53af01d783234cb9f4f9b24107f7e58bbc7f",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -20.17,
+    "clippedSamples": 0
+  },
+  "bergensk_stompe_kompen_009013.mp3": {
+    "script": "stompe kompen. Ungen liker å stompe kompen på matten.",
+    "signature": "9e9a9602807242e3a7d1d663f9b1f6c3702dccaf65e161238fa9b37b0ed80f30",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.139,
+    "bytes": 33898,
+    "sha256": "9465ff4e7d968bf26454e0a4889b066dd13263cdb5b6e57de78a35cdbbfc631e",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -17.85,
+    "clippedSamples": 0
+  },
+  "bergensk_hog_pa_peren_70f979.mp3": {
+    "script": "høg på peren. Ikkje vær så høg på peren.",
+    "signature": "672176ea9daed1be605de9525e3e0c690401919698f77f66478646f3e60edd6c",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.28,
+    "bytes": 27002,
+    "sha256": "8a3a31fd62ccc780a0026eb455074054fe4bae1df634ac5258ed37ea618b0b3c",
+    "peakDbFS": -2.32,
+    "rmsDbFS": -19.4,
+    "clippedSamples": 0
+  },
+  "bergensk_hon_n_pitle__799c1d.mp3": {
+    "script": "hon'n pitle. Hon'n pitle, det va lenge siden!",
+    "signature": "1cb88764fae3b26c7260d437d83ba22d7bfda6efd8c1c90cb2dafd745b3a1801",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.35,
+    "bytes": 27629,
+    "sha256": "48e672f791da942ab4f254398c9a8ea783d9caf36d9a226dc09bf80fcf8a8bd8",
+    "peakDbFS": -2.13,
+    "rmsDbFS": -18.24,
+    "clippedSamples": 0
+  },
+  "bergensk__a_skjer__c6bd5b.mp3": {
+    "script": "Ka skjer?. Ka skjer på staddaen i dag?",
+    "signature": "816cc8cd1ac240f92e4dac42bca980cd4990f95c241940438d40ed18163adb68",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.99,
+    "bytes": 24703,
+    "sha256": "90fed063ee99387875e8af23c0aba1844ac520066a2c77d7f986f2c151c40927",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -19.74,
+    "clippedSamples": 0
+  },
+  "bergensk__offer_ikkje__778273.mp3": {
+    "script": "Koffer ikkje?. Koffer ikkje bli med oss?",
+    "signature": "f62ff7c5a9c0b5f532ba8bb29a5394e38b679522c07fe1548fc4565d1661842f",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 2.885,
+    "bytes": 23867,
+    "sha256": "6ae463dacdeab5b0da0a7321c999202ea8bd42ed47edd7ef2e3e189687b671dc",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -19.23,
+    "clippedSamples": 0
+  },
+  "bergensk__a_e_tiss__cdb005.mp3": {
+    "script": "Ka e tiss?. Ka e tiss borte ved porten?",
+    "signature": "48feb2c8cfb9200352deba1715b2a0789a595270f95ea4a5ee5d7f72f60904b7",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.712,
+    "bytes": 30555,
+    "sha256": "71c33c8fb31b7e240c8e0ed11c14b30bf92327dcc0fe1ddca7d638c08ce96ea5",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -21.28,
+    "clippedSamples": 0
+  }
+}

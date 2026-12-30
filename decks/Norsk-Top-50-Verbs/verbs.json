@@ -1,0 +1,3540 @@
+{
+  "title": "Norsk Word of the Day · 50 Common Verbs",
+  "language": "nb-NO",
+  "created": "2026-12-30",
+  "selection": "First 48 verb entries by app rank, plus kjøre and tillate; sorted by app rank.",
+  "source": "NorskWordOfTheDay/Resources/words.json",
+  "sourceSHA256": "6c724f44503c31875308fbb9eca365ddf7eb8b384f0fb7a87352b759b5667684",
+  "lexicalLicense": "CC BY-SA 4.0; see ATTRIBUTION.md",
+  "voice": "Piper talesyntese (no_NO), synthetic speech; length scale 1.1; Bergen accent unverified where applicable",
+  "entries": [
+    {
+      "order": 1,
+      "lemma": "være",
+      "sourceWordID": "8761EE2C-9857-5815-98CA-78518914A60A",
+      "sourceFrequencyRank": 3,
+      "sourceInflections": [
+        "vær",
+        "er",
+        "var",
+        "vært",
+        "værende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "vær",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "er",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "var",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "vært",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "værende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        },
+        {
+          "form": "vær",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "værer",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "væra",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "væra",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "været",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "været",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "værende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "er",
+      "past": "var",
+      "participle": "vært",
+      "imperative": "vær",
+      "presentParticiple": "værende",
+      "passive": "",
+      "english": "to be",
+      "englishPresent": "am / is / are",
+      "englishPast": "was / were",
+      "englishParticiple": "been",
+      "exampleNorwegian": "Jeg er hjemme i dag.",
+      "exampleEnglish": "I am at home today.",
+      "note": "The same Norwegian verb form is used with every subject: jeg er, du er, vi er. Værende is mainly adjectival or formal.",
+      "audio": "media/norsk50_vaere.mp3",
+      "audioScript": "å være. er. var. har vært. hadde vært. skal være. vil være. vil ha vært. ville være. ville ha vært. vær. vært. værende. Jeg er hjemme i dag."
+    },
+    {
+      "order": 2,
+      "lemma": "ha",
+      "sourceWordID": "196FCA96-FDBE-5547-AF76-1C07358E5178",
+      "sourceFrequencyRank": 14,
+      "sourceInflections": [
+        "har",
+        "hadde",
+        "hatt",
+        "haende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "ha",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "har",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "hadde",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "hatt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "haende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "har",
+      "past": "hadde",
+      "participle": "hatt",
+      "imperative": "ha",
+      "presentParticiple": "",
+      "passive": "has",
+      "english": "to have",
+      "englishPresent": "have / has",
+      "englishPast": "had",
+      "englishParticiple": "had",
+      "exampleNorwegian": "Jeg har tid til en kopp kaffe.",
+      "exampleEnglish": "I have time for a cup of coffee.",
+      "note": "Har and hadde also form compound tenses. The present participle is omitted because it is uncommon in ordinary learner usage.",
+      "audio": "media/norsk50_ha.mp3",
+      "audioScript": "å ha. har. hadde. har hatt. hadde hatt. skal ha. vil ha. vil ha hatt. ville ha. ville ha hatt. ha. hatt. has. Jeg har tid til en kopp kaffe."
+    },
+    {
+      "order": 3,
+      "lemma": "kunne",
+      "sourceWordID": "54563E5D-3923-5148-907F-FDD7210BEBD2",
+      "sourceFrequencyRank": 23,
+      "sourceInflections": [
+        "kan",
+        "kunnet"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "kan",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "kunne",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "kunnet",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "kan",
+      "past": "kunne",
+      "participle": "kunnet",
+      "imperative": "",
+      "presentParticiple": "",
+      "passive": "",
+      "english": "can; could; to be able to",
+      "englishPresent": "can / am able to",
+      "englishPast": "could / was able to",
+      "englishParticiple": "been able to",
+      "exampleNorwegian": "Kunne du hjelpe meg med dette?",
+      "exampleEnglish": "Could you help me with this?",
+      "note": "Kan means can; kunne means could, including polite requests and hypothetical situations. A following verb has no å: kan gå. Har kunnet means have been able to. No ordinary imperative or passive.",
+      "modal": true,
+      "audio": "media/norsk50_kunne.mp3",
+      "audioScript": "å kunne. kan. kunne. har kunnet. hadde kunnet. kunnet. Kunne du hjelpe meg med dette?"
+    },
+    {
+      "order": 4,
+      "lemma": "skulle",
+      "sourceWordID": "EF14EE43-14DD-504D-9530-F52B13824464",
+      "sourceFrequencyRank": 29,
+      "sourceInflections": [
+        "skal",
+        "skullet"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "skal",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "skulle",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "skullet",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "skal",
+      "past": "skulle",
+      "participle": "skullet",
+      "imperative": "",
+      "presentParticiple": "",
+      "passive": "",
+      "english": "shall; will; to be going to / be supposed to",
+      "englishPresent": "shall / will / am going to",
+      "englishPast": "was going to / was supposed to",
+      "englishParticiple": "been supposed to",
+      "exampleNorwegian": "Vi skal gå til stasjonen i morgen.",
+      "exampleEnglish": "We are going to walk to the station tomorrow.",
+      "note": "Skal often expresses a plan or obligation, rather than English shall in every context. Skulle can mean was going to, was supposed to, or should. Skullet occurs in compound tenses but is uncommon. A following infinitive has no å.",
+      "modal": true,
+      "audio": "media/norsk50_skulle.mp3",
+      "audioScript": "å skulle. skal. skulle. har skullet. hadde skullet. skullet. Vi skal gå til stasjonen i morgen."
+    },
+    {
+      "order": 5,
+      "lemma": "bli",
+      "sourceWordID": "CC7F924E-5C9B-5EDC-BFC4-753A54080EE3",
+      "sourceFrequencyRank": 30,
+      "sourceInflections": [
+        "blir",
+        "ble",
+        "blei",
+        "blev",
+        "bleiv",
+        "blitt"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "bli",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "blir",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "ble",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "blei",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "blev",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "bleiv",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "blitt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "blivende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        },
+        {
+          "form": "bli",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "blir",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "blev",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "bleiv",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "blitt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "blivende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "blir",
+      "past": "ble",
+      "participle": "blitt",
+      "imperative": "bli",
+      "presentParticiple": "blivende",
+      "passive": "",
+      "english": "to become; to stay",
+      "englishPresent": "become / becomes",
+      "englishPast": "became",
+      "englishParticiple": "become",
+      "exampleNorwegian": "Det blir kaldt i kveld.",
+      "exampleEnglish": "It will get cold this evening.",
+      "note": "Bli can mean become or stay. It also forms the passive with a past participle. Blivende is mainly adjectival, meaning future or prospective. The present tense can refer to the future.",
+      "variants": "Preteritum: ble / blei.",
+      "audio": "media/norsk50_bli.mp3",
+      "audioScript": "å bli. blir. ble. har blitt. hadde blitt. skal bli. vil bli. vil ha blitt. ville bli. ville ha blitt. bli. blitt. blivende. Det blir kaldt i kveld."
+    },
+    {
+      "order": 6,
+      "lemma": "ville",
+      "sourceWordID": "57FBCBCA-BE92-5244-8F5E-3F547C521202",
+      "sourceFrequencyRank": 31,
+      "sourceInflections": [
+        "vil",
+        "villet",
+        "villende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "vil",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "ville",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "villet",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "villende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "vil",
+      "past": "ville",
+      "participle": "villet",
+      "imperative": "",
+      "presentParticiple": "villende",
+      "passive": "",
+      "english": "to want to; will / would",
+      "englishPresent": "want to / wants to; will",
+      "englishPast": "wanted to; would",
+      "englishParticiple": "wanted to",
+      "exampleNorwegian": "Jeg vil lære mer norsk.",
+      "exampleEnglish": "I want to learn more Norwegian.",
+      "note": "Vil can express a wish or a prediction; ville can mean wanted to or would. A following infinitive has no å. Villende is rare, mainly in fixed expressions; villet is used in compound tenses.",
+      "modal": true,
+      "audio": "media/norsk50_ville.mp3",
+      "audioScript": "å ville. vil. ville. har villet. hadde villet. villet. villende. Jeg vil lære mer norsk."
+    },
+    {
+      "order": 7,
+      "lemma": "måtte",
+      "sourceWordID": "2520FF9E-847C-5325-AE23-1B921E89ADFB",
+      "sourceFrequencyRank": 43,
+      "sourceInflections": [
+        "må",
+        "måttet"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "må",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "måtte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "måttet",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "må",
+      "past": "måtte",
+      "participle": "måttet",
+      "imperative": "",
+      "presentParticiple": "",
+      "passive": "",
+      "english": "must; to have to",
+      "englishPresent": "must / have to / has to",
+      "englishPast": "had to",
+      "englishParticiple": "had to",
+      "exampleNorwegian": "Jeg må gå hjem nå.",
+      "exampleEnglish": "I have to go home now.",
+      "note": "Må means must or have to; måtte usually means had to. Må ikke normally means must not, rather than do not have to. A following infinitive has no å.",
+      "modal": true,
+      "audio": "media/norsk50_matte.mp3",
+      "audioScript": "å måtte. må. måtte. har måttet. hadde måttet. måttet. Jeg må gå hjem nå."
+    },
+    {
+      "order": 8,
+      "lemma": "få",
+      "sourceWordID": "EF196580-6CFF-5A83-B0C2-072CAD39CDB2",
+      "sourceFrequencyRank": 44,
+      "sourceInflections": [
+        "får",
+        "fås",
+        "fåes",
+        "fikk",
+        "fått",
+        "fående"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "få",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "får",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "fås",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "fåes",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "fikk",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "fått",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "fående",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "får",
+      "past": "fikk",
+      "participle": "fått",
+      "imperative": "få",
+      "presentParticiple": "fående",
+      "passive": "fås",
+      "english": "to get / receive; to be allowed to",
+      "englishPresent": "get / gets; am allowed to",
+      "englishPast": "got / was allowed to",
+      "englishParticiple": "got / gotten; been allowed to",
+      "exampleNorwegian": "Jeg får lov til å kjøre bilen i dag.",
+      "exampleEnglish": "I am allowed to drive the car today.",
+      "note": "Permission: få lov til å + infinitive. Får lov = am/is allowed; fikk lov = was allowed; har fått lov = have been allowed. Få also means get or receive. Fående is very rare.",
+      "audio": "media/norsk50_fa.mp3",
+      "audioScript": "å få. får. fikk. har fått. hadde fått. skal få. vil få. vil ha fått. ville få. ville ha fått. få. fått. fående. fås. Jeg får lov til å kjøre bilen i dag."
+    },
+    {
+      "order": 9,
+      "lemma": "gjøre",
+      "sourceWordID": "CAAD7CD9-DA60-42D7-BD3D-89F0269F7CDD",
+      "sourceFrequencyRank": 49,
+      "sourceInflections": [
+        "gjør",
+        "gjorde",
+        "har gjort"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "gjør",
+          "tags": [
+            "imperative",
+            "present"
+          ]
+        },
+        {
+          "form": "gjøres",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "gjorde",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "gjort",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "gjør",
+      "past": "gjorde",
+      "participle": "gjort",
+      "imperative": "gjør",
+      "presentParticiple": "gjørende",
+      "passive": "gjøres",
+      "english": "to do; to make",
+      "englishPresent": "do / does",
+      "englishPast": "did",
+      "englishParticiple": "done",
+      "exampleNorwegian": "Jeg gjør leksene etter middag.",
+      "exampleEnglish": "I do my homework after dinner.",
+      "note": "The imperative and present tense are both gjør. Gjø­rende is uncommon as a free-standing adjective.",
+      "audio": "media/norsk50_gjore.mp3",
+      "audioScript": "å gjøre. gjør. gjorde. har gjort. hadde gjort. skal gjøre. vil gjøre. vil ha gjort. ville gjøre. ville ha gjort. gjør. gjort. gjørende. gjøres. Jeg gjør leksene etter middag."
+    },
+    {
+      "order": 10,
+      "lemma": "se",
+      "sourceWordID": "045C487A-A713-5124-B6EA-9BB264597AFE",
+      "sourceFrequencyRank": 57,
+      "sourceInflections": [
+        "ser",
+        "ses",
+        "sees",
+        "så",
+        "sett",
+        "seende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "se",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "ser",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "ses",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "sees",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "så",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "sett",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "seende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "ser",
+      "past": "så",
+      "participle": "sett",
+      "imperative": "se",
+      "presentParticiple": "seende",
+      "passive": "ses / sees",
+      "english": "to see; to watch",
+      "englishPresent": "see / sees",
+      "englishPast": "saw",
+      "englishParticiple": "seen",
+      "exampleNorwegian": "Jeg ser en båt på fjorden.",
+      "exampleEnglish": "I see a boat on the fjord.",
+      "note": "Se can mean see or watch, depending on context.",
+      "audio": "media/norsk50_se.mp3",
+      "audioScript": "å se. ser. så. har sett. hadde sett. skal se. vil se. vil ha sett. ville se. ville ha sett. se. sett. seende. ses. sees. Jeg ser en båt på fjorden."
+    },
+    {
+      "order": 11,
+      "lemma": "komme",
+      "sourceWordID": "13DC1AAC-9316-5628-A5CB-0823536CACDE",
+      "sourceFrequencyRank": 59,
+      "sourceInflections": [
+        "kom",
+        "kommer",
+        "kommet",
+        "kommende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "kom",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "kommer",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "kom",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "kommet",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "kommende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "kommer",
+      "past": "kom",
+      "participle": "kommet",
+      "imperative": "kom",
+      "presentParticiple": "kommende",
+      "passive": "",
+      "english": "to come",
+      "englishPresent": "come / comes",
+      "englishPast": "came",
+      "englishParticiple": "come",
+      "exampleNorwegian": "Hun kommer på besøk i morgen.",
+      "exampleEnglish": "She is coming to visit tomorrow.",
+      "note": "Har kommet is the general perfect form. Er kommet is also possible when the resulting state is emphasized. Kommende often means coming or next.",
+      "audio": "media/norsk50_komme.mp3",
+      "audioScript": "å komme. kommer. kom. har kommet. hadde kommet. skal komme. vil komme. vil ha kommet. ville komme. ville ha kommet. kom. kommet. kommende. Hun kommer på besøk i morgen."
+    },
+    {
+      "order": 12,
+      "lemma": "ta",
+      "sourceWordID": "9BA46F8C-24BD-5AE8-87D0-464A9F16AAA0",
+      "sourceFrequencyRank": 62,
+      "sourceInflections": [
+        "tar",
+        "tas",
+        "tok",
+        "tatt"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "ta",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "tar",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "tas",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "tok",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "tatt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "tar",
+      "past": "tok",
+      "participle": "tatt",
+      "imperative": "ta",
+      "presentParticiple": "",
+      "passive": "tas",
+      "english": "to take",
+      "englishPresent": "take / takes",
+      "englishPast": "took",
+      "englishParticiple": "taken",
+      "exampleNorwegian": "Jeg tar bussen til jobb.",
+      "exampleEnglish": "I take the bus to work.",
+      "note": "The infinitive and imperative are both ta. No common present participle is taught here.",
+      "audio": "media/norsk50_ta.mp3",
+      "audioScript": "å ta. tar. tok. har tatt. hadde tatt. skal ta. vil ta. vil ha tatt. ville ta. ville ha tatt. ta. tatt. tas. Jeg tar bussen til jobb."
+    },
+    {
+      "order": 13,
+      "lemma": "gå",
+      "sourceWordID": "18C3547F-E9EE-4623-9D16-0BCED0FB32A0",
+      "sourceFrequencyRank": 68,
+      "sourceInflections": [
+        "går",
+        "gikk",
+        "har gått"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "går",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "gikk",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "gått",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "gås",
+          "tags": [
+            "infinitive",
+            "passive"
+          ]
+        },
+        {
+          "form": "gående",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        },
+        {
+          "form": "gå",
+          "tags": [
+            "imperative"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "går",
+      "past": "gikk",
+      "participle": "gått",
+      "imperative": "gå",
+      "presentParticiple": "gående",
+      "passive": "gås",
+      "english": "to walk; to go",
+      "englishPresent": "walk / walks; go / goes",
+      "englishPast": "walked / went",
+      "englishParticiple": "walked / gone",
+      "exampleNorwegian": "Jeg går til butikken hver dag.",
+      "exampleEnglish": "I walk to the shop every day.",
+      "note": "Gå covers both walk and go. For travelling by vehicle, use a verb such as kjøre, ta or reise as appropriate. Gås is used in constructions such as a route being walked; it is not the ordinary active present.",
+      "audio": "media/norsk50_ga.mp3",
+      "audioScript": "å gå. går. gikk. har gått. hadde gått. skal gå. vil gå. vil ha gått. ville gå. ville ha gått. gå. gått. gående. gås. Jeg går til butikken hver dag."
+    },
+    {
+      "order": 14,
+      "lemma": "tro",
+      "sourceWordID": "9995BCAF-4BCB-5383-A582-8E7C71E2ABF0",
+      "sourceFrequencyRank": 75,
+      "sourceInflections": [
+        "tror",
+        "trodde",
+        "trodd",
+        "troende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "tror",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "trodde",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "trodd",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "troende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        },
+        {
+          "form": "tru",
+          "tags": [
+            "alternative"
+          ]
+        },
+        {
+          "form": "trådde",
+          "tags": [
+            "alternative"
+          ]
+        },
+        {
+          "form": "trådte",
+          "tags": [
+            "alternative"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "tror",
+      "past": "trodde",
+      "participle": "trodd",
+      "imperative": "tro",
+      "presentParticiple": "troende",
+      "passive": "tros",
+      "english": "to believe; to think",
+      "englishPresent": "believe / believes",
+      "englishPast": "believed",
+      "englishParticiple": "believed",
+      "exampleNorwegian": "Jeg tror at bussen kommer snart.",
+      "exampleEnglish": "I think the bus is coming soon.",
+      "note": "Tro expresses a belief or an assumption. Troende can also mean a religious believer.",
+      "audio": "media/norsk50_tro.mp3",
+      "audioScript": "å tro. tror. trodde. har trodd. hadde trodd. skal tro. vil tro. vil ha trodd. ville tro. ville ha trodd. tro. trodd. troende. tros. Jeg tror at bussen kommer snart."
+    },
+    {
+      "order": 15,
+      "lemma": "si",
+      "sourceWordID": "E4C0D2A3-8197-54B9-9C47-90D8F92F342E",
+      "sourceFrequencyRank": 78,
+      "sourceInflections": [
+        "sier",
+        "sies",
+        "sa",
+        "sagt",
+        "siende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "si",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "sier",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "sies",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "sa",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "sagt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "siende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "sier",
+      "past": "sa",
+      "participle": "sagt",
+      "imperative": "si",
+      "presentParticiple": "siende",
+      "passive": "sies",
+      "english": "to say; to tell",
+      "englishPresent": "say / says",
+      "englishPast": "said",
+      "englishParticiple": "said",
+      "exampleNorwegian": "Hun sier at hun har tid.",
+      "exampleEnglish": "She says that she has time.",
+      "note": "Use si for say. Si fra means let someone know.",
+      "audio": "media/norsk50_si.mp3",
+      "audioScript": "å si. sier. sa. har sagt. hadde sagt. skal si. vil si. vil ha sagt. ville si. ville ha sagt. si. sagt. siende. sies. Hun sier at hun har tid."
+    },
+    {
+      "order": 16,
+      "lemma": "vite",
+      "sourceWordID": "E85CDBCA-3C65-5DE3-851D-7EF11DB2B441",
+      "sourceFrequencyRank": 90,
+      "sourceInflections": [
+        "vit",
+        "vet",
+        "veit",
+        "vites",
+        "visste",
+        "visst"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "vit",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "vet",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "veit",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "vites",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "visste",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "visst",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "vitende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        },
+        {
+          "form": "vide",
+          "tags": [
+            "alternative"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "vet",
+      "past": "visste",
+      "participle": "visst",
+      "imperative": "vit",
+      "presentParticiple": "vitende",
+      "passive": "vites",
+      "english": "to know a fact",
+      "englishPresent": "know / knows",
+      "englishPast": "knew",
+      "englishParticiple": "known",
+      "exampleNorwegian": "Jeg vet hvor stasjonen er.",
+      "exampleEnglish": "I know where the station is.",
+      "note": "Vite means know a fact; kjenne means be familiar with a person or place. The imperative vit is uncommon.",
+      "variants": "Presens: vet / veit.",
+      "audio": "media/norsk50_vite.mp3",
+      "audioScript": "å vite. vet. visste. har visst. hadde visst. skal vite. vil vite. vil ha visst. ville vite. ville ha visst. vit. visst. vitende. vites. Jeg vet hvor stasjonen er."
+    },
+    {
+      "order": 17,
+      "lemma": "trenge",
+      "sourceWordID": "9F720D8E-3AF8-5D9F-BB04-288618FD65D9",
+      "sourceFrequencyRank": 99,
+      "sourceInflections": [
+        "trenger",
+        "trengte",
+        "trengt"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "trenger",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "trengte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "trengt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "trenger",
+      "past": "trengte",
+      "participle": "trengt",
+      "imperative": "treng",
+      "presentParticiple": "trengende",
+      "passive": "trenges",
+      "english": "to need",
+      "englishPresent": "need / needs",
+      "englishPast": "needed",
+      "englishParticiple": "needed",
+      "exampleNorwegian": "Vi trenger mer tid.",
+      "exampleEnglish": "We need more time.",
+      "note": "Trenge means need here. Trengende is usually an adjective meaning needy. The imperative is unusual in this sense.",
+      "audio": "media/norsk50_trenge.mp3",
+      "audioScript": "å trenge. trenger. trengte. har trengt. hadde trengt. skal trenge. vil trenge. vil ha trengt. ville trenge. ville ha trengt. treng. trengt. trengende. trenges. Vi trenger mer tid."
+    },
+    {
+      "order": 18,
+      "lemma": "gi",
+      "sourceWordID": "30FE21BE-7998-567D-98A7-4C24E561DC68",
+      "sourceFrequencyRank": 101,
+      "sourceInflections": [
+        "gir",
+        "gis",
+        "ga",
+        "gav",
+        "gitt"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "gi",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "gir",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "gis",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "ga",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "gav",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "gitt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "gir",
+      "past": "ga",
+      "participle": "gitt",
+      "imperative": "gi",
+      "presentParticiple": "givende",
+      "passive": "gis",
+      "english": "to give",
+      "englishPresent": "give / gives",
+      "englishPast": "gave",
+      "englishParticiple": "given",
+      "exampleNorwegian": "Jeg gir deg svaret i morgen.",
+      "exampleEnglish": "I will give you the answer tomorrow.",
+      "note": "Givende often means rewarding. The present tense can describe a planned future action.",
+      "variants": "Preteritum: ga / gav.",
+      "audio": "media/norsk50_gi.mp3",
+      "audioScript": "å gi. gir. ga. har gitt. hadde gitt. skal gi. vil gi. vil ha gitt. ville gi. ville ha gitt. gi. gitt. givende. gis. Jeg gir deg svaret i morgen."
+    },
+    {
+      "order": 19,
+      "lemma": "mene",
+      "sourceWordID": "DD4776F2-EB3D-5B3C-AAA6-8FAF968619E5",
+      "sourceFrequencyRank": 107,
+      "sourceInflections": [
+        "men",
+        "mener",
+        "menes",
+        "mente",
+        "ment",
+        "menende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "men",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "mener",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "menes",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "mente",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "ment",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "menende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        },
+        {
+          "form": "meine",
+          "tags": [
+            "alternative",
+            "Nynorsk",
+            "also"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "mener",
+      "past": "mente",
+      "participle": "ment",
+      "imperative": "men",
+      "presentParticiple": "menende",
+      "passive": "menes",
+      "english": "to mean; to be of the opinion",
+      "englishPresent": "mean / means",
+      "englishPast": "meant",
+      "englishParticiple": "meant",
+      "exampleNorwegian": "Hva mener du med det?",
+      "exampleEnglish": "What do you mean by that?",
+      "note": "Mene can express an opinion or what a person intends to say. Compare bety for the meaning of a word. The imperative and present participle are uncommon.",
+      "audio": "media/norsk50_mene.mp3",
+      "audioScript": "å mene. mener. mente. har ment. hadde ment. skal mene. vil mene. vil ha ment. ville mene. ville ha ment. men. ment. menende. menes. Hva mener du med det?"
+    },
+    {
+      "order": 20,
+      "lemma": "burde",
+      "sourceWordID": "B0623446-7B51-5C50-9E6A-70DD4E89A172",
+      "sourceFrequencyRank": 110,
+      "sourceInflections": [
+        "bør",
+        "burdet"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "bør",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "burde",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "burdet",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "bør",
+      "past": "burde",
+      "participle": "burdet",
+      "imperative": "",
+      "presentParticiple": "",
+      "passive": "",
+      "english": "should; ought to",
+      "englishPresent": "should / ought to",
+      "englishPast": "should / ought to (context-dependent)",
+      "englishParticiple": "no direct English modal equivalent",
+      "exampleNorwegian": "Du burde ta en pause nå.",
+      "exampleEnglish": "You should take a break now.",
+      "note": "Both bør and burde can give advice about now; burde often sounds softer. Burde is also the grammatical past form. Burdet is uncommon. For should have done, normally use burde ha gjort, rather than har burdet gjøre. No ordinary imperative or passive.",
+      "modal": true,
+      "audio": "media/norsk50_burde.mp3",
+      "audioScript": "å burde. bør. burde. har burdet. hadde burdet. burdet. Du burde ta en pause nå."
+    },
+    {
+      "order": 21,
+      "lemma": "finnes",
+      "sourceWordID": "BB387CC2-5D30-5668-8D1D-FC1E86485444",
+      "sourceFrequencyRank": 116,
+      "sourceInflections": [
+        "fins",
+        "fantes",
+        "fans",
+        "funnes"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "finnes",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "fins",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "fantes",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "fans",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "funnes",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "finnes",
+      "past": "fantes",
+      "participle": "funnes",
+      "imperative": "",
+      "presentParticiple": "",
+      "passive": "",
+      "english": "to exist; to be found",
+      "englishPresent": "exist / exists; there is / are",
+      "englishPast": "existed; there was / were",
+      "englishParticiple": "existed",
+      "exampleNorwegian": "Det finnes en kafé ved stasjonen.",
+      "exampleEnglish": "There is a café by the station.",
+      "note": "Finnes has active meaning despite its -s ending. Do not confuse it with finne (find). It has no separate ordinary passive or imperative.",
+      "variants": "Presens: finnes / fins.",
+      "audio": "media/norsk50_finnes.mp3",
+      "audioScript": "å finnes. finnes. fantes. har funnes. hadde funnes. skal finnes. vil finnes. vil ha funnes. ville finnes. ville ha funnes. funnes. Det finnes en kafé ved stasjonen."
+    },
+    {
+      "order": 22,
+      "lemma": "finne",
+      "sourceWordID": "06E8C0E3-7D6B-5915-A4B1-6B1A8D180992",
+      "sourceFrequencyRank": 118,
+      "sourceInflections": [
+        "finn",
+        "finner",
+        "fant",
+        "funnet",
+        "finnende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "finn",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "finner",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "fant",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "funnet",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "finnende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "finner",
+      "past": "fant",
+      "participle": "funnet",
+      "imperative": "finn",
+      "presentParticiple": "finnende",
+      "passive": "finnes",
+      "english": "to find",
+      "englishPresent": "find / finds",
+      "englishPast": "found",
+      "englishParticiple": "found",
+      "exampleNorwegian": "Jeg finner nøklene i veska.",
+      "exampleEnglish": "I find the keys in the bag.",
+      "note": "The passive finnes has the same spelling as the separate verb finnes, meaning exist. Finnende is uncommon in everyday speech.",
+      "audio": "media/norsk50_finne.mp3",
+      "audioScript": "å finne. finner. fant. har funnet. hadde funnet. skal finne. vil finne. vil ha funnet. ville finne. ville ha funnet. finn. funnet. finnende. finnes. Jeg finner nøklene i veska."
+    },
+    {
+      "order": 23,
+      "lemma": "la",
+      "sourceWordID": "5558BA0F-C6C2-5330-879B-A6FA5601639F",
+      "sourceFrequencyRank": 121,
+      "sourceInflections": [
+        "lar",
+        "lot",
+        "latt"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "la",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "lar",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "lot",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "latt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "la",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "lar",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "ladde",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "ladd",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "lar",
+      "past": "lot",
+      "participle": "latt",
+      "imperative": "la",
+      "presentParticiple": "",
+      "passive": "",
+      "english": "to let; to allow",
+      "englishPresent": "let / lets",
+      "englishPast": "let",
+      "englishParticiple": "let",
+      "exampleNorwegian": "Hun lar meg låne sykkelen.",
+      "exampleEnglish": "She lets me borrow the bicycle.",
+      "note": "La + object + infinitive: lar meg låne, without å. This card is la meaning let, not the homonym meaning load. No ordinary separate passive or present participle is taught for this sense.",
+      "audio": "media/norsk50_la.mp3",
+      "audioScript": "å la. lar. lot. har latt. hadde latt. skal la. vil la. vil ha latt. ville la. ville ha latt. la. latt. Hun lar meg låne sykkelen."
+    },
+    {
+      "order": 24,
+      "lemma": "stå",
+      "sourceWordID": "BC778BF7-45B2-5D95-B284-750C5535BAD8",
+      "sourceFrequencyRank": 125,
+      "sourceInflections": [
+        "står",
+        "sto",
+        "stod",
+        "stått",
+        "stås",
+        "stående"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "står",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "sto",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "stod",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "stått",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "stås",
+          "tags": [
+            "infinitive",
+            "passive"
+          ]
+        },
+        {
+          "form": "stående",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        },
+        {
+          "form": "stå",
+          "tags": [
+            "imperative"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "står",
+      "past": "sto",
+      "participle": "stått",
+      "imperative": "stå",
+      "presentParticiple": "stående",
+      "passive": "stås",
+      "english": "to stand",
+      "englishPresent": "stand / stands",
+      "englishPast": "stood",
+      "englishParticiple": "stood",
+      "exampleNorwegian": "Jeg står ved inngangen.",
+      "exampleEnglish": "I am standing by the entrance.",
+      "note": "Norwegian normally uses the simple present where English uses am standing. Stås is restricted to particular constructions.",
+      "variants": "Preteritum: sto / stod.",
+      "audio": "media/norsk50_sta.mp3",
+      "audioScript": "å stå. står. sto. har stått. hadde stått. skal stå. vil stå. vil ha stått. ville stå. ville ha stått. stå. stått. stående. stås. Jeg står ved inngangen."
+    },
+    {
+      "order": 25,
+      "lemma": "ønske",
+      "sourceWordID": "5FEFD884-9A10-5420-B010-B9F604F70A5D",
+      "sourceFrequencyRank": 126,
+      "sourceInflections": [
+        "ønsk",
+        "ønsker",
+        "ønska",
+        "ønsket",
+        "ønskte",
+        "ønskt"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "ønsk",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "ønsker",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "ønska",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "ønsket",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "ønskte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "ønska",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "ønsket",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "ønskt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "ønsker",
+      "past": "ønsket",
+      "participle": "ønsket",
+      "imperative": "ønsk",
+      "presentParticiple": "ønskende",
+      "passive": "ønskes",
+      "english": "to wish; to want",
+      "englishPresent": "wish / wishes",
+      "englishPast": "wished",
+      "englishParticiple": "wished",
+      "exampleNorwegian": "Jeg ønsker deg en god tur.",
+      "exampleEnglish": "I wish you a good trip.",
+      "note": "Ønsker du ...? can be a polite way to ask what someone wants. Ønskende is uncommon.",
+      "variants": "Preteritum og perfektum partisipp: ønsket / ønska.",
+      "audio": "media/norsk50_onske.mp3",
+      "audioScript": "å ønske. ønsker. ønsket. har ønsket. hadde ønsket. skal ønske. vil ønske. vil ha ønsket. ville ønske. ville ha ønsket. ønsk. ønsket. ønskende. ønskes. Jeg ønsker deg en god tur."
+    },
+    {
+      "order": 26,
+      "lemma": "bruke",
+      "sourceWordID": "CD150A67-EFF1-5B49-A797-8A036B03FE69",
+      "sourceFrequencyRank": 127,
+      "sourceInflections": [
+        "bruk",
+        "bruker",
+        "brukes",
+        "brukte",
+        "brukt",
+        "brukende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "bruk",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "bruker",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "brukes",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "brukte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "brukt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "brukende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "bruker",
+      "past": "brukte",
+      "participle": "brukt",
+      "imperative": "bruk",
+      "presentParticiple": "brukende",
+      "passive": "brukes",
+      "english": "to use; to spend (time or money)",
+      "englishPresent": "use / uses",
+      "englishPast": "used",
+      "englishParticiple": "used",
+      "exampleNorwegian": "Jeg bruker denne boka hver dag.",
+      "exampleEnglish": "I use this book every day.",
+      "note": "Bruke tid på means spend time on. Brukende is uncommon as a free-standing adjective.",
+      "audio": "media/norsk50_bruke.mp3",
+      "audioScript": "å bruke. bruker. brukte. har brukt. hadde brukt. skal bruke. vil bruke. vil ha brukt. ville bruke. ville ha brukt. bruk. brukt. brukende. brukes. Jeg bruker denne boka hver dag."
+    },
+    {
+      "order": 27,
+      "lemma": "skje",
+      "sourceWordID": "36743B5C-E167-4C5E-88AF-7BAF5136B707",
+      "sourceFrequencyRank": 134,
+      "sourceInflections": [
+        "skjer",
+        "skjedde",
+        "har skjedd"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "skje",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "skjer",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "skjedde",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "skjedd",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "skjer",
+      "past": "skjedde",
+      "participle": "skjedd",
+      "imperative": "skje",
+      "presentParticiple": "",
+      "passive": "",
+      "english": "to happen",
+      "englishPresent": "happen / happens",
+      "englishPast": "happened",
+      "englishParticiple": "happened",
+      "exampleNorwegian": "Hva skjer etter møtet?",
+      "exampleEnglish": "What happens after the meeting?",
+      "note": "The imperative is mainly used in wishes or fixed expressions. Skje is intransitive, with no ordinary passive.",
+      "audio": "media/norsk50_skje.mp3",
+      "audioScript": "å skje. skjer. skjedde. har skjedd. hadde skjedd. skal skje. vil skje. vil ha skjedd. ville skje. ville ha skjedd. skje. skjedd. Hva skjer etter møtet?"
+    },
+    {
+      "order": 28,
+      "lemma": "vise",
+      "sourceWordID": "E66F8202-4946-54DA-B4AB-2C56D0A03B0A",
+      "sourceFrequencyRank": 156,
+      "sourceInflections": [
+        "vis",
+        "viser",
+        "vises",
+        "viste",
+        "vist",
+        "visende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "vis",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "viser",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "vises",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "viste",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "vist",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "visende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "viser",
+      "past": "viste",
+      "participle": "vist",
+      "imperative": "vis",
+      "presentParticiple": "visende",
+      "passive": "vises",
+      "english": "to show",
+      "englishPresent": "show / shows",
+      "englishPast": "showed",
+      "englishParticiple": "shown",
+      "exampleNorwegian": "Kan du vise meg veien?",
+      "exampleEnglish": "Can you show me the way?",
+      "note": "Vise seg can mean appear or turn out. Visende is uncommon on its own.",
+      "audio": "media/norsk50_vise.mp3",
+      "audioScript": "å vise. viser. viste. har vist. hadde vist. skal vise. vil vise. vil ha vist. ville vise. ville ha vist. vis. vist. visende. vises. Kan du vise meg veien?"
+    },
+    {
+      "order": 29,
+      "lemma": "holde",
+      "sourceWordID": "CF92C90E-BCBC-5EA6-9C44-2CDA3AF18B03",
+      "sourceFrequencyRank": 157,
+      "sourceInflections": [
+        "hold",
+        "holder",
+        "holdes",
+        "holdt",
+        "holdende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "hold",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "holder",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "holdes",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "holdt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "holdt",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "holdende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "holder",
+      "past": "holdt",
+      "participle": "holdt",
+      "imperative": "hold",
+      "presentParticiple": "holdende",
+      "passive": "holdes",
+      "english": "to hold; to keep",
+      "englishPresent": "hold / holds",
+      "englishPast": "held",
+      "englishParticiple": "held",
+      "exampleNorwegian": "Jeg holder døra åpen for deg.",
+      "exampleEnglish": "I hold the door open for you.",
+      "note": "The past tense and past participle are both holdt.",
+      "audio": "media/norsk50_holde.mp3",
+      "audioScript": "å holde. holder. holdt. har holdt. hadde holdt. skal holde. vil holde. vil ha holdt. ville holde. ville ha holdt. hold. holdt. holdende. holdes. Jeg holder døra åpen for deg."
+    },
+    {
+      "order": 30,
+      "lemma": "kjøpe",
+      "sourceWordID": "23569E77-B625-531E-83F0-4852B24E8858",
+      "sourceFrequencyRank": 159,
+      "sourceInflections": [
+        "kjøp",
+        "kjøper",
+        "kjøpes",
+        "kjøpte",
+        "kjøpt"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "kjøp",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "kjøper",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "kjøpes",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "kjøpte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "kjøpt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "kjøper",
+      "past": "kjøpte",
+      "participle": "kjøpt",
+      "imperative": "kjøp",
+      "presentParticiple": "kjøpende",
+      "passive": "kjøpes",
+      "english": "to buy",
+      "englishPresent": "buy / buys",
+      "englishPast": "bought",
+      "englishParticiple": "bought",
+      "exampleNorwegian": "Vi kjøper brød på vei hjem.",
+      "exampleEnglish": "We buy bread on the way home.",
+      "note": "The past tense is kjøpte; the past participle after har is kjøpt.",
+      "audio": "media/norsk50_kjope.mp3",
+      "audioScript": "å kjøpe. kjøper. kjøpte. har kjøpt. hadde kjøpt. skal kjøpe. vil kjøpe. vil ha kjøpt. ville kjøpe. ville ha kjøpt. kjøp. kjøpt. kjøpende. kjøpes. Vi kjøper brød på vei hjem."
+    },
+    {
+      "order": 31,
+      "lemma": "ligge",
+      "sourceWordID": "A9342B41-4E17-50AB-A752-7E0148BA6E92",
+      "sourceFrequencyRank": 161,
+      "sourceInflections": [
+        "ligg",
+        "ligger",
+        "ligges",
+        "lå",
+        "ligget",
+        "liggende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "ligg",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "ligger",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "ligges",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "lå",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "ligget",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "liggende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "ligger",
+      "past": "lå",
+      "participle": "ligget",
+      "imperative": "ligg",
+      "presentParticiple": "liggende",
+      "passive": "ligges",
+      "english": "to lie; to be lying / located",
+      "englishPresent": "lie / lies",
+      "englishPast": "lay",
+      "englishParticiple": "lain",
+      "exampleNorwegian": "Boka ligger på bordet.",
+      "exampleEnglish": "The book is lying on the table.",
+      "note": "Ligge describes position; legge describes putting something into position. English lie / lay / lain here is the position verb, not tell a lie. Ligges is uncommon.",
+      "audio": "media/norsk50_ligge.mp3",
+      "audioScript": "å ligge. ligger. lå. har ligget. hadde ligget. skal ligge. vil ligge. vil ha ligget. ville ligge. ville ha ligget. ligg. ligget. liggende. ligges. Boka ligger på bordet."
+    },
+    {
+      "order": 32,
+      "lemma": "lage",
+      "sourceWordID": "F3C7979A-50FF-5C9B-B802-4203C7293665",
+      "sourceFrequencyRank": 163,
+      "sourceInflections": [
+        "lag",
+        "lager",
+        "lages",
+        "laga",
+        "laget",
+        "lagde"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "lag",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "lager",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "lages",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "laga",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "laget",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "lagde",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "laga",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "laget",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "lagd",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "lagende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "lager",
+      "past": "laget",
+      "participle": "laget",
+      "imperative": "lag",
+      "presentParticiple": "lagende",
+      "passive": "lages",
+      "english": "to make; to prepare",
+      "englishPresent": "make / makes",
+      "englishPast": "made",
+      "englishParticiple": "made",
+      "exampleNorwegian": "Jeg lager middag til oss.",
+      "exampleEnglish": "I am making dinner for us.",
+      "note": "Lage is useful for making food or creating something.",
+      "variants": "Preteritum: laget / laga / lagde. Perfektum partisipp: laget / laga / lagd.",
+      "audio": "media/norsk50_lage.mp3",
+      "audioScript": "å lage. lager. laget. har laget. hadde laget. skal lage. vil lage. vil ha laget. ville lage. ville ha laget. lag. laget. lagende. lages. Jeg lager middag til oss."
+    },
+    {
+      "order": 33,
+      "lemma": "bety",
+      "sourceWordID": "13C2829C-605E-56AA-8BD1-C5C4F10D1582",
+      "sourceFrequencyRank": 166,
+      "sourceInflections": [
+        "betyr",
+        "betydde",
+        "betød",
+        "betydd"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "betyr",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "betydde",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "betød",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "betydd",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "betyde",
+          "tags": [
+            "alternative",
+            "obsolete"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "betyr",
+      "past": "betydde",
+      "participle": "betydd",
+      "imperative": "bety",
+      "presentParticiple": "betydende",
+      "passive": "betys",
+      "english": "to mean; to signify",
+      "englishPresent": "mean / means",
+      "englishPast": "meant",
+      "englishParticiple": "meant",
+      "exampleNorwegian": "Hva betyr dette ordet?",
+      "exampleEnglish": "What does this word mean?",
+      "note": "Bety describes meaning or significance. Compare mene for what a person means or thinks. The imperative and s-passive are uncommon.",
+      "variants": "Preteritum: betydde / betød.",
+      "audio": "media/norsk50_bety.mp3",
+      "audioScript": "å bety. betyr. betydde. har betydd. hadde betydd. skal bety. vil bety. vil ha betydd. ville bety. ville ha betydd. bety. betydd. betydende. betys. Hva betyr dette ordet?"
+    },
+    {
+      "order": 34,
+      "lemma": "sette",
+      "sourceWordID": "CB80DEC5-82E2-58F3-8A7F-304F3148995C",
+      "sourceFrequencyRank": 169,
+      "sourceInflections": [
+        "setter",
+        "satte",
+        "satt",
+        "settes",
+        "settende",
+        "sett"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "setter",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "satte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "satt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "settes",
+          "tags": [
+            "infinitive",
+            "passive"
+          ]
+        },
+        {
+          "form": "settende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        },
+        {
+          "form": "sett",
+          "tags": [
+            "imperative"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "setter",
+      "past": "satte",
+      "participle": "satt",
+      "imperative": "sett",
+      "presentParticiple": "settende",
+      "passive": "settes",
+      "english": "to put; to set",
+      "englishPresent": "put / puts; set / sets",
+      "englishPast": "put / set",
+      "englishParticiple": "put / set",
+      "exampleNorwegian": "Jeg setter koppen på bordet.",
+      "exampleEnglish": "I put the cup on the table.",
+      "note": "Sette is transitive: put something somewhere. Sette seg means sit down. Do not confuse satt (participle of sette) with the past tense of sitte.",
+      "audio": "media/norsk50_sette.mp3",
+      "audioScript": "å sette. setter. satte. har satt. hadde satt. skal sette. vil sette. vil ha satt. ville sette. ville ha satt. sett. satt. settende. settes. Jeg setter koppen på bordet."
+    },
+    {
+      "order": 35,
+      "lemma": "synes",
+      "sourceWordID": "8BDCC41D-24BE-5B3D-A0F7-0F9134E52731",
+      "sourceFrequencyRank": 170,
+      "sourceInflections": [
+        "syns",
+        "syntes"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "synes",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "synes",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "syns",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "syntes",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "syntes",
+          "tags": [
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "synes",
+      "past": "syntes",
+      "participle": "syntes",
+      "imperative": "synes",
+      "presentParticiple": "",
+      "passive": "",
+      "english": "to think; to feel (an opinion)",
+      "englishPresent": "think / thinks; feel / feels",
+      "englishPast": "thought / felt",
+      "englishParticiple": "thought / felt",
+      "exampleNorwegian": "Jeg synes at norsk er morsomt.",
+      "exampleEnglish": "I think Norwegian is fun.",
+      "note": "Synes expresses a personal impression or opinion. It has active meaning despite -s. Har syntes is the perfect form. The imperative is rare; there is no separate ordinary passive.",
+      "variants": "Presens: synes / syns.",
+      "audio": "media/norsk50_synes.mp3",
+      "audioScript": "å synes. synes. syntes. har syntes. hadde syntes. skal synes. vil synes. vil ha syntes. ville synes. ville ha syntes. synes. syntes. Jeg synes at norsk er morsomt."
+    },
+    {
+      "order": 36,
+      "lemma": "prøve",
+      "sourceWordID": "BD767382-1348-50D6-A3B8-C8BC5267137D",
+      "sourceFrequencyRank": 172,
+      "sourceInflections": [
+        "prøv",
+        "prøver",
+        "prøves",
+        "prøvde",
+        "prøvd",
+        "prøvende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "prøv",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "prøver",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "prøves",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "prøvde",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "prøvd",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "prøvende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "prøver",
+      "past": "prøvde",
+      "participle": "prøvd",
+      "imperative": "prøv",
+      "presentParticiple": "prøvende",
+      "passive": "prøves",
+      "english": "to try; to test",
+      "englishPresent": "try / tries",
+      "englishPast": "tried",
+      "englishParticiple": "tried",
+      "exampleNorwegian": "Jeg prøver å snakke norsk hver dag.",
+      "exampleEnglish": "I try to speak Norwegian every day.",
+      "note": "Prøve å + infinitive means try to do something.",
+      "audio": "media/norsk50_prove.mp3",
+      "audioScript": "å prøve. prøver. prøvde. har prøvd. hadde prøvd. skal prøve. vil prøve. vil ha prøvd. ville prøve. ville ha prøvd. prøv. prøvd. prøvende. prøves. Jeg prøver å snakke norsk hver dag."
+    },
+    {
+      "order": 37,
+      "lemma": "gjelde",
+      "sourceWordID": "91C95415-38AB-5FB3-A37D-53373741BFCE",
+      "sourceFrequencyRank": 181,
+      "sourceInflections": [
+        "gjelder",
+        "gjeldes",
+        "gjaldt",
+        "gjeldt",
+        "gjeldende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "gjelder",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "gjeldes",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "gjaldt",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "gjeldt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "gjeldende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        },
+        {
+          "form": "gjeld",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "gjelder",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "gjeldes",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "gjelda",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "gjeldet",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "gjeldte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "gjelda",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "gjeldet",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "gjeldt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "gjeldende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "gjelder",
+      "past": "gjaldt",
+      "participle": "gjeldt",
+      "imperative": "",
+      "presentParticiple": "gjeldende",
+      "passive": "gjeldes",
+      "english": "to apply; to be valid; to concern",
+      "englishPresent": "apply / applies",
+      "englishPast": "applied",
+      "englishParticiple": "applied",
+      "exampleNorwegian": "Denne billetten gjelder hele dagen.",
+      "exampleEnglish": "This ticket is valid all day.",
+      "note": "This card uses gjelde meaning apply or be valid. The homonym meaning castrate has different inflections and is excluded. Gjeldende often means current or applicable. No ordinary imperative is taught for this sense; gjeldes is rare.",
+      "audio": "media/norsk50_gjelde.mp3",
+      "audioScript": "å gjelde. gjelder. gjaldt. har gjeldt. hadde gjeldt. skal gjelde. vil gjelde. vil ha gjeldt. ville gjelde. ville ha gjeldt. gjeldt. gjeldende. gjeldes. Denne billetten gjelder hele dagen."
+    },
+    {
+      "order": 38,
+      "lemma": "håpe",
+      "sourceWordID": "5A13D2A7-177C-5B46-B31E-CF5665998050",
+      "sourceFrequencyRank": 189,
+      "sourceInflections": [
+        "håper",
+        "håpa",
+        "håpet"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "håper",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "håpa",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "håpet",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "håpa",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "håpet",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "håper",
+      "past": "håpet",
+      "participle": "håpet",
+      "imperative": "håp",
+      "presentParticiple": "håpende",
+      "passive": "håpes",
+      "english": "to hope",
+      "englishPresent": "hope / hopes",
+      "englishPast": "hoped",
+      "englishParticiple": "hoped",
+      "exampleNorwegian": "Jeg håper at du får en fin dag.",
+      "exampleEnglish": "I hope you have a nice day.",
+      "note": "Håpe på means hope for.",
+      "variants": "Preteritum og perfektum partisipp: håpet / håpa.",
+      "audio": "media/norsk50_hape.mp3",
+      "audioScript": "å håpe. håper. håpet. har håpet. hadde håpet. skal håpe. vil håpe. vil ha håpet. ville håpe. ville ha håpet. håp. håpet. håpende. håpes. Jeg håper at du får en fin dag."
+    },
+    {
+      "order": 39,
+      "lemma": "kjenne",
+      "sourceWordID": "73A4B2E0-E26C-5648-8530-479A83C459C2",
+      "sourceFrequencyRank": 190,
+      "sourceInflections": [
+        "kjenn",
+        "kjenner",
+        "kjennes",
+        "kjente",
+        "kjent"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "kjenn",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "kjenner",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "kjennes",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "kjente",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "kjent",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "kjenner",
+      "past": "kjente",
+      "participle": "kjent",
+      "imperative": "kjenn",
+      "presentParticiple": "kjennende",
+      "passive": "kjennes",
+      "english": "to know; to be familiar with; to feel",
+      "englishPresent": "know / knows",
+      "englishPast": "knew",
+      "englishParticiple": "known",
+      "exampleNorwegian": "Jeg kjenner naboen min godt.",
+      "exampleEnglish": "I know my neighbour well.",
+      "note": "Use kjenne for familiarity with people and places; use vite for facts. Kjenne can also mean physically feel. Kjennende is uncommon.",
+      "audio": "media/norsk50_kjenne.mp3",
+      "audioScript": "å kjenne. kjenner. kjente. har kjent. hadde kjent. skal kjenne. vil kjenne. vil ha kjent. ville kjenne. ville ha kjent. kjenn. kjent. kjennende. kjennes. Jeg kjenner naboen min godt."
+    },
+    {
+      "order": 40,
+      "lemma": "klare",
+      "sourceWordID": "230B503A-D4C2-59E2-ADC6-6B4B9F280531",
+      "sourceFrequencyRank": 193,
+      "sourceInflections": [
+        "klar",
+        "klarer",
+        "klares",
+        "klara",
+        "klaret",
+        "klarte"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "klar",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "klarer",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "klares",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "klara",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "klaret",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "klarte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "klara",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "klaret",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "klart",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "klarende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        },
+        {
+          "form": "klar",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "klarer",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "klares",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "klarte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "klart",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "klarer",
+      "past": "klarte",
+      "participle": "klart",
+      "imperative": "klar",
+      "presentParticiple": "",
+      "passive": "klares",
+      "english": "to manage; to succeed in",
+      "englishPresent": "manage / manages",
+      "englishPast": "managed",
+      "englishParticiple": "managed",
+      "exampleNorwegian": "Jeg klarer å lese denne teksten.",
+      "exampleEnglish": "I manage to read this text.",
+      "note": "This card uses klare meaning manage: klare å + infinitive. The different sense clear or clarify can have other weak past forms. No ordinary present participle is taught for this sense.",
+      "audio": "media/norsk50_klare.mp3",
+      "audioScript": "å klare. klarer. klarte. har klart. hadde klart. skal klare. vil klare. vil ha klart. ville klare. ville ha klart. klar. klart. klares. Jeg klarer å lese denne teksten."
+    },
+    {
+      "order": 41,
+      "lemma": "snakke",
+      "sourceWordID": "D42F7905-F362-5044-9A59-7DA5CF1D09D5",
+      "sourceFrequencyRank": 196,
+      "sourceInflections": [
+        "snakk",
+        "snakker",
+        "snakkes",
+        "snakka",
+        "snakket"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "snakk",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "snakker",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "snakkes",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "snakka",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "snakka",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "snakket",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "snakket",
+          "tags": [
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "snakker",
+      "past": "snakket",
+      "participle": "snakket",
+      "imperative": "snakk",
+      "presentParticiple": "snakkende",
+      "passive": "snakkes",
+      "english": "to speak; to talk",
+      "englishPresent": "speak / speaks",
+      "englishPast": "spoke",
+      "englishParticiple": "spoken",
+      "exampleNorwegian": "Vi snakker norsk på jobb.",
+      "exampleEnglish": "We speak Norwegian at work.",
+      "note": "Vi snakkes! is a common way to say Talk to you later.",
+      "variants": "Preteritum og perfektum partisipp: snakket / snakka.",
+      "audio": "media/norsk50_snakke.mp3",
+      "audioScript": "å snakke. snakker. snakket. har snakket. hadde snakket. skal snakke. vil snakke. vil ha snakket. ville snakke. ville ha snakket. snakk. snakket. snakkende. snakkes. Vi snakker norsk på jobb."
+    },
+    {
+      "order": 42,
+      "lemma": "legge",
+      "sourceWordID": "56FFC075-BB5E-5079-9E34-1CB1D7F0AC38",
+      "sourceFrequencyRank": 199,
+      "sourceInflections": [
+        "legger",
+        "la",
+        "lagt",
+        "legges",
+        "leggende",
+        "legg"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "legger",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "la",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "lagt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "legges",
+          "tags": [
+            "infinitive",
+            "passive"
+          ]
+        },
+        {
+          "form": "leggende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        },
+        {
+          "form": "legg",
+          "tags": [
+            "imperative"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "legger",
+      "past": "la",
+      "participle": "lagt",
+      "imperative": "legg",
+      "presentParticiple": "leggende",
+      "passive": "legges",
+      "english": "to lay; to put down",
+      "englishPresent": "lay / lays",
+      "englishPast": "laid",
+      "englishParticiple": "laid",
+      "exampleNorwegian": "Jeg legger boka på bordet.",
+      "exampleEnglish": "I put the book down on the table.",
+      "note": "Legge describes placing something down; ligge describes its position. Legge seg means go to bed or lie down. La here is a past form, not the infinitive la (let).",
+      "audio": "media/norsk50_legge.mp3",
+      "audioScript": "å legge. legger. la. har lagt. hadde lagt. skal legge. vil legge. vil ha lagt. ville legge. ville ha lagt. legg. lagt. leggende. legges. Jeg legger boka på bordet."
+    },
+    {
+      "order": 43,
+      "lemma": "føle",
+      "sourceWordID": "5BB71F72-2022-5D33-93A1-6319B0B3667C",
+      "sourceFrequencyRank": 206,
+      "sourceInflections": [
+        "føl",
+        "føler",
+        "føles",
+        "følte",
+        "følt",
+        "følende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "føl",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "føler",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "føles",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "følte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "følt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "følende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "føler",
+      "past": "følte",
+      "participle": "følt",
+      "imperative": "føl",
+      "presentParticiple": "følende",
+      "passive": "føles",
+      "english": "to feel",
+      "englishPresent": "feel / feels",
+      "englishPast": "felt",
+      "englishParticiple": "felt",
+      "exampleNorwegian": "Jeg føler meg bedre i dag.",
+      "exampleEnglish": "I feel better today.",
+      "note": "Føle seg + adjective describes how someone feels: føler meg bedre.",
+      "audio": "media/norsk50_fole.mp3",
+      "audioScript": "å føle. føler. følte. har følt. hadde følt. skal føle. vil føle. vil ha følt. ville føle. ville ha følt. føl. følt. følende. føles. Jeg føler meg bedre i dag."
+    },
+    {
+      "order": 44,
+      "lemma": "skjønne",
+      "sourceWordID": "BEB99C6B-C815-595A-A252-5DFA5F67A4F8",
+      "sourceFrequencyRank": 215,
+      "sourceInflections": [
+        "skjønn",
+        "skjønner",
+        "skjønte",
+        "skjønt"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "skjønn",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "skjønner",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "skjønte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "skjønt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "skjønner",
+      "past": "skjønte",
+      "participle": "skjønt",
+      "imperative": "skjønn",
+      "presentParticiple": "skjønnende",
+      "passive": "skjønnes",
+      "english": "to understand; to realise",
+      "englishPresent": "understand / understands",
+      "englishPast": "understood",
+      "englishParticiple": "understood",
+      "exampleNorwegian": "Nå skjønner jeg hva du mener.",
+      "exampleEnglish": "Now I understand what you mean.",
+      "note": "Skjønne is a common conversational alternative to forstå. Skjønnende is uncommon.",
+      "audio": "media/norsk50_skjonne.mp3",
+      "audioScript": "å skjønne. skjønner. skjønte. har skjønt. hadde skjønt. skal skjønne. vil skjønne. vil ha skjønt. ville skjønne. ville ha skjønt. skjønn. skjønt. skjønnende. skjønnes. Nå skjønner jeg hva du mener."
+    },
+    {
+      "order": 45,
+      "lemma": "følge",
+      "sourceWordID": "5CAABE65-0E63-5BCE-A955-A88984A296F5",
+      "sourceFrequencyRank": 216,
+      "sourceInflections": [
+        "følg",
+        "følger",
+        "følges",
+        "fulgte",
+        "fulgt",
+        "følgende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "følg",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "følger",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "følges",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "fulgte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "fulgt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "følgende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "følger",
+      "past": "fulgte",
+      "participle": "fulgt",
+      "imperative": "følg",
+      "presentParticiple": "følgende",
+      "passive": "følges",
+      "english": "to follow; to accompany",
+      "englishPresent": "follow / follows",
+      "englishPast": "followed",
+      "englishParticiple": "followed",
+      "exampleNorwegian": "Jeg følger deg til stasjonen.",
+      "exampleEnglish": "I will accompany you to the station.",
+      "note": "Følge can mean follow or accompany. Følgende also means the following. The present tense can describe a future action.",
+      "audio": "media/norsk50_folge.mp3",
+      "audioScript": "å følge. følger. fulgte. har fulgt. hadde fulgt. skal følge. vil følge. vil ha fulgt. ville følge. ville ha fulgt. følg. fulgt. følgende. følges. Jeg følger deg til stasjonen."
+    },
+    {
+      "order": 46,
+      "lemma": "begynne",
+      "sourceWordID": "69AE8ECD-1A40-500A-9A93-4BA1277EDF86",
+      "sourceFrequencyRank": 221,
+      "sourceInflections": [
+        "begynn",
+        "begynner",
+        "begynte",
+        "begynt",
+        "begynnende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "begynn",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "begynner",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "begynte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "begynt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "begynnende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "begynner",
+      "past": "begynte",
+      "participle": "begynt",
+      "imperative": "begynn",
+      "presentParticiple": "begynnende",
+      "passive": "begynnes",
+      "english": "to begin; to start",
+      "englishPresent": "begin / begins",
+      "englishPast": "began",
+      "englishParticiple": "begun",
+      "exampleNorwegian": "Kurset begynner klokka ni.",
+      "exampleEnglish": "The course starts at nine o'clock.",
+      "note": "Begynne å + infinitive means begin to do something.",
+      "audio": "media/norsk50_begynne.mp3",
+      "audioScript": "å begynne. begynner. begynte. har begynt. hadde begynt. skal begynne. vil begynne. vil ha begynt. ville begynne. ville ha begynt. begynn. begynt. begynnende. begynnes. Kurset begynner klokka ni."
+    },
+    {
+      "order": 47,
+      "lemma": "høre",
+      "sourceWordID": "85E6F50B-CC76-5B27-8739-BA54ACE03603",
+      "sourceFrequencyRank": 222,
+      "sourceInflections": [
+        "hør",
+        "hører",
+        "høres",
+        "hørte",
+        "hørt",
+        "hørende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "hør",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "hører",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "høres",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "hørte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "hørt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "hørende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "hører",
+      "past": "hørte",
+      "participle": "hørt",
+      "imperative": "hør",
+      "presentParticiple": "hørende",
+      "passive": "høres",
+      "english": "to hear; to listen",
+      "englishPresent": "hear / hears",
+      "englishPast": "heard",
+      "englishParticiple": "heard",
+      "exampleNorwegian": "Jeg hører musikk fra naboen.",
+      "exampleEnglish": "I hear music from the neighbour's place.",
+      "note": "Høre på means listen to. Høres can mean sounds, as in det høres bra ut.",
+      "audio": "media/norsk50_hore.mp3",
+      "audioScript": "å høre. hører. hørte. har hørt. hadde hørt. skal høre. vil høre. vil ha hørt. ville høre. ville ha hørt. hør. hørt. hørende. høres. Jeg hører musikk fra naboen."
+    },
+    {
+      "order": 48,
+      "lemma": "hjelpe",
+      "sourceWordID": "1B250543-CC2C-5A7E-9946-34164F08750C",
+      "sourceFrequencyRank": 226,
+      "sourceInflections": [
+        "hjelp",
+        "hjelper",
+        "hjalp",
+        "hjulpet",
+        "hjelpende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "hjelp",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "hjelper",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "hjalp",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "hjulpet",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "hjelpende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": false,
+      "present": "hjelper",
+      "past": "hjalp",
+      "participle": "hjulpet",
+      "imperative": "hjelp",
+      "presentParticiple": "hjelpende",
+      "passive": "hjelpes",
+      "english": "to help",
+      "englishPresent": "help / helps",
+      "englishPast": "helped",
+      "englishParticiple": "helped",
+      "exampleNorwegian": "Kan du hjelpe meg med leksene?",
+      "exampleEnglish": "Can you help me with my homework?",
+      "note": "Hjelpe is irregular: hjalp, hjulpet. Hjelpende often means helping or helpful.",
+      "audio": "media/norsk50_hjelpe.mp3",
+      "audioScript": "å hjelpe. hjelper. hjalp. har hjulpet. hadde hjulpet. skal hjelpe. vil hjelpe. vil ha hjulpet. ville hjelpe. ville ha hjulpet. hjelp. hjulpet. hjelpende. hjelpes. Kan du hjelpe meg med leksene?"
+    },
+    {
+      "order": 49,
+      "lemma": "kjøre",
+      "sourceWordID": "38A237EC-2A97-597E-854A-A61513813B1B",
+      "sourceFrequencyRank": 314,
+      "sourceInflections": [
+        "kjør",
+        "kjører",
+        "kjøres",
+        "kjørte",
+        "kjørt",
+        "kjørende"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "kjør",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "kjører",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "kjøres",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "kjørte",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "kjørt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        },
+        {
+          "form": "kjørende",
+          "tags": [
+            "participle",
+            "present"
+          ]
+        }
+      ],
+      "requestedAddition": true,
+      "present": "kjører",
+      "past": "kjørte",
+      "participle": "kjørt",
+      "imperative": "kjør",
+      "presentParticiple": "kjørende",
+      "passive": "kjøres",
+      "english": "to drive",
+      "englishPresent": "drive / drives",
+      "englishPast": "drove",
+      "englishParticiple": "driven",
+      "exampleNorwegian": "Jeg kjører til jobb i dag.",
+      "exampleEnglish": "I am driving to work today.",
+      "note": "Kjøre means drive, and can also refer to travelling in a vehicle. Requested addition: this verb is outside the first 50 verbs in the app's frequency order.",
+      "audio": "media/norsk50_kjore.mp3",
+      "audioScript": "å kjøre. kjører. kjørte. har kjørt. hadde kjørt. skal kjøre. vil kjøre. vil ha kjørt. ville kjøre. ville ha kjørt. kjør. kjørt. kjørende. kjøres. Jeg kjører til jobb i dag."
+    },
+    {
+      "order": 50,
+      "lemma": "tillate",
+      "sourceWordID": "47255AC4-C9AD-50E1-9A23-C1DC250D0729",
+      "sourceFrequencyRank": 1365,
+      "sourceInflections": [
+        "tillat",
+        "tillater",
+        "tillates",
+        "tillot",
+        "tillatt"
+      ],
+      "dictionaryEvidence": [
+        {
+          "form": "tillat",
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "form": "tillater",
+          "tags": [
+            "present"
+          ]
+        },
+        {
+          "form": "tillates",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "form": "tillot",
+          "tags": [
+            "past"
+          ]
+        },
+        {
+          "form": "tillatt",
+          "tags": [
+            "participle",
+            "past"
+          ]
+        }
+      ],
+      "requestedAddition": true,
+      "present": "tillater",
+      "past": "tillot",
+      "participle": "tillatt",
+      "imperative": "tillat",
+      "presentParticiple": "tillatende",
+      "passive": "tillates",
+      "english": "to allow; to permit",
+      "englishPresent": "allow / allows",
+      "englishPast": "allowed",
+      "englishParticiple": "allowed",
+      "exampleNorwegian": "Det er tillatt å parkere her.",
+      "exampleEnglish": "It is allowed to park here.",
+      "note": "Tillate = allow; tillatt = allowed. Er tillatt describes being permitted. For a person being allowed to do something, få lov til å is common; see få. Requested addition outside the first 50 verbs in the app's frequency order.",
+      "audio": "media/norsk50_tillate.mp3",
+      "audioScript": "å tillate. tillater. tillot. har tillatt. hadde tillatt. skal tillate. vil tillate. vil ha tillatt. ville tillate. ville ha tillatt. tillat. tillatt. tillatende. tillates. Det er tillatt å parkere her."
+    }
+  ]
+}

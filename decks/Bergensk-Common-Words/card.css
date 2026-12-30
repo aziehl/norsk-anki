@@ -1,0 +1,53 @@
+.card {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 19px; line-height: 1.5; color: #183b36; background: #f3f1e9;
+  margin: 0; padding: 22px 14px; text-align: left;}
+* {box-sizing: border-box;} .sheet {max-width: 720px; margin: auto;}
+.eyebrow {font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+  color: #55706a; font-weight: 650; margin-bottom: 8px;}
+.top {display: flex; align-items: baseline; justify-content: space-between; gap: 12px;}
+h1 {font-family: Georgia, serif; font-size: 46px; line-height: 1.1;
+  font-weight: 500; margin: 0 0 12px; letter-spacing: -.03em;}
+.order {font-size: 13px; color: #6a7973; white-space: nowrap;}
+.audio {margin: 0 0 18px;} .audio:empty {display:none;}
+.audio audio {height: 34px; width: min(100%, 360px);}
+.replay-button svg {height: 32px; width: 32px;}
+.example {background: #e6ece3; border-left: 3px solid #60826a;
+  border-radius: 0 10px 10px 0; padding: 15px 18px; margin: 18px 0 22px;}
+.example p {margin: 2px 0;} .label {font-size: 11px; font-weight: 700;
+  letter-spacing: .1em; text-transform: uppercase; color: #60756b; margin-bottom: 5px;}
+.translation {color: #51665c; margin-top: 7px !important;}
+.forms {background: #fffdf8; border: 1px solid #dcded3; border-radius: 12px;
+  overflow: hidden; margin-bottom: 16px;}
+table {width: 100%; border-collapse: collapse; font-size: 17px;}
+th, td {padding: 8px 15px; border-bottom: 1px solid #e7e9e0; vertical-align: top;}
+tr:last-child th, tr:last-child td {border-bottom: 0;}
+th {width: 46%; text-align: left; color: #64766c; font-size: 13px;
+  font-weight: 500; padding-top: 10px;}
+td {font-weight: 550; overflow-wrap: anywhere;}
+.minor table {font-size: 15px;} .minor th {font-size: 12px;}
+.minor th, .minor td {padding: 6px 15px;}
+h2 {font-size: 12px; letter-spacing: .1em; text-transform: uppercase;
+  color: #617568; margin: 22px 0 8px;}
+.variants, .pattern, .note {font-size: 14px; color: #4f655b; margin: 12px 2px;}
+.meaning {font-family: Georgia, serif; font-size: 28px; color: #8a572b; margin: 8px 0 18px;}
+.source {font-size: 11px; color: #758278; margin-top: 25px; overflow-wrap: anywhere;}
+.source a {color: inherit;} .back-example {font-size: 19px;}
+.hint {font-size: 12px; color: #758278; margin: 20px 0 0;}
+.nightMode.card, .night_mode.card {background: #17231f; color: #e2e8db;}
+.nightMode .forms, .night_mode .forms {background: #203129; border-color: #3d5043;}
+.nightMode .example, .night_mode .example {background: #273c30;}
+.nightMode th, .nightMode .note, .nightMode .variants, .nightMode .translation,
+.nightMode .pattern, .nightMode h2, .night_mode th, .night_mode .note,
+.night_mode .variants, .night_mode .translation, .night_mode .pattern,
+.night_mode h2 {color: #afc1ae;}
+.nightMode td, .nightMode th, .night_mode td, .night_mode th {border-color: #3c4e41;}
+.nightMode .meaning, .night_mode .meaning {color: #dfb17d;}
+@media(max-width: 430px) {.card {padding: 17px 11px;} h1 {font-size: 40px;}
+  th, td {padding-left: 11px; padding-right: 11px;} table {font-size: 16px;}
+  th {width: 47%;} .example {padding: 12px 14px;}}
+
+.kind {font-size:13px;color:#63766c;margin-bottom:14px}.aliases,.related {font-size:15px;color:#526d5d;margin:12px 0}.related a {color:inherit}.source p {margin:9px 0} details.more {margin:15px 0} details.more>summary {cursor:pointer;color:#63766c;font-size:14px;padding:8px 0}.term {font-size:42px}.tag {display:inline-block;padding:3px 9px;border:1px solid #d0d9ca;border-radius:15px;font-size:11px;margin-right:5px}.nightMode .aliases,.nightMode .related {color:#b4c7b3}
+
+.term {font-size:clamp(30px,8vw,42px);overflow-wrap:anywhere;min-width:0}.top h1 {flex:1}.top .order {flex-shrink:0}
+
+.voice-note {font-size:11px;color:#758278;margin:-10px 0 18px}.scope {font-size:12px;color:#758278}.strength-sterkt,.strength-svært-sterkt {color:#8f3430;border-color:#cd9b90;background:#f6e5df}.strength-middels {color:#855e31;border-color:#d6bc94}.nightMode .strength-sterkt,.nightMode .strength-svært-sterkt{background:#412b28;color:#ecc2b7}

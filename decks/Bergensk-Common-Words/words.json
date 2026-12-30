@@ -1,0 +1,4417 @@
+{
+  "title": "Bergensk · Common Words & Slang",
+  "count": 145,
+  "audio": "Piper talesyntese (no_NO), synthetic speech",
+  "sourceFileSHA256": "70c56c3f6e7e5f6b7b1a0b7434bee03d1f02cc3e24b3af900bf088042a667209",
+  "sources": {
+    "APP": {
+      "title": "Norsk Word of the Day · project Bergen entries",
+      "url": null
+    },
+    "LIA": {
+      "title": "UiO Text Laboratory · LIA Bergen frequency evidence (local project snapshot)",
+      "url": "https://tekstlab.uio.no/dialektord"
+    },
+    "SNL": {
+      "title": "Store norske leksikon · Bergen bymål",
+      "url": "https://snl.no/Bergen_bym%C3%A5l"
+    },
+    "BK": {
+      "title": "Bergen kommune · Ka betyr det for nokke?",
+      "url": "https://www.bergen.kommune.no/omkommunen/fakta-om-bergen/kuriosa/ka-betyr-det-for-nokke"
+    },
+    "UIB": {
+      "title": "Utdanning i Bergen · Hallaien! Lær deg bergensk",
+      "url": "https://www.utdanningibergen.no/studiebyen-bergen/om-bergen/hallaien-laer-deg-bergensk"
+    },
+    "STUDY": {
+      "title": "Study Bergen · Let's learn Bergen dialect!",
+      "url": "https://www.studybergen.com/guide-to-bergen/norwegian-culture-and-traditions/learn-bergensk"
+    },
+    "BRG": {
+      "title": "brgnsr.no · Bergensk",
+      "url": "https://brgnsr.no/bergensk/"
+    },
+    "BT": {
+      "title": "Bergens Tidende · Kromler (smuler) fra Bergens bord",
+      "url": "https://www.bt.no/btmeninger/kommentar/i/21A3jG/Kromler-smuler-fra-Bergens-bord"
+    },
+    "BTS": {
+      "title": "Bergens Tidende · Slik forstår du en bergenser",
+      "url": "https://www.bt.no/brandstudio/i/vm2nOB/slik-forstar-du-en-bergenser"
+    },
+    "NLL": {
+      "title": "Norwegian Language Learning · Dialects",
+      "url": "https://www.norwegianlanguagelearning.no/post/dialects/"
+    },
+    "DICT": {
+      "title": "Bokmålsordboka · relevant individual word entry",
+      "url": null
+    },
+    "WIKI": {
+      "title": "Norwegian Wiktionary · ræva",
+      "url": "https://no.wiktionary.org/wiki/r%C3%A6va"
+    },
+    "NAOB": {
+      "title": "Det Norske Akademis ordbok · føkk",
+      "url": "https://naob.no/ordbok/f%C3%B8kk"
+    }
+  },
+  "entries": [
+    {
+      "lemma": "eg",
+      "display": "eg",
+      "bokmal": "jeg",
+      "english": "I",
+      "exampleNorwegian": "Eg bor i Bergen.",
+      "exampleBokmal": "Jeg bor i Bergen.",
+      "exampleEnglish": "I live in Bergen.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "e"
+      ],
+      "sourceIDs": [
+        "APP",
+        "SNL"
+      ],
+      "notes": "Shared with other western dialects; not exclusive to Bergen. Reduced e can also be heard.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 1,
+      "audio": "media/bergensk_eg_d8c59e.mp3",
+      "audioScript": "eg. Eg bor i Bergen."
+    },
+    {
+      "lemma": "ka",
+      "display": "ka",
+      "bokmal": "hva",
+      "english": "what",
+      "exampleNorwegian": "Ka vil du ha te middag?",
+      "exampleBokmal": "Hva vil du ha til middag?",
+      "exampleEnglish": "What would you like for dinner?",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "APP",
+        "SNL"
+      ],
+      "notes": "Common Bergen question word. Kva belongs to other western varieties and is not presented as the default Bergen form here.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer"
+      ],
+      "pos": "dialect",
+      "order": 2,
+      "audio": "media/bergensk_ka_3ebb1c.mp3",
+      "audioScript": "ka. Ka vil du ha te middag?"
+    },
+    {
+      "lemma": "kor",
+      "display": "kor",
+      "bokmal": "hvor",
+      "english": "where",
+      "exampleNorwegian": "Kor ligger den nye butikken?",
+      "exampleBokmal": "Hvor ligger den nye butikken?",
+      "exampleEnglish": "Where is the new shop?",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "APP",
+        "SNL"
+      ],
+      "notes": "Also used for how in expressions such as kor stor (how big).",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer"
+      ],
+      "pos": "dialect",
+      "order": 3,
+      "audio": "media/bergensk_kor_6c7031.mp3",
+      "audioScript": "kor. Kor ligger den nye butikken?"
+    },
+    {
+      "lemma": "kordan",
+      "display": "kordan",
+      "bokmal": "hvordan",
+      "english": "how",
+      "exampleNorwegian": "Kordan kommer eg meg te sentrum?",
+      "exampleBokmal": "Hvordan kommer jeg meg til sentrum?",
+      "exampleEnglish": "How do I get to the city centre?",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "kossen"
+      ],
+      "sourceIDs": [
+        "APP",
+        "SNL"
+      ],
+      "notes": "Kordan and kossen vary by speaker; neither is a standardized dialect spelling.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 4,
+      "audio": "media/bergensk_kordan_e84926.mp3",
+      "audioScript": "kordan. Kordan kommer eg meg te sentrum?"
+    },
+    {
+      "lemma": "koffer",
+      "display": "koffer",
+      "bokmal": "hvorfor",
+      "english": "why",
+      "exampleNorwegian": "Koffer går bussen så tidlig?",
+      "exampleBokmal": "Hvorfor går bussen så tidlig?",
+      "exampleEnglish": "Why does the bus leave so early?",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "koffor",
+        "koffår"
+      ],
+      "sourceIDs": [
+        "APP",
+        "SNL"
+      ],
+      "notes": "Koffer follows the spelling preference already used in this project.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 5,
+      "audio": "media/bergensk_koffer_8b538c.mp3",
+      "audioScript": "koffer. Koffer går bussen så tidlig?"
+    },
+    {
+      "lemma": "kem",
+      "display": "kem",
+      "bokmal": "hvem",
+      "english": "who",
+      "exampleNorwegian": "Kem e det som banker på?",
+      "exampleBokmal": "Hvem er det som banker på?",
+      "exampleEnglish": "Who is knocking?",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "kæm"
+      ],
+      "sourceIDs": [
+        "SNL"
+      ],
+      "notes": "The initial sound is k; spellings vary.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 6,
+      "audio": "media/bergensk_kem_208015.mp3",
+      "audioScript": "kem. Kem e det som banker på?"
+    },
+    {
+      "lemma": "kalla",
+      "display": "kalla",
+      "bokmal": "hva slags; hvilken",
+      "english": "what kind of; which",
+      "exampleNorwegian": "Kalla bil har du kjøpt?",
+      "exampleBokmal": "Hva slags bil har du kjøpt?",
+      "exampleEnglish": "What kind of car have you bought?",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "kass"
+      ],
+      "sourceIDs": [
+        "SNL",
+        "BK"
+      ],
+      "notes": "Used before a noun in questions about kind or identity.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 7,
+      "audio": "media/bergensk_kalla_2e3b8c.mp3",
+      "audioScript": "kalla. Kalla bil har du kjøpt?"
+    },
+    {
+      "lemma": "hon",
+      "display": "hon",
+      "bokmal": "hun",
+      "english": "she; her",
+      "exampleNorwegian": "Hon venter på oss utenfor.",
+      "exampleBokmal": "Hun venter på oss utenfor.",
+      "exampleEnglish": "She is waiting for us outside.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "honn"
+      ],
+      "sourceIDs": [
+        "SNL",
+        "LIA"
+      ],
+      "notes": "Hon can serve as both subject and object; other Bergen speakers use hun/henne.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 8,
+      "audio": "media/bergensk_hon_0c11c4.mp3",
+      "audioScript": "hon. Hon venter på oss utenfor."
+    },
+    {
+      "lemma": "dokkar",
+      "display": "dokkar",
+      "bokmal": "dere",
+      "english": "you (plural)",
+      "exampleNorwegian": "Skal dokkar være med på tur?",
+      "exampleBokmal": "Skal dere være med på tur?",
+      "exampleEnglish": "Are you coming on the walk?",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "dokker",
+        "dåkkar"
+      ],
+      "sourceIDs": [
+        "SNL",
+        "LIA"
+      ],
+      "notes": "Plural you. Possessive forms include dokkars/dåkkars in local speech.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 9,
+      "audio": "media/bergensk_dokkar_ee93e9.mp3",
+      "audioScript": "dokkar. Skal dokkar være med på tur?"
+    },
+    {
+      "lemma": "hannes",
+      "display": "hannes",
+      "bokmal": "hans",
+      "english": "his",
+      "exampleNorwegian": "Eg har lånt sykkelen hannes.",
+      "exampleBokmal": "Jeg har lånt sykkelen hans.",
+      "exampleEnglish": "I have borrowed his bicycle.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "hannæs"
+      ],
+      "sourceIDs": [
+        "SNL",
+        "LIA"
+      ],
+      "notes": "A local possessive form. The spelling hannæs emphasizes the vowel.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 10,
+      "audio": "media/bergensk_hannes_6f4560.mp3",
+      "audioScript": "hannes. Eg har lånt sykkelen hannes."
+    },
+    {
+      "lemma": "honnes",
+      "display": "honnes",
+      "bokmal": "hennes",
+      "english": "her; hers",
+      "exampleNorwegian": "Jakken honnes henger ved døren.",
+      "exampleBokmal": "Jakken hennes henger ved døren.",
+      "exampleEnglish": "Her jacket is hanging by the door.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "honnæs"
+      ],
+      "sourceIDs": [
+        "SNL",
+        "BK"
+      ],
+      "notes": "A local possessive form; usage varies by speaker.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 11,
+      "audio": "media/bergensk_honnes_8bdd42.mp3",
+      "audioScript": "honnes. Jakken honnes henger ved døren."
+    },
+    {
+      "lemma": "dies",
+      "display": "dies",
+      "bokmal": "deres",
+      "english": "their; theirs",
+      "exampleNorwegian": "Det e bilen dies som står der.",
+      "exampleBokmal": "Det er bilen deres som står der.",
+      "exampleEnglish": "It is their car standing there.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "diæs"
+      ],
+      "sourceIDs": [
+        "SNL",
+        "LIA"
+      ],
+      "notes": "This card teaches their/theirs, not plural your. Traditional local form.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 12,
+      "audio": "media/bergensk_dies_fff9f2.mp3",
+      "audioScript": "dies. Det e bilen dies som står der."
+    },
+    {
+      "lemma": "nokke",
+      "display": "nokke",
+      "bokmal": "noe",
+      "english": "something; anything",
+      "exampleNorwegian": "Vil du ha nokke å drikke?",
+      "exampleBokmal": "Vil du ha noe å drikke?",
+      "exampleEnglish": "Would you like something to drink?",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "nåkke"
+      ],
+      "sourceIDs": [
+        "LIA",
+        "APP"
+      ],
+      "notes": "A common written representation of local speech; not standard Bokmål spelling.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 13,
+      "audio": "media/bergensk_nokke_c913e4.mp3",
+      "audioScript": "nokke. Vil du ha nokke å drikke?"
+    },
+    {
+      "lemma": "nokken",
+      "display": "nokken",
+      "bokmal": "noen",
+      "english": "someone; some; anyone",
+      "exampleNorwegian": "E det nokken som vil bli med?",
+      "exampleBokmal": "Er det noen som vil bli med?",
+      "exampleEnglish": "Does anyone want to come along?",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "nåkken"
+      ],
+      "sourceIDs": [
+        "LIA",
+        "APP"
+      ],
+      "notes": "Used for people and plural/indefinite reference; compare nokke.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 14,
+      "audio": "media/bergensk_nokken_fce944.mp3",
+      "audioScript": "nokken. E det nokken som vil bli med?"
+    },
+    {
+      "lemma": "ikkje",
+      "display": "ikkje",
+      "bokmal": "ikke",
+      "english": "not",
+      "exampleNorwegian": "Eg finner ikkje nøklene mine.",
+      "exampleBokmal": "Jeg finner ikke nøklene mine.",
+      "exampleEnglish": "I cannot find my keys.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "isje",
+        "issje",
+        "ikke"
+      ],
+      "sourceIDs": [
+        "APP",
+        "LIA"
+      ],
+      "notes": "Ikkje is a conventional dialect spelling; isje/issje attempt to represent pronunciation. Ikke is also used in Bergen.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 15,
+      "audio": "media/bergensk_ikkje_62292b.mp3",
+      "audioScript": "ikkje. Eg finner ikkje nøklene mine."
+    },
+    {
+      "lemma": "e",
+      "display": "e",
+      "bokmal": "er",
+      "english": "am; is; are",
+      "exampleNorwegian": "Eg e klar te å gå.",
+      "exampleBokmal": "Jeg er klar til å gå.",
+      "exampleEnglish": "I am ready to leave.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "e'"
+      ],
+      "sourceIDs": [
+        "LIA",
+        "APP"
+      ],
+      "notes": "A written representation of er without a pronounced final r. Different from reduced eg in some contexts.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 16,
+      "audio": "media/bergensk_e_3f79bb.mp3",
+      "audioScript": "e. Eg e klar te å gå."
+    },
+    {
+      "lemma": "va",
+      "display": "va",
+      "bokmal": "var",
+      "english": "was; were",
+      "exampleNorwegian": "Det va fint vær i går.",
+      "exampleBokmal": "Det var fint vær i går.",
+      "exampleEnglish": "The weather was nice yesterday.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "va'"
+      ],
+      "sourceIDs": [
+        "LIA"
+      ],
+      "notes": "A spoken reduction of var, shared with many other dialects.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 17,
+      "audio": "media/bergensk_va_198dea.mp3",
+      "audioScript": "va. Det va fint vær i går."
+    },
+    {
+      "lemma": "ska",
+      "display": "ska",
+      "bokmal": "skal",
+      "english": "will; shall; am going to",
+      "exampleNorwegian": "Vi ska møtes ved stasjonen.",
+      "exampleBokmal": "Vi skal møtes ved stasjonen.",
+      "exampleEnglish": "We are going to meet at the station.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "ska'"
+      ],
+      "sourceIDs": [
+        "LIA"
+      ],
+      "notes": "A following infinitive has no å: ska gå.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 18,
+      "audio": "media/bergensk_ska_15d3a5.mp3",
+      "audioScript": "ska. Vi ska møtes ved stasjonen."
+    },
+    {
+      "lemma": "te",
+      "display": "te",
+      "bokmal": "til",
+      "english": "to; for",
+      "exampleNorwegian": "Eg går te butikken no.",
+      "exampleBokmal": "Jeg går til butikken nå.",
+      "exampleEnglish": "I am going to the shop now.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK",
+        "LIA"
+      ],
+      "notes": "A spoken form of the preposition til, not the drink te (tea) in this use.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer"
+      ],
+      "pos": "dialect",
+      "order": 19,
+      "audio": "media/bergensk_te_2d6c9a.mp3",
+      "audioScript": "te. Eg går te butikken no."
+    },
+    {
+      "lemma": "no",
+      "display": "no",
+      "bokmal": "nå",
+      "english": "now",
+      "exampleNorwegian": "No må vi finne bussen.",
+      "exampleBokmal": "Nå må vi finne bussen.",
+      "exampleEnglish": "Now we need to find the bus.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "LIA"
+      ],
+      "notes": "Common in western speech; shared with Nynorsk and other dialects.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer"
+      ],
+      "pos": "dialect",
+      "order": 20,
+      "audio": "media/bergensk_no_939029.mp3",
+      "audioScript": "no. No må vi finne bussen."
+    },
+    {
+      "lemma": "då",
+      "display": "då",
+      "bokmal": "da",
+      "english": "then; when (past)",
+      "exampleNorwegian": "Då eg kom, va alle klare.",
+      "exampleBokmal": "Da jeg kom, var alle klare.",
+      "exampleEnglish": "When I arrived, everyone was ready.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "LIA"
+      ],
+      "notes": "Shared western form; the example uses when in a past event.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer"
+      ],
+      "pos": "dialect",
+      "order": 21,
+      "audio": "media/bergensk_da_8dd8ce.mp3",
+      "audioScript": "då. Då eg kom, va alle klare."
+    },
+    {
+      "lemma": "heme",
+      "display": "heme",
+      "bokmal": "hjemme",
+      "english": "at home",
+      "exampleNorwegian": "Eg blir heme i kveld.",
+      "exampleBokmal": "Jeg blir hjemme i kveld.",
+      "exampleEnglish": "I am staying at home this evening.",
+      "category": "grunnformer",
+      "register": "tradisjonelt",
+      "aliases": [
+        "hemme"
+      ],
+      "sourceIDs": [
+        "SNL",
+        "BK"
+      ],
+      "notes": "A traditional Bergen pronunciation spelling; hjemme is also common in contemporary writing/speech.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "tradisjonelt",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 22,
+      "audio": "media/bergensk_heme_a83310.mp3",
+      "audioScript": "heme. Eg blir heme i kveld."
+    },
+    {
+      "lemma": "ner",
+      "display": "ner",
+      "bokmal": "ned",
+      "english": "down",
+      "exampleNorwegian": "Vi går ner te sjøen.",
+      "exampleBokmal": "Vi går ned til sjøen.",
+      "exampleEnglish": "We are walking down to the sea.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "LIA"
+      ],
+      "notes": "A spoken form also found beyond Bergen.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer"
+      ],
+      "pos": "dialect",
+      "order": 23,
+      "audio": "media/bergensk_ner_c8e676.mp3",
+      "audioScript": "ner. Vi går ner te sjøen."
+    },
+    {
+      "lemma": "vekke",
+      "display": "vekke",
+      "bokmal": "borte; vekk",
+      "english": "away; gone",
+      "exampleNorwegian": "Nøklene mine e helt vekke.",
+      "exampleBokmal": "Nøklene mine er helt borte.",
+      "exampleEnglish": "My keys have completely disappeared.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "vekk"
+      ],
+      "sourceIDs": [
+        "LIA"
+      ],
+      "notes": "Vekke often describes absence; vekk can also express movement away.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 24,
+      "audio": "media/bergensk_vekke_4fb2d1.mp3",
+      "audioScript": "vekke. Nøklene mine e helt vekke."
+    },
+    {
+      "lemma": "åsså",
+      "display": "åsså",
+      "bokmal": "også; og så",
+      "english": "also; and then",
+      "exampleNorwegian": "Eg vil åsså være med.",
+      "exampleBokmal": "Jeg vil også være med.",
+      "exampleEnglish": "I would like to come along too.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "LIA"
+      ],
+      "notes": "The example means also; similar-sounding og så means and then. Context matters.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer"
+      ],
+      "pos": "dialect",
+      "order": 25,
+      "audio": "media/bergensk_assa_f4244f.mp3",
+      "audioScript": "åsså. Eg vil åsså være med."
+    },
+    {
+      "lemma": "vi'kje",
+      "display": "vi'kje",
+      "bokmal": "vil ikke",
+      "english": "will not; do not want to",
+      "exampleNorwegian": "Eg vi'kje gå ut i regnet.",
+      "exampleBokmal": "Jeg vil ikke gå ut i regnet.",
+      "exampleEnglish": "I do not want to go out in the rain.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "vikkje"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "One contracted spoken word, not vi meaning we.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 26,
+      "audio": "media/bergensk_vi_kje_d13c6a.mp3",
+      "audioScript": "vi'kje. Eg vi'kje gå ut i regnet."
+    },
+    {
+      "lemma": "va'kje",
+      "display": "va'kje",
+      "bokmal": "var ikke",
+      "english": "was not; were not",
+      "exampleNorwegian": "Det va'kje meningen å komme seint.",
+      "exampleBokmal": "Det var ikke meningen å komme sent.",
+      "exampleEnglish": "I did not mean to arrive late.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "vakkje"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "A contraction of var + ikke/ikkje.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 27,
+      "audio": "media/bergensk_va_kje_27c986.mp3",
+      "audioScript": "va'kje. Det va'kje meningen å komme seint."
+    },
+    {
+      "lemma": "ha'kje",
+      "display": "ha'kje",
+      "bokmal": "har ikke",
+      "english": "have not; do not have",
+      "exampleNorwegian": "Eg ha'kje med meg paraplyen.",
+      "exampleBokmal": "Jeg har ikke med meg paraplyen.",
+      "exampleEnglish": "I do not have the umbrella with me.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "hakkje"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "A contraction of har + ikke/ikkje.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 28,
+      "audio": "media/bergensk_ha_kje_0c02f7.mp3",
+      "audioScript": "ha'kje. Eg ha'kje med meg paraplyen."
+    },
+    {
+      "lemma": "gid'kje",
+      "display": "gid'kje",
+      "bokmal": "gidder ikke",
+      "english": "cannot be bothered to",
+      "exampleNorwegian": "Eg gid'kje å vente lenger.",
+      "exampleBokmal": "Jeg gidder ikke å vente lenger.",
+      "exampleEnglish": "I cannot be bothered to wait any longer.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "gidkje"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Can sound impatient or dismissive, depending on tone.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 29,
+      "audio": "media/bergensk_gid_kje_090fdd.mp3",
+      "audioScript": "gid'kje. Eg gid'kje å vente lenger."
+    },
+    {
+      "lemma": "tjommi",
+      "display": "tjommi",
+      "bokmal": "kompis",
+      "english": "mate; buddy",
+      "exampleNorwegian": "Tjommien min bor rett borti gaten.",
+      "exampleBokmal": "Kompisen min bor rett borte i gaten.",
+      "exampleEnglish": "My mate lives just down the street.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "kjommi",
+        "tjommien",
+        "tjommier"
+      ],
+      "sourceIDs": [
+        "STUDY",
+        "DICT"
+      ],
+      "notes": "A familiar friend/address word. The dictionary also records tjommiene; spoken local plurals can vary.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 30,
+      "audio": "media/bergensk_tjommi_360a27.mp3",
+      "audioScript": "tjommi. Tjommien min bor rett borti gaten."
+    },
+    {
+      "lemma": "hallaien",
+      "display": "hallaien",
+      "bokmal": "hei",
+      "english": "hello; hi",
+      "exampleNorwegian": "Hallaien, lenge siden eg har sett deg!",
+      "exampleBokmal": "Hei, det er lenge siden jeg har sett deg!",
+      "exampleEnglish": "Hi, I have not seen you for ages!",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "hallaisen"
+      ],
+      "sourceIDs": [
+        "STUDY",
+        "BK"
+      ],
+      "notes": "A friendly greeting; choice of spelling and use varies by speaker.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 31,
+      "audio": "media/bergensk_hallaien_54e9ac.mp3",
+      "audioScript": "hallaien. Hallaien, lenge siden eg har sett deg!"
+    },
+    {
+      "lemma": "boss",
+      "display": "boss",
+      "bokmal": "søppel",
+      "english": "rubbish; trash",
+      "exampleNorwegian": "Kan du ta med bosset ut?",
+      "exampleBokmal": "Kan du ta med søppelet ut?",
+      "exampleEnglish": "Can you take the rubbish out?",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "bosset"
+      ],
+      "sourceIDs": [
+        "STUDY",
+        "APP"
+      ],
+      "notes": "Also common elsewhere in western Norway. Not English boss meaning manager.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 32,
+      "audio": "media/bergensk_boss_a5e7c0.mp3",
+      "audioScript": "boss. Kan du ta med bosset ut?"
+    },
+    {
+      "lemma": "bekkalokk",
+      "display": "bekkalokk",
+      "bokmal": "kumlokk",
+      "english": "manhole cover",
+      "exampleNorwegian": "Det ligger et bekkalokk midt i veien.",
+      "exampleBokmal": "Det ligger et kumlokk midt i veien.",
+      "exampleEnglish": "There is a manhole cover in the middle of the road.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "bekkalok"
+      ],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "A well-known local word for a street/drain cover.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 33,
+      "audio": "media/bergensk_bekkalokk_3b2581.mp3",
+      "audioScript": "bekkalokk. Det ligger et bekkalokk midt i veien."
+    },
+    {
+      "lemma": "smau",
+      "display": "smau",
+      "bokmal": "smug",
+      "english": "alley; narrow lane",
+      "exampleNorwegian": "Vi gikk gjennom et smau bak husene.",
+      "exampleBokmal": "Vi gikk gjennom et smug bak husene.",
+      "exampleEnglish": "We walked through an alley behind the houses.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "smauet"
+      ],
+      "sourceIDs": [
+        "STUDY"
+      ],
+      "notes": "Often used for the narrow passages between Bergen buildings.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 34,
+      "audio": "media/bergensk_smau_5540d2.mp3",
+      "audioScript": "smau. Vi gikk gjennom et smau bak husene."
+    },
+    {
+      "lemma": "disse",
+      "display": "disse",
+      "bokmal": "huske",
+      "english": "playground swing",
+      "exampleNorwegian": "Barnet sitter på en disse i parken.",
+      "exampleBokmal": "Barnet sitter på en huske i parken.",
+      "exampleEnglish": "The child is sitting on a swing in the park.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "dissen"
+      ],
+      "sourceIDs": [
+        "STUDY"
+      ],
+      "notes": "Here a noun meaning swing, not the standard demonstrative disse (these).",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 35,
+      "audio": "media/bergensk_disse_26fecb.mp3",
+      "audioScript": "disse. Barnet sitter på en disse i parken."
+    },
+    {
+      "lemma": "undikk",
+      "display": "undikk",
+      "bokmal": "underbukse",
+      "english": "underpants",
+      "exampleNorwegian": "Eg må pakke en ren undikk.",
+      "exampleBokmal": "Jeg må pakke en ren underbukse.",
+      "exampleEnglish": "I need to pack a clean pair of underpants.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "undikken"
+      ],
+      "sourceIDs": [
+        "STUDY"
+      ],
+      "notes": "A characteristic local clothing word.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 36,
+      "audio": "media/bergensk_undikk_114598.mp3",
+      "audioScript": "undikk. Eg må pakke en ren undikk."
+    },
+    {
+      "lemma": "labber",
+      "display": "labber",
+      "bokmal": "sokker",
+      "english": "socks",
+      "exampleNorwegian": "Eg trenger tørre labber etter turen.",
+      "exampleBokmal": "Jeg trenger tørre sokker etter turen.",
+      "exampleEnglish": "I need dry socks after the walk.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "In this use socks; also a broader western word, and labber can have other meanings.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 37,
+      "audio": "media/bergensk_labber_6dd349.mp3",
+      "audioScript": "labber. Eg trenger tørre labber etter turen."
+    },
+    {
+      "lemma": "kjik",
+      "display": "kjik",
+      "bokmal": "kjæreste",
+      "english": "romantic partner",
+      "exampleNorwegian": "Hon kommer sammen med kjiket sitt.",
+      "exampleBokmal": "Hun kommer sammen med kjæresten sin.",
+      "exampleEnglish": "She is coming with her partner.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "kjiik",
+        "kjiket"
+      ],
+      "sourceIDs": [
+        "STUDY"
+      ],
+      "notes": "An informal local word for a boyfriend, girlfriend, or partner.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 38,
+      "audio": "media/bergensk_kjik_b56f88.mp3",
+      "audioScript": "kjik. Hon kommer sammen med kjiket sitt."
+    },
+    {
+      "lemma": "kjuagutt",
+      "display": "kjuagutt",
+      "bokmal": "skøyergutt",
+      "english": "rascal; Bergen lad",
+      "exampleNorwegian": "Han va en ekte kjuagutt som liten.",
+      "exampleBokmal": "Han var en ordentlig skøyergutt som liten.",
+      "exampleEnglish": "He was a real little rascal as a child.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "kjuagutten"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Can affectionately evoke a recognizably Bergen character.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 39,
+      "audio": "media/bergensk_kjuagutt_de5482.mp3",
+      "audioScript": "kjuagutt. Han va en ekte kjuagutt som liten."
+    },
+    {
+      "lemma": "madammen",
+      "display": "madammen",
+      "bokmal": "kona; fruen",
+      "english": "wife; the lady of the house",
+      "exampleNorwegian": "Eg må høre med madammen først.",
+      "exampleBokmal": "Jeg må høre med kona først.",
+      "exampleEnglish": "I need to check with my wife first.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "STUDY"
+      ],
+      "notes": "Familiar/jocular reference to a female spouse; tone matters. Shared beyond Bergen.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 40,
+      "audio": "media/bergensk_madammen_c6ebe6.mp3",
+      "audioScript": "madammen. Eg må høre med madammen først."
+    },
+    {
+      "lemma": "naien",
+      "display": "naien",
+      "bokmal": "nesen",
+      "english": "nose",
+      "exampleNorwegian": "Eg fryser på naien i vinden.",
+      "exampleBokmal": "Jeg fryser på nesen i vinden.",
+      "exampleEnglish": "My nose is cold in the wind.",
+      "category": "hverdagsord",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "STUDY"
+      ],
+      "notes": "A traditional/local body-part word, useful for recognition.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 41,
+      "audio": "media/bergensk_naien_23e375.mp3",
+      "audioScript": "naien. Eg fryser på naien i vinden."
+    },
+    {
+      "lemma": "bennaren",
+      "display": "bennaren",
+      "bokmal": "bensinstasjonen",
+      "english": "petrol station",
+      "exampleNorwegian": "Vi stopper på bennaren før vi drar.",
+      "exampleBokmal": "Vi stopper på bensinstasjonen før vi drar.",
+      "exampleEnglish": "We are stopping at the petrol station before we leave.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "A familiar shortened local reference to a filling station.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 42,
+      "audio": "media/bergensk_bennaren_4cfea7.mp3",
+      "audioScript": "bennaren. Vi stopper på bennaren før vi drar."
+    },
+    {
+      "lemma": "buddaren",
+      "display": "buddaren",
+      "bokmal": "butikken",
+      "english": "shop",
+      "exampleNorwegian": "Eg stikker innom buddaren på veien.",
+      "exampleBokmal": "Jeg stikker innom butikken på veien.",
+      "exampleEnglish": "I am popping into the shop on the way.",
+      "category": "hverdagsord",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Traditional local shop vocabulary; not every Bergen speaker uses it.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 43,
+      "audio": "media/bergensk_buddaren_aad16a.mp3",
+      "audioScript": "buddaren. Eg stikker innom buddaren på veien."
+    },
+    {
+      "lemma": "snop",
+      "display": "snop",
+      "bokmal": "godteri",
+      "english": "sweets; candy",
+      "exampleNorwegian": "Vi kjøper litt snop te helgen.",
+      "exampleBokmal": "Vi kjøper litt godteri til helgen.",
+      "exampleEnglish": "We are buying some sweets for the weekend.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "APP",
+        "DICT"
+      ],
+      "notes": "Shared with other western dialects; common Norwegian regional vocabulary.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 44,
+      "audio": "media/bergensk_snop_2e7d26.mp3",
+      "audioScript": "snop. Vi kjøper litt snop te helgen."
+    },
+    {
+      "lemma": "blautis",
+      "display": "blautis",
+      "bokmal": "bløtkake",
+      "english": "cream cake",
+      "exampleNorwegian": "Det blir blautis i gebursdagen.",
+      "exampleBokmal": "Det blir bløtkake i bursdagen.",
+      "exampleEnglish": "There will be cream cake at the birthday party.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "A regional cake word; unrelated to an insult use of blautis elsewhere.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 45,
+      "audio": "media/bergensk_blautis_8561ce.mp3",
+      "audioScript": "blautis. Det blir blautis i gebursdagen."
+    },
+    {
+      "lemma": "tebrød",
+      "display": "tebrød",
+      "bokmal": "wienerbrød",
+      "english": "Danish pastry",
+      "exampleNorwegian": "Eg tar et tebrød te kaffien.",
+      "exampleBokmal": "Jeg tar et wienerbrød til kaffen.",
+      "exampleEnglish": "I will have a Danish pastry with the coffee.",
+      "category": "hverdagsord",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "The Bergen bakery sense is taught here; tebrød can denote other baked goods elsewhere.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 46,
+      "audio": "media/bergensk_tebrod_87b818.mp3",
+      "audioScript": "tebrød. Eg tar et tebrød te kaffien."
+    },
+    {
+      "lemma": "sos",
+      "display": "sos",
+      "bokmal": "saus",
+      "english": "sauce; gravy",
+      "exampleNorwegian": "Vil du ha mer sos på maten?",
+      "exampleBokmal": "Vil du ha mer saus på maten?",
+      "exampleEnglish": "Would you like more gravy on your food?",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "A spoken local form; gravy or sauce according to the food.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 47,
+      "audio": "media/bergensk_sos_c09461.mp3",
+      "audioScript": "sos. Vil du ha mer sos på maten?"
+    },
+    {
+      "lemma": "myggel",
+      "display": "myggel",
+      "bokmal": "mugg",
+      "english": "mould",
+      "exampleNorwegian": "Det e myggel på det gamle brødet.",
+      "exampleBokmal": "Det er mugg på det gamle brødet.",
+      "exampleEnglish": "There is mould on the old bread.",
+      "category": "hverdagsord",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "A local/traditional word; not the insect mygg (mosquito).",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 48,
+      "audio": "media/bergensk_myggel_93796e.mp3",
+      "audioScript": "myggel. Det e myggel på det gamle brødet."
+    },
+    {
+      "lemma": "nøyel",
+      "display": "nøyel",
+      "bokmal": "nøkkel",
+      "english": "key",
+      "exampleNorwegian": "Eg trenger en nøyel te døren.",
+      "exampleBokmal": "Jeg trenger en nøkkel til døren.",
+      "exampleEnglish": "I need a key for the door.",
+      "category": "hverdagsord",
+      "register": "tradisjonelt",
+      "aliases": [
+        "nøylar"
+      ],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Traditional local form; nøylar is a plural form. Not a claim that all modern speakers use it.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "tradisjonelt",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 49,
+      "audio": "media/bergensk_noyel_0d23fb.mp3",
+      "audioScript": "nøyel. Eg trenger en nøyel te døren."
+    },
+    {
+      "lemma": "brele",
+      "display": "brele",
+      "bokmal": "søke kos; gjøre seg til",
+      "english": "seek cuddles or attention",
+      "exampleNorwegian": "Hunden liker å brele når vi kommer hem.",
+      "exampleBokmal": "Hunden liker å søke kos når vi kommer hjem.",
+      "exampleEnglish": "The dog likes to seek cuddles when we get home.",
+      "category": "handlinger",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BRG"
+      ],
+      "notes": "Often connected with wanting affection or attention; compare brelete.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "handlinger",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 50,
+      "audio": "media/bergensk_brele_9c4b98.mp3",
+      "audioScript": "brele. Hunden liker å brele når vi kommer hem."
+    },
+    {
+      "lemma": "belite",
+      "display": "belite",
+      "bokmal": "innrømme; gi seg",
+      "english": "concede; accept defeat",
+      "exampleNorwegian": "Du må belite deg når du taper.",
+      "exampleBokmal": "Du må gi deg når du taper.",
+      "exampleEnglish": "You need to accept defeat when you lose.",
+      "category": "handlinger",
+      "register": "uformelt",
+      "aliases": [
+        "beliter",
+        "belitar"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Usually reflexive: belite seg. The heading is the single verb; no separate phrase card is made.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "handlinger",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 51,
+      "audio": "media/bergensk_belite_f2da09.mp3",
+      "audioScript": "belite. Du må belite deg når du taper."
+    },
+    {
+      "lemma": "tidi",
+      "display": "tidi",
+      "bokmal": "morsom",
+      "english": "funny; entertaining",
+      "exampleNorwegian": "Han fortalte en grådig tidi historie.",
+      "exampleBokmal": "Han fortalte en veldig morsom historie.",
+      "exampleEnglish": "He told a very funny story.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [
+        "tidig"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Here funny, not tidlig meaning early. Context distinguishes it from other uses of tidig.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 52,
+      "audio": "media/bergensk_tidi_c6aef3.mp3",
+      "audioScript": "tidi. Han fortalte en grådig tidi historie."
+    },
+    {
+      "lemma": "grådig",
+      "display": "grådig",
+      "bokmal": "veldig",
+      "english": "very; really",
+      "exampleNorwegian": "Det e grådig fint vær i dag.",
+      "exampleBokmal": "Det er veldig fint vær i dag.",
+      "exampleEnglish": "The weather is really lovely today.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "This local intensifier differs from the ordinary adjective grådig meaning greedy.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 53,
+      "audio": "media/bergensk_gradig_ed0a56.mp3",
+      "audioScript": "grådig. Det e grådig fint vær i dag."
+    },
+    {
+      "lemma": "løyen",
+      "display": "løyen",
+      "bokmal": "rar; morsom",
+      "english": "odd; funny",
+      "exampleNorwegian": "Det va en løyen lyd fra motoren.",
+      "exampleBokmal": "Det var en rar lyd fra motoren.",
+      "exampleEnglish": "There was an odd sound from the engine.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [
+        "løye"
+      ],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Shared western vocabulary. Funny or peculiar depending on context; forms vary.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 54,
+      "audio": "media/bergensk_loyen_5060e9.mp3",
+      "audioScript": "løyen. Det va en løyen lyd fra motoren."
+    },
+    {
+      "lemma": "løkrull",
+      "display": "løkrull",
+      "bokmal": "dust",
+      "english": "idiot; fool",
+      "exampleNorwegian": "Ikkje vær en løkrull i trafikken.",
+      "exampleBokmal": "Ikke vær en idiot i trafikken.",
+      "exampleEnglish": "Do not be an idiot in traffic.",
+      "category": "beskrivelser",
+      "register": "middels",
+      "aliases": [],
+      "sourceIDs": [
+        "STUDY"
+      ],
+      "notes": "An insult, sometimes joking between friends. Not a literal onion roll in this use.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "register_middels",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 55,
+      "audio": "media/bergensk_lokrull_ef0a50.mp3",
+      "audioScript": "løkrull. Ikkje vær en løkrull i trafikken."
+    },
+    {
+      "lemma": "homlepong",
+      "display": "homlepong",
+      "bokmal": "dust",
+      "english": "fool; idiot",
+      "exampleNorwegian": "Den homlepongen glemte sin egen sekk.",
+      "exampleBokmal": "Den dusten glemte sin egen sekk.",
+      "exampleEnglish": "That fool forgot his own backpack.",
+      "category": "beskrivelser",
+      "register": "middels",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "A local insult; can be teasing or genuinely rude depending on tone.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "register_middels",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 56,
+      "audio": "media/bergensk_homlepong_29948d.mp3",
+      "audioScript": "homlepong. Den homlepongen glemte sin egen sekk."
+    },
+    {
+      "lemma": "rabbagast",
+      "display": "rabbagast",
+      "bokmal": "villstyring",
+      "english": "rascal; unruly person",
+      "exampleNorwegian": "Den lille rabbagasten sitter aldri i ro.",
+      "exampleBokmal": "Den lille villstyringen sitter aldri i ro.",
+      "exampleEnglish": "The little rascal never sits still.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Can be affectionate about a lively child; also used beyond Bergen.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 57,
+      "audio": "media/bergensk_rabbagast_4068db.mp3",
+      "audioScript": "rabbagast. Den lille rabbagasten sitter aldri i ro."
+    },
+    {
+      "lemma": "brelete",
+      "display": "brelete",
+      "bokmal": "kosete; bortskjemt",
+      "english": "cuddly; clingy; spoilt",
+      "exampleNorwegian": "Katten blir brelete når eg sitter i sofaen.",
+      "exampleBokmal": "Katten vil ha kos når jeg sitter i sofaen.",
+      "exampleEnglish": "The cat wants cuddles when I sit on the sofa.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "STUDY"
+      ],
+      "notes": "Meaning ranges from affectionate/cuddly to spoilt or demanding; compare brele.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 58,
+      "audio": "media/bergensk_brelete_951495.mp3",
+      "audioScript": "brelete. Katten blir brelete når eg sitter i sofaen."
+    },
+    {
+      "lemma": "luddig",
+      "display": "luddig",
+      "bokmal": "lurt; godt påtenkt",
+      "english": "clever; sensible",
+      "exampleNorwegian": "Det va luddig å ta med ekstra labber.",
+      "exampleBokmal": "Det var lurt å ta med ekstra sokker.",
+      "exampleEnglish": "It was sensible to bring extra socks.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [
+        "luddi"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "This card teaches the smart/well-thought-out sense; nearby spellings can have other nuances.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 59,
+      "audio": "media/bergensk_luddig_8a1d1e.mp3",
+      "audioScript": "luddig. Det va luddig å ta med ekstra labber."
+    },
+    {
+      "lemma": "månebedotten",
+      "display": "månebedotten",
+      "bokmal": "forbløffet",
+      "english": "astonished; taken aback",
+      "exampleNorwegian": "Eg ble månebedotten da eg så gaven.",
+      "exampleBokmal": "Jeg ble forbløffet da jeg så gaven.",
+      "exampleEnglish": "I was astonished when I saw the gift.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "STUDY"
+      ],
+      "notes": "An expressive local adjective, especially useful for recognition.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 60,
+      "audio": "media/bergensk_manebedotten_e199b0.mp3",
+      "audioScript": "månebedotten. Eg ble månebedotten da eg så gaven."
+    },
+    {
+      "lemma": "molefonken",
+      "display": "molefonken",
+      "bokmal": "nedfor; fornærmet",
+      "english": "downcast; sulky",
+      "exampleNorwegian": "Han ble molefonken da turen ble avlyst.",
+      "exampleBokmal": "Han ble nedfor da turen ble avlyst.",
+      "exampleEnglish": "He was downcast when the trip was cancelled.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "STUDY"
+      ],
+      "notes": "Sad, put out, or sulky according to context; also understood outside Bergen.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 61,
+      "audio": "media/bergensk_molefonken_1d273d.mp3",
+      "audioScript": "molefonken. Han ble molefonken da turen ble avlyst."
+    },
+    {
+      "lemma": "sløkket",
+      "display": "sløkket",
+      "bokmal": "dum; fjern",
+      "english": "daft; not thinking straight",
+      "exampleNorwegian": "Eg va helt sløkket og tok feil buss.",
+      "exampleBokmal": "Jeg var helt fjern og tok feil buss.",
+      "exampleEnglish": "I was completely out of it and took the wrong bus.",
+      "category": "beskrivelser",
+      "register": "middels",
+      "aliases": [
+        "sløkt"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Can be insulting when applied to someone else. Here self-deprecating.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "register_middels",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 62,
+      "audio": "media/bergensk_slokket_79718f.mp3",
+      "audioScript": "sløkket. Eg va helt sløkket og tok feil buss."
+    },
+    {
+      "lemma": "kjitli",
+      "display": "kjitli",
+      "bokmal": "kilen",
+      "english": "ticklish",
+      "exampleNorwegian": "Eg e kjitli under føttene.",
+      "exampleBokmal": "Jeg er kilen under føttene.",
+      "exampleEnglish": "My feet are ticklish.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [
+        "kjitlig"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "A local pronunciation spelling; the final g is often not represented.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 63,
+      "audio": "media/bergensk_kjitli_1770e9.mp3",
+      "audioScript": "kjitli. Eg e kjitli under føttene."
+    },
+    {
+      "lemma": "knas",
+      "display": "knas",
+      "bokmal": "hyggelig; grei",
+      "english": "nice; agreeable",
+      "exampleNorwegian": "Han e en knas kar å jobbe med.",
+      "exampleBokmal": "Han er en hyggelig kar å jobbe med.",
+      "exampleEnglish": "He is a nice guy to work with.",
+      "category": "beskrivelser",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "A traditional positive description of a person.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 64,
+      "audio": "media/bergensk_knas_340fe6.mp3",
+      "audioScript": "knas. Han e en knas kar å jobbe med."
+    },
+    {
+      "lemma": "kleimet",
+      "display": "kleimet",
+      "bokmal": "klebrig; klam",
+      "english": "sticky; clammy",
+      "exampleNorwegian": "Eg blir kleimet på hendene av deigen.",
+      "exampleBokmal": "Jeg blir klebrig på hendene av deigen.",
+      "exampleEnglish": "My hands get sticky from the dough.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Can describe stickiness or a clammy/sweaty feeling.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 65,
+      "audio": "media/bergensk_kleimet_4b6586.mp3",
+      "audioScript": "kleimet. Eg blir kleimet på hendene av deigen."
+    },
+    {
+      "lemma": "hottalaus",
+      "display": "hottalaus",
+      "bokmal": "vimsete",
+      "english": "scatterbrained; forgetful",
+      "exampleNorwegian": "Eg e litt hottalaus når eg e trøtt.",
+      "exampleBokmal": "Jeg er litt vimsete når jeg er trøtt.",
+      "exampleEnglish": "I am a bit scatterbrained when I am tired.",
+      "category": "beskrivelser",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "A traditional description, potentially teasing.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 66,
+      "audio": "media/bergensk_hottalaus_964b89.mp3",
+      "audioScript": "hottalaus. Eg e litt hottalaus når eg e trøtt."
+    },
+    {
+      "lemma": "pikyranes",
+      "display": "pikyranes",
+      "bokmal": "ørliten; svært",
+      "english": "tiny; extremely (with small)",
+      "exampleNorwegian": "Det e et pikyranes lite rom.",
+      "exampleBokmal": "Det er et ørlite rom.",
+      "exampleEnglish": "It is a tiny little room.",
+      "category": "beskrivelser",
+      "register": "tradisjonelt",
+      "aliases": [
+        "pikyrande",
+        "pikyrandes"
+      ],
+      "sourceIDs": [
+        "BK",
+        "UIB"
+      ],
+      "notes": "Typically reinforces liten/lite/små. This is one word, with its normal context shown in the example.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "tradisjonelt",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 67,
+      "audio": "media/bergensk_pikyranes_3c07d0.mp3",
+      "audioScript": "pikyranes. Det e et pikyranes lite rom."
+    },
+    {
+      "lemma": "opplett",
+      "display": "opplett",
+      "bokmal": "oppholdsvær",
+      "english": "a break in the rain",
+      "exampleNorwegian": "No e det opplett, så vi kan gå ut.",
+      "exampleBokmal": "Nå er det oppholdsvær, så vi kan gå ut.",
+      "exampleEnglish": "The rain has stopped for now, so we can go out.",
+      "category": "vær",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "STUDY"
+      ],
+      "notes": "A useful western weather word, not exclusive to Bergen.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "vær",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 68,
+      "audio": "media/bergensk_opplett_32b254.mp3",
+      "audioScript": "opplett. No e det opplett, så vi kan gå ut."
+    },
+    {
+      "lemma": "valleslette",
+      "display": "valleslette",
+      "bokmal": "sludd",
+      "english": "sleet",
+      "exampleNorwegian": "Det kom valleslette på turen i går.",
+      "exampleBokmal": "Det kom sludd på turen i går.",
+      "exampleEnglish": "Sleet fell during the walk yesterday.",
+      "category": "vær",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Traditional local weather vocabulary; not every speaker uses it.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "vær",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 69,
+      "audio": "media/bergensk_valleslette_f007b5.mp3",
+      "audioScript": "valleslette. Det kom valleslette på turen i går."
+    },
+    {
+      "lemma": "pøse",
+      "display": "pøse",
+      "bokmal": "øsregne",
+      "english": "pour with rain",
+      "exampleNorwegian": "Det kommer te å pøse i hele kveld.",
+      "exampleBokmal": "Det kommer til å øsregne hele kvelden.",
+      "exampleEnglish": "It is going to pour with rain all evening.",
+      "category": "vær",
+      "register": "uformelt",
+      "aliases": [
+        "pøser"
+      ],
+      "sourceIDs": [
+        "BK",
+        "DICT"
+      ],
+      "notes": "Also used more widely in Norwegian, and can have a literal pouring sense.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "vær",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 70,
+      "audio": "media/bergensk_pose_350a32.mp3",
+      "audioScript": "pøse. Det kommer te å pøse i hele kveld."
+    },
+    {
+      "lemma": "sneken",
+      "display": "sneken",
+      "bokmal": "surkald",
+      "english": "bitterly cold; raw",
+      "exampleNorwegian": "Vinden e grådig sneken i dag.",
+      "exampleBokmal": "Vinden er veldig surkald i dag.",
+      "exampleEnglish": "The wind is bitterly cold today.",
+      "category": "vær",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "A traditional description of raw, unpleasantly cold weather.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "vær",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 71,
+      "audio": "media/bergensk_sneken_da5a47.mp3",
+      "audioScript": "sneken. Vinden e grådig sneken i dag."
+    },
+    {
+      "lemma": "kveppe",
+      "display": "kveppe",
+      "bokmal": "skvette",
+      "english": "startle; jump",
+      "exampleNorwegian": "Eg kommer te å kveppe hvis du roper.",
+      "exampleBokmal": "Jeg kommer til å skvette hvis du roper.",
+      "exampleEnglish": "I will jump if you shout.",
+      "category": "handlinger",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Shared western word for being startled, not a deliberate jump.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "handlinger",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 72,
+      "audio": "media/bergensk_kveppe_9aa4dd.mp3",
+      "audioScript": "kveppe. Eg kommer te å kveppe hvis du roper."
+    },
+    {
+      "lemma": "drøle",
+      "display": "drøle",
+      "bokmal": "somle",
+      "english": "dawdle",
+      "exampleNorwegian": "Du må slutte å drøle no.",
+      "exampleBokmal": "Du må slutte å somle nå.",
+      "exampleEnglish": "You need to stop dawdling now.",
+      "category": "handlinger",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Used when someone is taking too long.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "handlinger",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 73,
+      "audio": "media/bergensk_drole_7bf3bd.mp3",
+      "audioScript": "drøle. Du må slutte å drøle no."
+    },
+    {
+      "lemma": "tyte",
+      "display": "tyte",
+      "bokmal": "mase; prate mye",
+      "english": "nag; chatter",
+      "exampleNorwegian": "Kan du slutte å tyte et øyeblikk?",
+      "exampleBokmal": "Kan du slutte å mase et øyeblikk?",
+      "exampleEnglish": "Can you stop nagging for a moment?",
+      "category": "handlinger",
+      "register": "uformelt",
+      "aliases": [
+        "tyter"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Can be about persistent talking or nagging; often expresses irritation.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "handlinger",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 74,
+      "audio": "media/bergensk_tyte_88a056.mp3",
+      "audioScript": "tyte. Kan du slutte å tyte et øyeblikk?"
+    },
+    {
+      "lemma": "hipse",
+      "display": "hipse",
+      "bokmal": "løfte opp",
+      "english": "hoist; lift",
+      "exampleNorwegian": "Kan du hipse sekken opp på hyllen?",
+      "exampleBokmal": "Kan du løfte sekken opp på hyllen?",
+      "exampleEnglish": "Can you lift the backpack onto the shelf?",
+      "category": "handlinger",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Traditional local lifting vocabulary.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "handlinger",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 75,
+      "audio": "media/bergensk_hipse_df6c60.mp3",
+      "audioScript": "hipse. Kan du hipse sekken opp på hyllen?"
+    },
+    {
+      "lemma": "prikkevere",
+      "display": "prikkevere",
+      "bokmal": "rydde; ta hånd om",
+      "english": "put away; take care of",
+      "exampleNorwegian": "Eg ska prikkevere tingene mine før vi går.",
+      "exampleBokmal": "Jeg skal rydde bort tingene mine før vi går.",
+      "exampleEnglish": "I will put my things away before we leave.",
+      "category": "handlinger",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "A traditional word with tidying/looking-after nuances.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "handlinger",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 76,
+      "audio": "media/bergensk_prikkevere_f34d6b.mp3",
+      "audioScript": "prikkevere. Eg ska prikkevere tingene mine før vi går."
+    },
+    {
+      "lemma": "sjaine",
+      "display": "sjaine",
+      "bokmal": "shine opp; gjøre i stand",
+      "english": "spruce up; tidy",
+      "exampleNorwegian": "Vi ska sjaine stuen før besøket.",
+      "exampleBokmal": "Vi skal rydde og pynte stuen før besøket.",
+      "exampleEnglish": "We are going to spruce up the living room before the visit.",
+      "category": "handlinger",
+      "register": "uformelt",
+      "aliases": [
+        "shaine",
+        "shine"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "An informal borrowed verb used beyond Bergen as well.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "handlinger",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 77,
+      "audio": "media/bergensk_sjaine_3b973e.mp3",
+      "audioScript": "sjaine. Vi ska sjaine stuen før besøket."
+    },
+    {
+      "lemma": "mast",
+      "display": "mast",
+      "bokmal": "mistet",
+      "english": "lost (past tense)",
+      "exampleNorwegian": "Eg mast nøklene på veien.",
+      "exampleBokmal": "Jeg mistet nøklene på veien.",
+      "exampleEnglish": "I lost the keys on the way.",
+      "category": "handlinger",
+      "register": "uformelt",
+      "aliases": [
+        "miste",
+        "mistar",
+        "muste"
+      ],
+      "sourceIDs": [
+        "SNL",
+        "UIB"
+      ],
+      "notes": "Traditional strong pattern: miste–mistar–mast–har muste. Other speakers use forms closer to mistet.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "handlinger",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 78,
+      "audio": "media/bergensk_mast_5dc740.mp3",
+      "audioScript": "mast. Eg mast nøklene på veien."
+    },
+    {
+      "lemma": "dotte",
+      "display": "dotte",
+      "bokmal": "falt",
+      "english": "fallen",
+      "exampleNorwegian": "Eplet har dotte på golvet.",
+      "exampleBokmal": "Eplet har falt på gulvet.",
+      "exampleEnglish": "The apple has fallen on the floor.",
+      "category": "handlinger",
+      "register": "uformelt",
+      "aliases": [
+        "dòtte"
+      ],
+      "sourceIDs": [
+        "SNL",
+        "UIB"
+      ],
+      "notes": "A local participle, often after har. The root is dette/fall; not a new infinitive.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "handlinger",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 79,
+      "audio": "media/bergensk_dotte_498468.mp3",
+      "audioScript": "dotte. Eplet har dotte på golvet."
+    },
+    {
+      "lemma": "stompen",
+      "display": "stompen",
+      "bokmal": "baken; rumpen",
+      "english": "bottom; backside",
+      "exampleNorwegian": "Hon datt på stompen i snøen.",
+      "exampleBokmal": "Hun falt på baken i snøen.",
+      "exampleEnglish": "She fell onto her bottom in the snow.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Informal body-part vocabulary; also understood outside Bergen.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 80,
+      "audio": "media/bergensk_stompen_735b90.mp3",
+      "audioScript": "stompen. Hon datt på stompen i snøen."
+    },
+    {
+      "lemma": "pakkenellik",
+      "display": "pakkenellik",
+      "bokmal": "liten pakke; småting",
+      "english": "small parcel; bits and pieces",
+      "exampleNorwegian": "Ta med deg pakkenellikene no.",
+      "exampleBokmal": "Ta med deg småtingene dine nå.",
+      "exampleEnglish": "Bring your bits and pieces with you now.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "pakkenelliker",
+        "pakkenellikene"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Often encountered in the plural, especially about belongings or travel things.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 81,
+      "audio": "media/bergensk_pakkenellik_e95177.mp3",
+      "audioScript": "pakkenellik. Ta med deg pakkenellikene no."
+    },
+    {
+      "lemma": "mårning",
+      "display": "mårning",
+      "bokmal": "hei; god morgen",
+      "english": "morning; hello",
+      "exampleNorwegian": "Mårning, tjommi, kor ska du?",
+      "exampleBokmal": "Hei, kompis, hvor skal du?",
+      "exampleEnglish": "Morning, mate, where are you going?",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "An informal greeting; it is not always restricted to the morning.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 82,
+      "audio": "media/bergensk_marning_bf4df0.mp3",
+      "audioScript": "mårning. Mårning, tjommi, kor ska du?"
+    },
+    {
+      "lemma": "slitan",
+      "display": "slitan",
+      "bokmal": "gratulerer med det nye",
+      "english": "enjoy your new purchase",
+      "exampleNorwegian": "Slitan med den nye jakken!",
+      "exampleBokmal": "Gratulerer med den nye jakken!",
+      "exampleEnglish": "Enjoy your new jacket!",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "slit'an",
+        "slit’an"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "A single-word congratulation for a new acquisition, especially clothes; not a general birthday greeting.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 83,
+      "audio": "media/bergensk_slitan_c41e97.mp3",
+      "audioScript": "slitan. Slitan med den nye jakken!"
+    },
+    {
+      "lemma": "hussko",
+      "display": "hussko",
+      "bokmal": "tøfler",
+      "english": "slippers",
+      "exampleNorwegian": "Eg tar på meg hussko når eg kommer hem.",
+      "exampleBokmal": "Jeg tar på meg tøfler når jeg kommer hjem.",
+      "exampleEnglish": "I put on slippers when I get home.",
+      "category": "hverdagsord",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Traditional household vocabulary.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 84,
+      "audio": "media/bergensk_hussko_306bd6.mp3",
+      "audioScript": "hussko. Eg tar på meg hussko når eg kommer hem."
+    },
+    {
+      "lemma": "hovve",
+      "display": "hovve",
+      "bokmal": "hodet",
+      "english": "head",
+      "exampleNorwegian": "No har eg vondt i hovve.",
+      "exampleBokmal": "Nå har jeg vondt i hodet.",
+      "exampleEnglish": "I have a headache now.",
+      "category": "hverdagsord",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "A traditional/local written representation; spelling and vowel quality vary.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 85,
+      "audio": "media/bergensk_hovve_3aa551.mp3",
+      "audioScript": "hovve. No har eg vondt i hovve."
+    },
+    {
+      "lemma": "kromler",
+      "display": "kromler",
+      "bokmal": "smuler",
+      "english": "crumbs",
+      "exampleNorwegian": "Det ligger kromler på bordet.",
+      "exampleBokmal": "Det ligger smuler på bordet.",
+      "exampleEnglish": "There are crumbs on the table.",
+      "category": "hverdagsord",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BT"
+      ],
+      "notes": "A local plural word, useful for recognition.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 86,
+      "audio": "media/bergensk_kromler_c9164d.mp3",
+      "audioScript": "kromler. Det ligger kromler på bordet."
+    },
+    {
+      "lemma": "e'kje",
+      "display": "e'kje",
+      "bokmal": "er ikke",
+      "english": "am not; is not; are not",
+      "exampleNorwegian": "Eg e'kje klar enno.",
+      "exampleBokmal": "Jeg er ikke klar ennå.",
+      "exampleEnglish": "I am not ready yet.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "ekkje",
+        "ekke"
+      ],
+      "sourceIDs": [
+        "NLL"
+      ],
+      "notes": "A contraction of er + ikke/ikkje. One spoken word; spelling varies.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 87,
+      "audio": "media/bergensk_e_kje_16b565.mp3",
+      "audioScript": "e'kje. Eg e'kje klar enno."
+    },
+    {
+      "lemma": "ska'kje",
+      "display": "ska'kje",
+      "bokmal": "skal ikke",
+      "english": "will not; am not going to",
+      "exampleNorwegian": "Vi ska'kje ta bussen i dag.",
+      "exampleBokmal": "Vi skal ikke ta bussen i dag.",
+      "exampleEnglish": "We are not taking the bus today.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "skakkje",
+        "skakke"
+      ],
+      "sourceIDs": [
+        "NLL"
+      ],
+      "notes": "A contraction of skal + ikke/ikkje.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 88,
+      "audio": "media/bergensk_ska_kje_7d2f0f.mp3",
+      "audioScript": "ska'kje. Vi ska'kje ta bussen i dag."
+    },
+    {
+      "lemma": "kan'kje",
+      "display": "kan'kje",
+      "bokmal": "kan ikke",
+      "english": "cannot",
+      "exampleNorwegian": "Eg kan'kje komme før klokken seks.",
+      "exampleBokmal": "Jeg kan ikke komme før klokken seks.",
+      "exampleEnglish": "I cannot come before six o'clock.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "kankje",
+        "kanke"
+      ],
+      "sourceIDs": [
+        "NLL"
+      ],
+      "notes": "A contraction of kan + ikke/ikkje, not kanskje (maybe).",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 89,
+      "audio": "media/bergensk_kan_kje_fe477a.mp3",
+      "audioScript": "kan'kje. Eg kan'kje komme før klokken seks."
+    },
+    {
+      "lemma": "må'kje",
+      "display": "må'kje",
+      "bokmal": "må ikke",
+      "english": "must not",
+      "exampleNorwegian": "Du må'kje glemme nøklene.",
+      "exampleBokmal": "Du må ikke glemme nøklene.",
+      "exampleEnglish": "You must not forget the keys.",
+      "category": "grunnformer",
+      "register": "uformelt",
+      "aliases": [
+        "måkkje",
+        "måkke"
+      ],
+      "sourceIDs": [
+        "NLL"
+      ],
+      "notes": "A contraction of må + ikke/ikkje. Usually must not, not do not have to.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "grunnformer",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 90,
+      "audio": "media/bergensk_ma_kje_e330f5.mp3",
+      "audioScript": "må'kje. Du må'kje glemme nøklene."
+    },
+    {
+      "lemma": "brelonge",
+      "display": "brelonge",
+      "bokmal": "kosekrevende barn",
+      "english": "clingy or cuddly child",
+      "exampleNorwegian": "Den lille brelongen ville sitte på fanget.",
+      "exampleBokmal": "Det lille barnet ville ha kos og sitte på fanget.",
+      "exampleEnglish": "The cuddly little child wanted to sit on someone's lap.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "brelunge"
+      ],
+      "sourceIDs": [
+        "BK",
+        "BRG"
+      ],
+      "notes": "Related to brele/brelete; can be affectionate or critical depending on tone.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 91,
+      "audio": "media/bergensk_brelonge_47e051.mp3",
+      "audioScript": "brelonge. Den lille brelongen ville sitte på fanget."
+    },
+    {
+      "lemma": "rævadilter",
+      "display": "rævadilter",
+      "bokmal": "etterdilter",
+      "english": "tagalong; follower",
+      "exampleNorwegian": "Han va en rævadilter etter de store guttene.",
+      "exampleBokmal": "Han var en etterdilter etter de store guttene.",
+      "exampleEnglish": "He was a tagalong following the older boys.",
+      "category": "hverdagsord",
+      "register": "middels",
+      "aliases": [
+        "rævedilter"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Historically linked with children following Bergen's buekorps. Can sound dismissive.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "register_middels",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 92,
+      "audio": "media/bergensk_raevadilter_ec5ef5.mp3",
+      "audioScript": "rævadilter. Han va en rævadilter etter de store guttene."
+    },
+    {
+      "lemma": "idde",
+      "display": "idde",
+      "bokmal": "idiot",
+      "english": "idiot",
+      "exampleNorwegian": "Ikkje vær en idde og glem billetten.",
+      "exampleBokmal": "Ikke vær en idiot og glem billetten.",
+      "exampleEnglish": "Do not be an idiot and forget the ticket.",
+      "category": "beskrivelser",
+      "register": "middels",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "An insult; shortened colloquial vocabulary rather than polite address.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "register_middels",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 93,
+      "audio": "media/bergensk_idde_b2eb28.mp3",
+      "audioScript": "idde. Ikkje vær en idde og glem billetten."
+    },
+    {
+      "lemma": "knollen",
+      "display": "knollen",
+      "bokmal": "hodet",
+      "english": "head; noggin",
+      "exampleNorwegian": "Eg slo knollen i hyllen.",
+      "exampleBokmal": "Jeg slo hodet i hyllen.",
+      "exampleEnglish": "I bumped my head on the shelf.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Informal body-part vocabulary; also used beyond Bergen.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 94,
+      "audio": "media/bergensk_knollen_a2b202.mp3",
+      "audioScript": "knollen. Eg slo knollen i hyllen."
+    },
+    {
+      "lemma": "snått",
+      "display": "snått",
+      "bokmal": "snørr",
+      "english": "snot",
+      "exampleNorwegian": "Ungen hadde snått under naien.",
+      "exampleBokmal": "Barnet hadde snørr under nesen.",
+      "exampleEnglish": "The child had snot under its nose.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Informal and somewhat crude, rather than a strong swear.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 95,
+      "audio": "media/bergensk_snatt_d1c4b4.mp3",
+      "audioScript": "snått. Ungen hadde snått under naien."
+    },
+    {
+      "lemma": "staddaen",
+      "display": "staddaen",
+      "bokmal": "Brann stadion",
+      "english": "Brann Stadium",
+      "exampleNorwegian": "Vi ska på staddaen på søndag.",
+      "exampleBokmal": "Vi skal på Brann stadion på søndag.",
+      "exampleEnglish": "We are going to Brann Stadium on Sunday.",
+      "category": "hverdagsord",
+      "register": "uformelt",
+      "aliases": [
+        "stadda'n"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "A local nickname for the football stadium, not the general word for every stadium.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 96,
+      "audio": "media/bergensk_staddaen_dc9cfa.mp3",
+      "audioScript": "staddaen. Vi ska på staddaen på søndag."
+    },
+    {
+      "lemma": "fakerten",
+      "display": "fakerten",
+      "bokmal": "søren",
+      "english": "darn; damn",
+      "exampleNorwegian": "Fakerten, eg glemte å kjøpe melk.",
+      "exampleBokmal": "Søren, jeg glemte å kjøpe melk.",
+      "exampleEnglish": "Darn, I forgot to buy milk.",
+      "category": "banning",
+      "register": "mildt",
+      "aliases": [
+        "fakarten"
+      ],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "A regional softened oath; delivery can make it stronger.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_mildt",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 97,
+      "audio": "media/bergensk_fakerten_0dec21.mp3",
+      "audioScript": "fakerten. Fakerten, eg glemte å kjøpe melk."
+    },
+    {
+      "lemma": "hellane",
+      "display": "hellane",
+      "bokmal": "jøye meg",
+      "english": "good heavens; goodness",
+      "exampleNorwegian": "Hellane, kor mye folk det e her!",
+      "exampleBokmal": "Jøye meg, så mange folk det er her!",
+      "exampleEnglish": "Good heavens, there are so many people here!",
+      "category": "banning",
+      "register": "mildt",
+      "aliases": [
+        "jehellane"
+      ],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "An exclamation of surprise, usually much milder than direct sexual insults.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_mildt",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 98,
+      "audio": "media/bergensk_hellane_6f94de.mp3",
+      "audioScript": "hellane. Hellane, kor mye folk det e her!"
+    },
+    {
+      "lemma": "spante",
+      "display": "spante",
+      "bokmal": "spandere",
+      "english": "treat; pay for someone",
+      "exampleNorwegian": "Eg kan spante kaffe på deg.",
+      "exampleBokmal": "Jeg kan spandere kaffe på deg.",
+      "exampleEnglish": "I can buy you a coffee.",
+      "category": "handlinger",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "A local shortened verb for treating someone.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "handlinger",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 99,
+      "audio": "media/bergensk_spante_e69b93.mp3",
+      "audioScript": "spante. Eg kan spante kaffe på deg."
+    },
+    {
+      "lemma": "sutle",
+      "display": "sutle",
+      "bokmal": "søle",
+      "english": "spill; slosh",
+      "exampleNorwegian": "Pass på så du ikkje sutler kaffe.",
+      "exampleBokmal": "Pass på så du ikke søler kaffe.",
+      "exampleEnglish": "Be careful not to spill coffee.",
+      "category": "handlinger",
+      "register": "uformelt",
+      "aliases": [
+        "sutler"
+      ],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Regional vocabulary for spilling liquids.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "handlinger",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 100,
+      "audio": "media/bergensk_sutle_18679d.mp3",
+      "audioScript": "sutle. Pass på så du ikkje sutler kaffe."
+    },
+    {
+      "lemma": "styrt",
+      "display": "styrt",
+      "bokmal": "dusj",
+      "english": "shower",
+      "exampleNorwegian": "Eg trenger en styrt etter treningen.",
+      "exampleBokmal": "Jeg trenger en dusj etter treningen.",
+      "exampleEnglish": "I need a shower after the workout.",
+      "category": "hverdagsord",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Traditional local use; the everyday national word dusj is also common.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 101,
+      "audio": "media/bergensk_styrt_c89e5b.mp3",
+      "audioScript": "styrt. Eg trenger en styrt etter treningen."
+    },
+    {
+      "lemma": "snadder",
+      "display": "snadder",
+      "bokmal": "veldig godt",
+      "english": "delicious; a treat",
+      "exampleNorwegian": "Den maten va skikkelig snadder.",
+      "exampleBokmal": "Den maten var veldig god.",
+      "exampleEnglish": "That food was really delicious.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Shared colloquial Norwegian, often about tasty food or something particularly good.",
+      "scope": "Vestland · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 102,
+      "audio": "media/bergensk_snadder_81dc4d.mp3",
+      "audioScript": "snadder. Den maten va skikkelig snadder."
+    },
+    {
+      "lemma": "snasken",
+      "display": "snasken",
+      "bokmal": "munnen",
+      "english": "mouth; gob",
+      "exampleNorwegian": "Han fikk et insekt rett i snasken.",
+      "exampleBokmal": "Han fikk et insekt rett i munnen.",
+      "exampleEnglish": "An insect flew straight into his gob.",
+      "category": "hverdagsord",
+      "register": "middels",
+      "aliases": [],
+      "sourceIDs": [
+        "BK",
+        "BRG"
+      ],
+      "notes": "Informal/crude reference to the mouth; often heard in brusque commands.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "register_middels",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 103,
+      "audio": "media/bergensk_snasken_206259.mp3",
+      "audioScript": "snasken. Han fikk et insekt rett i snasken."
+    },
+    {
+      "lemma": "kjåka",
+      "display": "kjåka",
+      "bokmal": "stappfullt",
+      "english": "packed; absolutely full",
+      "exampleNorwegian": "Bussen va kjåka full av folk.",
+      "exampleBokmal": "Bussen var stappfull av folk.",
+      "exampleEnglish": "The bus was absolutely packed with people.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Normally reinforces full/fullt. It is a single intensifying word.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 104,
+      "audio": "media/bergensk_kjaka_7dafad.mp3",
+      "audioScript": "kjåka. Bussen va kjåka full av folk."
+    },
+    {
+      "lemma": "kjaks",
+      "display": "kjaks",
+      "bokmal": "mas; oppstyr",
+      "english": "fuss; nagging",
+      "exampleNorwegian": "Det ble mye kjaks om en liten ting.",
+      "exampleBokmal": "Det ble mye oppstyr om en liten ting.",
+      "exampleEnglish": "There was a lot of fuss about a small thing.",
+      "category": "hverdagsord",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Traditional local vocabulary for fuss or bothersome talk.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 105,
+      "audio": "media/bergensk_kjaks_2ef272.mp3",
+      "audioScript": "kjaks. Det ble mye kjaks om en liten ting."
+    },
+    {
+      "lemma": "flonkane",
+      "display": "flonkane",
+      "bokmal": "helt; splitter",
+      "english": "brand-new intensifier",
+      "exampleNorwegian": "Den jakken e flonkane ny.",
+      "exampleBokmal": "Den jakken er helt ny.",
+      "exampleEnglish": "That jacket is brand new.",
+      "category": "beskrivelser",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Normally used with ny. A single-word heading, with its normal collocation in the example.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 106,
+      "audio": "media/bergensk_flonkane_c96456.mp3",
+      "audioScript": "flonkane. Den jakken e flonkane ny."
+    },
+    {
+      "lemma": "daier",
+      "display": "daier",
+      "bokmal": "bryster",
+      "english": "boobs; breasts",
+      "exampleNorwegian": "Eg trenger en bh som passer te daiene.",
+      "exampleBokmal": "Jeg trenger en BH som passer til brystene.",
+      "exampleEnglish": "I need a bra that fits my boobs.",
+      "category": "hverdagsord",
+      "register": "middels",
+      "aliases": [
+        "daiene",
+        "daiar"
+      ],
+      "sourceIDs": [
+        "UIB",
+        "BK"
+      ],
+      "notes": "Colloquial body vocabulary; can sound crude or intrusive when used about someone else.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "register_middels",
+        "bergen_slang",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 107,
+      "audio": "media/bergensk_daier_8d38b2.mp3",
+      "audioScript": "daier. Eg trenger en bh som passer te daiene."
+    },
+    {
+      "lemma": "småtøs",
+      "display": "småtøs",
+      "bokmal": "liten jente",
+      "english": "little girl (regional)",
+      "exampleNorwegian": "En småtøs vinket te oss fra vinduet.",
+      "exampleBokmal": "En liten jente vinket til oss fra vinduet.",
+      "exampleEnglish": "A little girl waved to us from the window.",
+      "category": "hverdagsord",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Traditional regional use. Tøs can be a derogatory sexual insult elsewhere, so the local context is important.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "tradisjonelt"
+      ],
+      "pos": "dialect",
+      "order": 108,
+      "audio": "media/bergensk_smatos_d708be.mp3",
+      "audioScript": "småtøs. En småtøs vinket te oss fra vinduet."
+    },
+    {
+      "lemma": "råtapeis",
+      "display": "råtapeis",
+      "bokmal": "lathans",
+      "english": "lazybones; layabout",
+      "exampleNorwegian": "Den råtapeisen ville ikkje hjelpe te.",
+      "exampleBokmal": "Den lathansen ville ikke hjelpe til.",
+      "exampleEnglish": "That lazybones did not want to help.",
+      "category": "beskrivelser",
+      "register": "middels",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "An unflattering description of a lazy person.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "register_middels",
+        "bergen_slang"
+      ],
+      "pos": "dialect",
+      "order": 109,
+      "audio": "media/bergensk_ratapeis_b5dfa9.mp3",
+      "audioScript": "råtapeis. Den råtapeisen ville ikkje hjelpe te."
+    },
+    {
+      "lemma": "rannar",
+      "display": "rannar",
+      "bokmal": "ransel",
+      "english": "schoolbag; rucksack",
+      "exampleNorwegian": "Eg har matpakken i rannaren.",
+      "exampleBokmal": "Jeg har matpakken i ranselen.",
+      "exampleEnglish": "My packed lunch is in my schoolbag.",
+      "category": "hverdagsord",
+      "register": "tradisjonelt",
+      "aliases": [
+        "rannaren"
+      ],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Traditional local school/travel vocabulary.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "tradisjonelt",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 110,
+      "audio": "media/bergensk_rannar_0fcfc7.mp3",
+      "audioScript": "rannar. Eg har matpakken i rannaren."
+    },
+    {
+      "lemma": "faen",
+      "display": "faen",
+      "bokmal": "faen; fanden",
+      "english": "fuck; damn",
+      "exampleNorwegian": "Faen, eg glemte billetten heme.",
+      "exampleBokmal": "Faen, jeg glemte billetten hjemme.",
+      "exampleEnglish": "Fuck, I left the ticket at home.",
+      "category": "banning",
+      "register": "sterkt",
+      "aliases": [],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "Common across Norway, including Bergen. Not a uniquely Bergen word; strength depends on setting and tone.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_sterkt",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 111,
+      "audio": "media/bergensk_faen_95931f.mp3",
+      "audioScript": "faen. Faen, eg glemte billetten heme."
+    },
+    {
+      "lemma": "helvete",
+      "display": "helvete",
+      "bokmal": "helvete",
+      "english": "hell; bloody hell",
+      "exampleNorwegian": "Helvete, no gikk den siste bussen.",
+      "exampleBokmal": "Helvete, nå gikk den siste bussen.",
+      "exampleEnglish": "Bloody hell, the last bus has just left.",
+      "category": "banning",
+      "register": "sterkt",
+      "aliases": [
+        "helvetes"
+      ],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "Shared Norwegian oath. Helvetes is a related intensifying form, not interchangeable in every sentence.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_sterkt",
+        "fellesnorsk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 112,
+      "audio": "media/bergensk_helvete_39ff25.mp3",
+      "audioScript": "helvete. Helvete, no gikk den siste bussen."
+    },
+    {
+      "lemma": "jævlig",
+      "display": "jævlig",
+      "bokmal": "jævlig; forferdelig; veldig",
+      "english": "fucking; bloody; awful",
+      "exampleNorwegian": "Det e jævlig kaldt ute no.",
+      "exampleBokmal": "Det er jævlig kaldt ute nå.",
+      "exampleEnglish": "It is fucking cold outside now.",
+      "category": "banning",
+      "register": "sterkt",
+      "aliases": [
+        "jævli",
+        "jæla"
+      ],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "Can mean awful or act as a strong intensifier, including with positive adjectives. Shared Norwegian.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_sterkt",
+        "fellesnorsk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 113,
+      "audio": "media/bergensk_jaevlig_93e22d.mp3",
+      "audioScript": "jævlig. Det e jævlig kaldt ute no."
+    },
+    {
+      "lemma": "jævla",
+      "display": "jævla",
+      "bokmal": "jævla; fordømt",
+      "english": "fucking; damned",
+      "exampleNorwegian": "Det va en jævla lang kø utenfor.",
+      "exampleBokmal": "Det var en jævla lang kø utenfor.",
+      "exampleEnglish": "There was a fucking long queue outside.",
+      "category": "banning",
+      "register": "sterkt",
+      "aliases": [],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "Usually an attributive/intensifying form before a noun or adjective. Related to jævlig but taught separately for its common use.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_sterkt",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 114,
+      "audio": "media/bergensk_jaevla_7cf6e9.mp3",
+      "audioScript": "jævla. Det va en jævla lang kø utenfor."
+    },
+    {
+      "lemma": "forbanna",
+      "display": "forbanna",
+      "bokmal": "forbannet; sint",
+      "english": "bloody; damned; furious",
+      "exampleNorwegian": "Eg ble forbanna da eg så rotet.",
+      "exampleBokmal": "Jeg ble forbannet da jeg så rotet.",
+      "exampleEnglish": "I was furious when I saw the mess.",
+      "category": "banning",
+      "register": "middels",
+      "aliases": [
+        "forbannet"
+      ],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "Can describe anger or intensify a noun. Shared Norwegian; strength changes with use.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_middels",
+        "fellesnorsk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 115,
+      "audio": "media/bergensk_forbanna_01d2f5.mp3",
+      "audioScript": "forbanna. Eg ble forbanna da eg så rotet."
+    },
+    {
+      "lemma": "satan",
+      "display": "satan",
+      "bokmal": "satan",
+      "english": "damn; bloody hell",
+      "exampleNorwegian": "Satan, det va kaldt i sjøen!",
+      "exampleBokmal": "Satan, det var kaldt i sjøen!",
+      "exampleEnglish": "Bloody hell, the sea was cold!",
+      "category": "banning",
+      "register": "sterkt",
+      "aliases": [],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "An oath here; also a religious name in other contexts. Shared Norwegian.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_sterkt",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 116,
+      "audio": "media/bergensk_satan_381591.mp3",
+      "audioScript": "satan. Satan, det va kaldt i sjøen!"
+    },
+    {
+      "lemma": "dæven",
+      "display": "dæven",
+      "bokmal": "dæven; djevelen",
+      "english": "damn; blimey",
+      "exampleNorwegian": "Dæven, kor fort du løper!",
+      "exampleBokmal": "Dæven, så fort du løper!",
+      "exampleEnglish": "Blimey, you run fast!",
+      "category": "banning",
+      "register": "middels",
+      "aliases": [],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "A softened devil oath, often expressing surprise; shared beyond Bergen.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_middels",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 117,
+      "audio": "media/bergensk_daeven_aabc48.mp3",
+      "audioScript": "dæven. Dæven, kor fort du løper!"
+    },
+    {
+      "lemma": "pokker",
+      "display": "pokker",
+      "bokmal": "pokker",
+      "english": "damn; darn",
+      "exampleNorwegian": "Pokker, eg fant feil nøkkel.",
+      "exampleBokmal": "Pokker, jeg fant feil nøkkel.",
+      "exampleEnglish": "Damn, I found the wrong key.",
+      "category": "banning",
+      "register": "mildt",
+      "aliases": [],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "Usually milder than faen. Shared Norwegian, not specifically Bergen vocabulary.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_mildt",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 118,
+      "audio": "media/bergensk_pokker_e937c8.mp3",
+      "audioScript": "pokker. Pokker, eg fant feil nøkkel."
+    },
+    {
+      "lemma": "søren",
+      "display": "søren",
+      "bokmal": "søren",
+      "english": "darn; damn",
+      "exampleNorwegian": "Søren, butikken e stengt.",
+      "exampleBokmal": "Søren, butikken er stengt.",
+      "exampleEnglish": "Darn, the shop is closed.",
+      "category": "banning",
+      "register": "mildt",
+      "aliases": [],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "A mild euphemistic oath. Also a personal name when capitalized in other contexts.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_mildt",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 119,
+      "audio": "media/bergensk_soren_6bea01.mp3",
+      "audioScript": "søren. Søren, butikken e stengt."
+    },
+    {
+      "lemma": "fader",
+      "display": "fader",
+      "bokmal": "fader; søren",
+      "english": "darn; for goodness' sake",
+      "exampleNorwegian": "Fader, for en kø det e her!",
+      "exampleBokmal": "Fader, for en kø det er her!",
+      "exampleEnglish": "Darn, what a queue there is here!",
+      "category": "banning",
+      "register": "mildt",
+      "aliases": [],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "A softened oath in this use; fader can also mean father in religious/literary language.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_mildt",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 120,
+      "audio": "media/bergensk_fader_1466df.mp3",
+      "audioScript": "fader. Fader, for en kø det e her!"
+    },
+    {
+      "lemma": "dritt",
+      "display": "dritt",
+      "bokmal": "dritt; avføring; tull",
+      "english": "shit; crap",
+      "exampleNorwegian": "Det programmet e bare dritt.",
+      "exampleBokmal": "Det programmet er bare dritt.",
+      "exampleEnglish": "That programme is just crap.",
+      "category": "banning",
+      "register": "middels",
+      "aliases": [],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "Literal excrement or figurative rubbish/bad quality. Shared Norwegian.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_middels",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 121,
+      "audio": "media/bergensk_dritt_fd140b.mp3",
+      "audioScript": "dritt. Det programmet e bare dritt."
+    },
+    {
+      "lemma": "skit",
+      "display": "skit",
+      "bokmal": "skitt; dritt",
+      "english": "shit; dirt; crap",
+      "exampleNorwegian": "Det e bare skit i den posen.",
+      "exampleBokmal": "Det er bare skitt i den posen.",
+      "exampleEnglish": "There is nothing but crap in that bag.",
+      "category": "banning",
+      "register": "middels",
+      "aliases": [
+        "skitt"
+      ],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "The literal dirt and figurative crap uses vary by context. Not exclusive to Bergen.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_middels",
+        "fellesnorsk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 122,
+      "audio": "media/bergensk_skit_81b4d4.mp3",
+      "audioScript": "skit. Det e bare skit i den posen."
+    },
+    {
+      "lemma": "ræv",
+      "display": "ræv",
+      "bokmal": "rumpe; bak",
+      "english": "arse; ass",
+      "exampleNorwegian": "Eg e våt på ræven etter turen.",
+      "exampleBokmal": "Jeg er våt på baken etter turen.",
+      "exampleEnglish": "My arse is wet after the walk.",
+      "category": "banning",
+      "register": "middels",
+      "aliases": [
+        "ræven"
+      ],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "Vulgar body-part word. The local example uses common-gender ræven.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_middels",
+        "fellesnorsk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 123,
+      "audio": "media/bergensk_raev_ce3f1d.mp3",
+      "audioScript": "ræv. Eg e våt på ræven etter turen."
+    },
+    {
+      "lemma": "ræva",
+      "display": "ræva",
+      "bokmal": "elendig; dårlig",
+      "english": "crap; lousy; shitty",
+      "exampleNorwegian": "Det va en ræva film.",
+      "exampleBokmal": "Det var en elendig film.",
+      "exampleEnglish": "That was a lousy film.",
+      "category": "banning",
+      "register": "middels",
+      "aliases": [],
+      "sourceIDs": [
+        "WIKI"
+      ],
+      "notes": "This card teaches the colloquial adjective lousy. It is also a definite noun form of ræv in some other varieties.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_middels",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 124,
+      "audio": "media/bergensk_raeva_d73f98.mp3",
+      "audioScript": "ræva. Det va en ræva film."
+    },
+    {
+      "lemma": "kuk",
+      "display": "kuk",
+      "bokmal": "penis; drittsekk",
+      "english": "dick; cock; prick",
+      "exampleNorwegian": "Slutt å oppføre deg som en kuk.",
+      "exampleBokmal": "Slutt å oppføre deg som en drittsekk.",
+      "exampleEnglish": "Stop acting like a dick.",
+      "category": "banning",
+      "register": "svært sterkt",
+      "aliases": [
+        "kukk"
+      ],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "Vulgar body word and strong personal insult; shared Norwegian. The example uses the insult sense.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_svært_sterkt",
+        "fellesnorsk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 125,
+      "audio": "media/bergensk_kuk_195206.mp3",
+      "audioScript": "kuk. Slutt å oppføre deg som en kuk."
+    },
+    {
+      "lemma": "pikk",
+      "display": "pikk",
+      "bokmal": "penis; drittsekk",
+      "english": "dick; prick",
+      "exampleNorwegian": "Eg vil ikkje være en pikk mot folk.",
+      "exampleBokmal": "Jeg vil ikke være en drittsekk mot folk.",
+      "exampleEnglish": "I do not want to be a dick to people.",
+      "category": "banning",
+      "register": "svært sterkt",
+      "aliases": [],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "Vulgar body word and insult. A different dictionary noun pikk can mean a tap/peck; that is not the sense here.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_svært_sterkt",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 126,
+      "audio": "media/bergensk_pikk_ac504f.mp3",
+      "audioScript": "pikk. Eg vil ikkje være en pikk mot folk."
+    },
+    {
+      "lemma": "fitte",
+      "display": "fitte",
+      "bokmal": "vulva; grovt skjellsord",
+      "english": "cunt; vulva (very vulgar)",
+      "exampleNorwegian": "Ikkje kall hon en fitte.",
+      "exampleBokmal": "Ikke kall henne en fitte.",
+      "exampleEnglish": "Do not call her a cunt.",
+      "category": "banning",
+      "register": "svært sterkt",
+      "aliases": [],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "Very vulgar body word and potentially sexist insult when aimed at a person. Shared Norwegian, not a Bergen-specific term.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_svært_sterkt",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 127,
+      "audio": "media/bergensk_fitte_22873e.mp3",
+      "audioScript": "fitte. Ikkje kall hon en fitte."
+    },
+    {
+      "lemma": "føkk",
+      "display": "føkk",
+      "bokmal": "føkk; fuck",
+      "english": "fuck",
+      "exampleNorwegian": "Føkk, eg sølte kaffe på jakken.",
+      "exampleBokmal": "Føkk, jeg sølte kaffe på jakken.",
+      "exampleEnglish": "Fuck, I spilled coffee on the jacket.",
+      "category": "banning",
+      "register": "sterkt",
+      "aliases": [
+        "fuck",
+        "fakk"
+      ],
+      "sourceIDs": [
+        "NAOB"
+      ],
+      "notes": "English-derived swear used in Norwegian too. This card teaches the exclamation, not an instruction about sexual activity.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "banning",
+        "register_sterkt",
+        "fellesnorsk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 128,
+      "audio": "media/bergensk_fokk_681f47.mp3",
+      "audioScript": "føkk. Føkk, eg sølte kaffe på jakken."
+    },
+    {
+      "lemma": "bæsj",
+      "display": "bæsj",
+      "bokmal": "avføring",
+      "english": "poo; poop",
+      "exampleNorwegian": "Det ligger bæsj på stien.",
+      "exampleBokmal": "Det ligger bæsj på stien.",
+      "exampleEnglish": "There is poo on the path.",
+      "category": "hverdagsord",
+      "register": "mildt",
+      "aliases": [],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "Childish/informal body vocabulary, usually not a strong swear. Shared Norwegian.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "hverdagsord",
+        "register_mildt",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 129,
+      "audio": "media/bergensk_baesj_0ab0aa.mp3",
+      "audioScript": "bæsj. Det ligger bæsj på stien."
+    },
+    {
+      "lemma": "dust",
+      "display": "dust",
+      "bokmal": "dumrian",
+      "english": "idiot; fool",
+      "exampleNorwegian": "Eg følte meg som en dust da eg tok feil buss.",
+      "exampleBokmal": "Jeg følte meg som en idiot da jeg tok feil buss.",
+      "exampleEnglish": "I felt like an idiot when I took the wrong bus.",
+      "category": "beskrivelser",
+      "register": "mildt",
+      "aliases": [],
+      "sourceIDs": [
+        "DICT"
+      ],
+      "notes": "A relatively mild insult; tone and relationships still matter. Shared Norwegian.",
+      "scope": "Fellesnorsk · også brukt i Bergen",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "beskrivelser",
+        "register_mildt",
+        "fellesnorsk"
+      ],
+      "pos": "dialect",
+      "order": 130,
+      "audio": "media/bergensk_dust_abb327.mp3",
+      "audioScript": "dust. Eg følte meg som en dust da eg tok feil buss."
+    },
+    {
+      "lemma": "Gå mann!",
+      "display": "Gå mann!",
+      "bokmal": "Jøye meg!",
+      "english": "wow; good grief",
+      "exampleNorwegian": "Gå mann, det va en grådig stor båt!",
+      "exampleBokmal": "Jøye meg, det var en veldig stor båt!",
+      "exampleEnglish": "Wow, that was a really big boat!",
+      "category": "slang",
+      "register": "mildt",
+      "aliases": [
+        "gåmann"
+      ],
+      "sourceIDs": [
+        "APP",
+        "BK"
+      ],
+      "notes": "A local exclamation, not a command to walk.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "register_mildt",
+        "bergen_slang",
+        "kort_uttrykk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 131,
+      "audio": "media/bergensk__a_mann__b07e13.mp3",
+      "audioScript": "Gå mann. Gå mann, det va en grådig stor båt!"
+    },
+    {
+      "lemma": "knall i padden",
+      "display": "knall i padden",
+      "bokmal": "kjempestemning; kjempegøy",
+      "english": "brilliant fun; a blast",
+      "exampleNorwegian": "Det va knall i padden på konserten!",
+      "exampleBokmal": "Det var kjempestemning på konserten!",
+      "exampleEnglish": "The concert was an absolute blast!",
+      "category": "slang",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "STUDY",
+        "UIB"
+      ],
+      "notes": "A lively positive local expression; not a literal explosion or toad in this use.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "bergen_slang",
+        "kort_uttrykk"
+      ],
+      "pos": "dialect",
+      "order": 132,
+      "audio": "media/bergensk_knall_i_padden_06096b.mp3",
+      "audioScript": "knall i padden. Det va knall i padden på konserten!"
+    },
+    {
+      "lemma": "den e brun",
+      "display": "den e brun",
+      "bokmal": "den er grei",
+      "english": "that is fine; deal",
+      "exampleNorwegian": "Den e brun, vi møtes klokken seks.",
+      "exampleBokmal": "Det er greit, vi møtes klokken seks.",
+      "exampleEnglish": "That is fine, we will meet at six.",
+      "category": "slang",
+      "register": "uformelt",
+      "aliases": [
+        "den e' brun"
+      ],
+      "sourceIDs": [
+        "STUDY"
+      ],
+      "notes": "A fixed expression of agreement, not a statement about the colour brown.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "bergen_slang",
+        "kort_uttrykk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 133,
+      "audio": "media/bergensk_den_e_brun_e1ca4b.mp3",
+      "audioScript": "den e brun. Den e brun, vi møtes klokken seks."
+    },
+    {
+      "lemma": "kjusa deg",
+      "display": "kjusa deg",
+      "bokmal": "heldige deg",
+      "english": "lucky you",
+      "exampleNorwegian": "Kjusa deg som ska te Spania!",
+      "exampleBokmal": "Heldige deg som skal til Spania!",
+      "exampleEnglish": "Lucky you, going to Spain!",
+      "category": "slang",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Often friendly, sometimes ironic according to tone.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "bergen_slang",
+        "kort_uttrykk"
+      ],
+      "pos": "dialect",
+      "order": 134,
+      "audio": "media/bergensk_kjusa_deg_7c22c3.mp3",
+      "audioScript": "kjusa deg. Kjusa deg som ska te Spania!"
+    },
+    {
+      "lemma": "kule an",
+      "display": "kule an",
+      "bokmal": "slappe av",
+      "english": "chill out; relax",
+      "exampleNorwegian": "I dag ska eg bare kule an.",
+      "exampleBokmal": "I dag skal jeg bare slappe av.",
+      "exampleEnglish": "Today I am just going to chill out.",
+      "category": "slang",
+      "register": "uformelt",
+      "aliases": [
+        "kul'an",
+        "kulan"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "Informal relaxing vocabulary; the contracted spellings vary.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "bergen_slang",
+        "kort_uttrykk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 135,
+      "audio": "media/bergensk_kule_an_736814.mp3",
+      "audioScript": "kule an. I dag ska eg bare kule an."
+    },
+    {
+      "lemma": "dryl'an!",
+      "display": "dryl'an!",
+      "bokmal": "fort deg",
+      "english": "hurry up; get a move on",
+      "exampleNorwegian": "Dryl'an, bussen går om fem minutter!",
+      "exampleBokmal": "Fort deg, bussen går om fem minutter!",
+      "exampleEnglish": "Hurry up, the bus leaves in five minutes!",
+      "category": "slang",
+      "register": "uformelt",
+      "aliases": [
+        "drylan"
+      ],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Can also urge a hard kick/throw in other contexts. This example means hurry up.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "bergen_slang",
+        "kort_uttrykk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 136,
+      "audio": "media/bergensk_dryl_an__78626e.mp3",
+      "audioScript": "dryl'an. Dryl'an, bussen går om fem minutter!"
+    },
+    {
+      "lemma": "på gefylen",
+      "display": "på gefylen",
+      "bokmal": "på følelsen",
+      "english": "by feel; by intuition",
+      "exampleNorwegian": "Eg lager sos på gefylen.",
+      "exampleBokmal": "Jeg lager saus på følelsen.",
+      "exampleEnglish": "I make the gravy by feel.",
+      "category": "slang",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Used when estimating or trusting instinct rather than measuring precisely.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "bergen_slang",
+        "kort_uttrykk"
+      ],
+      "pos": "dialect",
+      "order": 137,
+      "audio": "media/bergensk_pa_gefylen_55a06d.mp3",
+      "audioScript": "på gefylen. Eg lager sos på gefylen."
+    },
+    {
+      "lemma": "de bøss",
+      "display": "de bøss",
+      "bokmal": "det minste; i det hele tatt",
+      "english": "at all; in the slightest",
+      "exampleNorwegian": "Eg e ikkje de bøss trøtt.",
+      "exampleBokmal": "Jeg er ikke det minste trøtt.",
+      "exampleEnglish": "I am not tired in the slightest.",
+      "category": "slang",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "Normally found in a negative construction; not an independent translation of nothing in every sentence.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "tradisjonelt",
+        "bergen_slang",
+        "kort_uttrykk"
+      ],
+      "pos": "dialect",
+      "order": 138,
+      "audio": "media/bergensk_de_boss_8e9980.mp3",
+      "audioScript": "de bøss. Eg e ikkje de bøss trøtt."
+    },
+    {
+      "lemma": "gå te pises",
+      "display": "gå te pises",
+      "bokmal": "gå i stykker",
+      "english": "break; go to pieces",
+      "exampleNorwegian": "Paraplyen kan gå te pises i vinden.",
+      "exampleBokmal": "Paraplyen kan gå i stykker i vinden.",
+      "exampleEnglish": "The umbrella could break in the wind.",
+      "category": "slang",
+      "register": "middels",
+      "aliases": [
+        "gå te pisis"
+      ],
+      "sourceIDs": [
+        "BK",
+        "UIB"
+      ],
+      "notes": "Can be stronger or dismissive in other uses; this example concerns an object breaking.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "register_middels",
+        "bergen_slang",
+        "kort_uttrykk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 139,
+      "audio": "media/bergensk_ga_te_pises_3c4a3a.mp3",
+      "audioScript": "gå te pises. Paraplyen kan gå te pises i vinden."
+    },
+    {
+      "lemma": "stompe kompen",
+      "display": "stompe kompen",
+      "bokmal": "stupe kråke",
+      "english": "do a forward roll",
+      "exampleNorwegian": "Ungen liker å stompe kompen på matten.",
+      "exampleBokmal": "Barnet liker å stupe kråke på matten.",
+      "exampleEnglish": "The child likes doing forward rolls on the mat.",
+      "category": "slang",
+      "register": "tradisjonelt",
+      "aliases": [],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "A local play/gymnastics expression, useful for recognition.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "tradisjonelt",
+        "bergen_slang",
+        "kort_uttrykk"
+      ],
+      "pos": "dialect",
+      "order": 140,
+      "audio": "media/bergensk_stompe_kompen_009013.mp3",
+      "audioScript": "stompe kompen. Ungen liker å stompe kompen på matten."
+    },
+    {
+      "lemma": "høg på peren",
+      "display": "høg på peren",
+      "bokmal": "overlegen",
+      "english": "stuck-up; conceited",
+      "exampleNorwegian": "Ikkje vær så høg på peren.",
+      "exampleBokmal": "Ikke vær så overlegen.",
+      "exampleEnglish": "Do not be so stuck-up.",
+      "category": "slang",
+      "register": "middels",
+      "aliases": [
+        "høy på peren"
+      ],
+      "sourceIDs": [
+        "UIB"
+      ],
+      "notes": "An unflattering description, not literal height or a pear.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "register_middels",
+        "bergen_slang",
+        "kort_uttrykk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 141,
+      "audio": "media/bergensk_hog_pa_peren_70f979.mp3",
+      "audioScript": "høg på peren. Ikkje vær så høg på peren."
+    },
+    {
+      "lemma": "hon'n pitle!",
+      "display": "hon'n pitle!",
+      "bokmal": "jammen santen",
+      "english": "good heavens; well I never",
+      "exampleNorwegian": "Hon'n pitle, det va lenge siden!",
+      "exampleBokmal": "Jammen santen, det var lenge siden!",
+      "exampleEnglish": "Well I never, it has been a long time!",
+      "category": "slang",
+      "register": "mildt",
+      "aliases": [
+        "honen pitle"
+      ],
+      "sourceIDs": [
+        "BK"
+      ],
+      "notes": "A traditional regional oath/exclamation, with several pronunciation spellings.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "register_mildt",
+        "bergen_slang",
+        "kort_uttrykk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 142,
+      "audio": "media/bergensk_hon_n_pitle__799c1d.mp3",
+      "audioScript": "hon'n pitle. Hon'n pitle, det va lenge siden!"
+    },
+    {
+      "lemma": "Ka skjer?",
+      "display": "Ka skjer?",
+      "bokmal": "Hva skjer?",
+      "english": "what is up; what is happening",
+      "exampleNorwegian": "Ka skjer på staddaen i dag?",
+      "exampleBokmal": "Hva skjer på Brann stadion i dag?",
+      "exampleEnglish": "What is happening at Brann Stadium today?",
+      "category": "slang",
+      "register": "uformelt",
+      "aliases": [],
+      "sourceIDs": [
+        "APP"
+      ],
+      "notes": "A common informal question using the Bergen ka form.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "bergen_slang",
+        "kort_uttrykk"
+      ],
+      "pos": "dialect",
+      "order": 143,
+      "audio": "media/bergensk__a_skjer__c6bd5b.mp3",
+      "audioScript": "Ka skjer?. Ka skjer på staddaen i dag?"
+    },
+    {
+      "lemma": "Koffer ikkje?",
+      "display": "Koffer ikkje?",
+      "bokmal": "Hvorfor ikke?",
+      "english": "why not",
+      "exampleNorwegian": "Koffer ikkje bli med oss?",
+      "exampleBokmal": "Hvorfor ikke bli med oss?",
+      "exampleEnglish": "Why not come along with us?",
+      "category": "slang",
+      "register": "uformelt",
+      "aliases": [
+        "koffor ikkje",
+        "koffår ikkje"
+      ],
+      "sourceIDs": [
+        "APP"
+      ],
+      "notes": "An everyday short question; spelling of both words varies by speaker.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "bergen_slang",
+        "kort_uttrykk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 144,
+      "audio": "media/bergensk__offer_ikkje__778273.mp3",
+      "audioScript": "Koffer ikkje?. Koffer ikkje bli med oss?"
+    },
+    {
+      "lemma": "Ka e tiss?",
+      "display": "Ka e tiss?",
+      "bokmal": "Hva skjer; hva står på?",
+      "english": "what is going on; what is up",
+      "exampleNorwegian": "Ka e tiss borte ved porten?",
+      "exampleBokmal": "Hva skjer borte ved porten?",
+      "exampleEnglish": "What is going on over by the gate?",
+      "category": "slang",
+      "register": "tradisjonelt",
+      "aliases": [
+        "ka e' tiss"
+      ],
+      "sourceIDs": [
+        "BTS"
+      ],
+      "notes": "An older Bergen expression. It does not ask for the time or refer literally to pee.",
+      "scope": "Bergen · lokalt eller regionalt",
+      "tags": [
+        "bergensk",
+        "bergen",
+        "norsk_bergen",
+        "slang",
+        "tradisjonelt",
+        "bergen_slang",
+        "kort_uttrykk",
+        "varianter"
+      ],
+      "pos": "dialect",
+      "order": 145,
+      "audio": "media/bergensk__a_e_tiss__cdb005.mp3",
+      "audioScript": "Ka e tiss?. Ka e tiss borte ved porten?"
+    }
+  ],
+  "voice": "Piper talesyntese (no_NO), synthetic speech; length scale 1.1; Bergen accent unverified where applicable"
+}

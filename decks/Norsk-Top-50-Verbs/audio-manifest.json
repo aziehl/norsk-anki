@@ -1,0 +1,852 @@
+{
+  "norsk50_vaere.mp3": {
+    "script": "å være. er. var. har vært. hadde vært. skal være. vil være. vil ha vært. ville være. ville ha vært. vær. vært. værende. Jeg er hjemme i dag.",
+    "signature": "48884675adbb57da1502700b229add7fb4af0843fe93e39d1199136ccef98741",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 5.521,
+    "bytes": 44974,
+    "sha256": "ca363d9798a81ce4b86de689acd738d3b718d2fdc849f7285bd68f9cc4e90dbd",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -18.16,
+    "clippedSamples": 0
+  },
+  "norsk50_ha.mp3": {
+    "script": "å ha. har. hadde. har hatt. hadde hatt. skal ha. vil ha. vil ha hatt. ville ha. ville ha hatt. ha. hatt. has. Jeg har tid til en kopp kaffe.",
+    "signature": "9ead64b01be3dd210fc0fa34fe4892c76734de5ee0ae3b9b3da71de58fd6143d",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 5.73,
+    "bytes": 46646,
+    "sha256": "99455fa9549fa56eeaa183481d4369b69aac33f4aae8119a936a94cda10c02d4",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -17.88,
+    "clippedSamples": 0
+  },
+  "norsk50_kunne.mp3": {
+    "script": "å kunne. kan. kunne. har kunnet. hadde kunnet. kunnet. Kunne du hjelpe meg med dette?",
+    "signature": "4f5f9b1726194bf3faaf4672ebc560aa9a4996ed043fc3d7259b2c47167b0ca8",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.534,
+    "bytes": 37033,
+    "sha256": "a6745323e52bf82c327986858cde58a4310a64d75f6d6d3a73dd55362d6a9ab4",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -17.23,
+    "clippedSamples": 0
+  },
+  "norsk50_skulle.mp3": {
+    "script": "å skulle. skal. skulle. har skullet. hadde skullet. skullet. Vi skal gå til stasjonen i morgen.",
+    "signature": "7fc934dc6db03a438eba99fc5031d3b40672db8a9dea127c0e03e7b7f528b8c0",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.615,
+    "bytes": 37660,
+    "sha256": "1887362aaeb1545e8da6f1024bf086dc1da013583afb60c42549dc0359e50411",
+    "peakDbFS": -2.42,
+    "rmsDbFS": -18.44,
+    "clippedSamples": 0
+  },
+  "norsk50_bli.mp3": {
+    "script": "å bli. blir. ble. har blitt. hadde blitt. skal bli. vil bli. vil ha blitt. ville bli. ville ha blitt. bli. blitt. blivende. Det blir kaldt i kveld.",
+    "signature": "6861ffac2982fb34f124d6bb8c0ceafbe47308c21840c574523ae739be3c5417",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 5.974,
+    "bytes": 48527,
+    "sha256": "cc5cfcddf72202388a07eb4b5d86c65565ff2f834001780b1752fe979c1f5a7a",
+    "peakDbFS": -2.4,
+    "rmsDbFS": -18.94,
+    "clippedSamples": 0
+  },
+  "norsk50_ville.mp3": {
+    "script": "å ville. vil. ville. har villet. hadde villet. villet. villende. Jeg vil lære mer norsk.",
+    "signature": "f6eb42085867ad2c753e7fd563e0f1f7bbe2f30e0dc39dc5f430542d446881b4",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.453,
+    "bytes": 36406,
+    "sha256": "ed6ae77aa2f0ffcf7d77cdb864355dd1b367b43d5b535f91f3ff71c91d6184ec",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -17.91,
+    "clippedSamples": 0
+  },
+  "norsk50_matte.mp3": {
+    "script": "å måtte. må. måtte. har måttet. hadde måttet. måttet. Jeg må gå hjem nå.",
+    "signature": "8ff72b86e7b1084babf91e4d6e270028e6e1a4af9142911076b4f189101ef76f",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 3.942,
+    "bytes": 32226,
+    "sha256": "20f4988e6c7aa9d29533e8ffdff99738c3b76e1adb266f6459ce07f2d5432edd",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -16.92,
+    "clippedSamples": 0
+  },
+  "norsk50_fa.mp3": {
+    "script": "å få. får. fikk. har fått. hadde fått. skal få. vil få. vil ha fått. ville få. ville ha fått. få. fått. fående. fås. Jeg får lov til å kjøre bilen i dag.",
+    "signature": "79deb86a92209482cdd44385415c4c2c66cd920765b4f0376f231f467fd522fb",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 6.775,
+    "bytes": 55005,
+    "sha256": "75685af4f8e27a3203f902f01c807d5b46dd554519d834cbc82b66c461a8a188",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -19.73,
+    "clippedSamples": 0
+  },
+  "norsk50_gjore.mp3": {
+    "script": "å gjøre. gjør. gjorde. har gjort. hadde gjort. skal gjøre. vil gjøre. vil ha gjort. ville gjøre. ville ha gjort. gjør. gjort. gjørende. gjøres. Jeg gjør leksene etter middag.",
+    "signature": "9c225ea71f804eb42b13d094f53797c4a8ae9820aca4fbc0f90ccf058905129e",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.578,
+    "bytes": 61484,
+    "sha256": "cb13e9559ab4db7abfb5dc6bff23f9f38d8394d03a1335e8b65b243d2d1bb4f2",
+    "peakDbFS": -2.33,
+    "rmsDbFS": -15.94,
+    "clippedSamples": 0
+  },
+  "norsk50_se.mp3": {
+    "script": "å se. ser. så. har sett. hadde sett. skal se. vil se. vil ha sett. ville se. ville ha sett. se. sett. seende. ses. sees. Jeg ser en båt på fjorden.",
+    "signature": "c4fb716bd3a5794ccbfdd4ec68898ba130737ebe4579845c22598ac79ab06d15",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.019,
+    "bytes": 56886,
+    "sha256": "9758c87283d296040bac04213afb2ba3170c395d618a4aca705f294c3e1b431a",
+    "peakDbFS": -2.4,
+    "rmsDbFS": -18.87,
+    "clippedSamples": 0
+  },
+  "norsk50_komme.mp3": {
+    "script": "å komme. kommer. kom. har kommet. hadde kommet. skal komme. vil komme. vil ha kommet. ville komme. ville ha kommet. kom. kommet. kommende. Hun kommer på besøk i morgen.",
+    "signature": "f802ccd4866922ebcec81d1bee2b885eb919a4397ac95676b818337bc1980be9",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 6.508,
+    "bytes": 52915,
+    "sha256": "369285b0735276c079cc01c1764f30a616da2b0bbc62ae82e02b59d580846708",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -17.46,
+    "clippedSamples": 0
+  },
+  "norsk50_ta.mp3": {
+    "script": "å ta. tar. tok. har tatt. hadde tatt. skal ta. vil ta. vil ha tatt. ville ta. ville ha tatt. ta. tatt. tas. Jeg tar bussen til jobb.",
+    "signature": "23ff03ce85b0a9285a505e7ef1d68e06fddb0a50d8da2ed9d73eed90558d5b3c",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 5.95,
+    "bytes": 48318,
+    "sha256": "7a2b565aaf81e521c2fcf17164ea59b7f6e2add11b8af6eede2ec403a1da66f7",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -18.32,
+    "clippedSamples": 0
+  },
+  "norsk50_ga.mp3": {
+    "script": "å gå. går. gikk. har gått. hadde gått. skal gå. vil gå. vil ha gått. ville gå. ville ha gått. gå. gått. gående. gås. Jeg går til butikken hver dag.",
+    "signature": "a1c1d17110c93028ca81628ef02b24e0e8c7f3a6ad81bf69ff727d2020545416",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 6.519,
+    "bytes": 52915,
+    "sha256": "cf38f7832caeceb7f807ba35eb87f2ecac97ec835cb443243e72b5a7aa7219e2",
+    "peakDbFS": -2.42,
+    "rmsDbFS": -18.14,
+    "clippedSamples": 0
+  },
+  "norsk50_tro.mp3": {
+    "script": "å tro. tror. trodde. har trodd. hadde trodd. skal tro. vil tro. vil ha trodd. ville tro. ville ha trodd. tro. trodd. troende. tros. Jeg tror at bussen kommer snart.",
+    "signature": "be86ceab6272bd48f0e8b3df231e32c550c043bf3896421e0579e4d4d48b6e9a",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 6.833,
+    "bytes": 55423,
+    "sha256": "bcb8e31a34a56cc1df0106d441edfaa3b102107706204e1cd78eb227b91c0e7d",
+    "peakDbFS": -2.3,
+    "rmsDbFS": -17.46,
+    "clippedSamples": 0
+  },
+  "norsk50_si.mp3": {
+    "script": "å si. sier. sa. har sagt. hadde sagt. skal si. vil si. vil ha sagt. ville si. ville ha sagt. si. sagt. siende. sies. Hun sier at hun har tid.",
+    "signature": "98bb2eea736b971c60f618bd7aaa8b15d84d4ad174c5ab9a7a2699abc7c69046",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 6.637,
+    "bytes": 53960,
+    "sha256": "cbbb804dc6475e2ae064382f3b0ea02a5d9f3376fabd14a2263e97e6f404ea3f",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -19.09,
+    "clippedSamples": 0
+  },
+  "norsk50_vite.mp3": {
+    "script": "å vite. vet. visste. har visst. hadde visst. skal vite. vil vite. vil ha visst. ville vite. ville ha visst. vit. visst. vitende. vites. Jeg vet hvor stasjonen er.",
+    "signature": "55b05bfda89ffa1fc864cd2996fcb191d7edd32de469f3d508983f65ed0ba1a7",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 6.624,
+    "bytes": 53751,
+    "sha256": "b4cfb39a2e2b62da056e1cf8c9bcc5335bafb4637c4e13801d745b4668392fb4",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -19.2,
+    "clippedSamples": 0
+  },
+  "norsk50_trenge.mp3": {
+    "script": "å trenge. trenger. trengte. har trengt. hadde trengt. skal trenge. vil trenge. vil ha trengt. ville trenge. ville ha trengt. treng. trengt. trengende. trenges. Vi trenger mer tid.",
+    "signature": "fafc75f53850a850801a4c61d518867a416fde8bcc149bc23256b58d9ac20561",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.168,
+    "bytes": 66081,
+    "sha256": "c1d7099dd7111542e00bb4821e1763a57981c1e3736fa7a08280b31b13fa42ea",
+    "peakDbFS": -2.33,
+    "rmsDbFS": -17.02,
+    "clippedSamples": 0
+  },
+  "norsk50_gi.mp3": {
+    "script": "å gi. gir. ga. har gitt. hadde gitt. skal gi. vil gi. vil ha gitt. ville gi. ville ha gitt. gi. gitt. givende. gis. Jeg gir deg svaret i morgen.",
+    "signature": "08c2253604b3ce248eb2c1bf13e701c2504bb501e9ed621e64c85df170ea6775",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.448,
+    "bytes": 60439,
+    "sha256": "3a6a23d7177bd16afbfd64dd14eae99f28ac8fd24b4d4b20b52e12c2f07e7db9",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -16.31,
+    "clippedSamples": 0
+  },
+  "norsk50_mene.mp3": {
+    "script": "å mene. mener. mente. har ment. hadde ment. skal mene. vil mene. vil ha ment. ville mene. ville ha ment. men. ment. menende. menes. Hva mener du med det?",
+    "signature": "a128e0d0e8ccdb1a2bea08f7a8571bca70e0eec8bed38b7e5b4e64d5711f7b8c",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.181,
+    "bytes": 58140,
+    "sha256": "bac0c9c19309dd0b5e7e843e9195eb3f2983c29a32a90baad8d8ccb25ad81b0b",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -16.38,
+    "clippedSamples": 0
+  },
+  "norsk50_burde.mp3": {
+    "script": "å burde. bør. burde. har burdet. hadde burdet. burdet. Du burde ta en pause nå.",
+    "signature": "ee5d26b0dde9c72c36f0c6715405e60c321254c99c99cdb1b04fcdc220cf2493",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 4.116,
+    "bytes": 33689,
+    "sha256": "365fa825130a5fde25ed5fda8a6c34c16aa731429e65a9ebc02b080f8ff13441",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -18.04,
+    "clippedSamples": 0
+  },
+  "norsk50_finnes.mp3": {
+    "script": "å finnes. finnes. fantes. har funnes. hadde funnes. skal finnes. vil finnes. vil ha funnes. ville finnes. ville ha funnes. funnes. Det finnes en kafé ved stasjonen.",
+    "signature": "0dddcc34c1640b7a3f5efa71c74ba0c77a4f7bdc141f7df33e40235034fe140a",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.855,
+    "bytes": 63573,
+    "sha256": "2a5abc0f3018b483710174428f0b68cc45c0dfe9a992398e531d36b8102cf3e7",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -17.67,
+    "clippedSamples": 0
+  },
+  "norsk50_finne.mp3": {
+    "script": "å finne. finner. fant. har funnet. hadde funnet. skal finne. vil finne. vil ha funnet. ville finne. ville ha funnet. finn. funnet. finnende. finnes. Jeg finner nøklene i veska.",
+    "signature": "dc0479257c2ec92b50ea0c7c75d77b5d1cfe1ad16c7f0a9ad98320c888b1eab5",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.402,
+    "bytes": 60021,
+    "sha256": "68bf0bfaedcfc155c6dc55db6c5654a86490613d7af0e725c862a4b8332fd5bc",
+    "peakDbFS": -2.24,
+    "rmsDbFS": -17.22,
+    "clippedSamples": 0
+  },
+  "norsk50_la.mp3": {
+    "script": "å la. lar. lot. har latt. hadde latt. skal la. vil la. vil ha latt. ville la. ville ha latt. la. latt. Hun lar meg låne sykkelen.",
+    "signature": "c104cb8ca9220c690714ca37764b68dabbdcfb8d28f9dbaa315054014945110b",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 5.927,
+    "bytes": 48109,
+    "sha256": "d9666954d959a710ca45e0ff4f7c25c5e29bb66be4edcb0e20ff2e4e8e9a29f7",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -17.44,
+    "clippedSamples": 0
+  },
+  "norsk50_sta.mp3": {
+    "script": "å stå. står. sto. har stått. hadde stått. skal stå. vil stå. vil ha stått. ville stå. ville ha stått. stå. stått. stående. stås. Jeg står ved inngangen.",
+    "signature": "a96d91e56725d082bebbed1d46d880e3bd59ced8becaeb6b1f5c6095c9c5c9f6",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 6.984,
+    "bytes": 56677,
+    "sha256": "41dae098141c923ed21a66955cef41e865e8e94dc864116b229fc22a8120eb41",
+    "peakDbFS": -2.43,
+    "rmsDbFS": -18.93,
+    "clippedSamples": 0
+  },
+  "norsk50_onske.mp3": {
+    "script": "å ønske. ønsker. ønsket. har ønsket. hadde ønsket. skal ønske. vil ønske. vil ha ønsket. ville ønske. ville ha ønsket. ønsk. ønsket. ønskende. ønskes. Jeg ønsker deg en god tur.",
+    "signature": "e3739cd3612ccd138cc5a396ce1e08d756f99887e240b9e60f5285b5764e1a1d",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 9.166,
+    "bytes": 74022,
+    "sha256": "1545cf2cebc9685d463bd0d9bcb73f7a6bb041d725e0ddd4fb1696a0d9fb920d",
+    "peakDbFS": -2.29,
+    "rmsDbFS": -17.39,
+    "clippedSamples": 0
+  },
+  "norsk50_bruke.mp3": {
+    "script": "å bruke. bruker. brukte. har brukt. hadde brukt. skal bruke. vil bruke. vil ha brukt. ville bruke. ville ha brukt. bruk. brukt. brukende. brukes. Jeg bruker denne boka hver dag.",
+    "signature": "4941cb53b81d7693377053d82c744b449216474f6f646a085490f9331fba5012",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.891,
+    "bytes": 63991,
+    "sha256": "7cd5617b798200b65905be95bbdcc0ea45b2a89c0aeee90ad7d9c05493a5d114",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -18.82,
+    "clippedSamples": 0
+  },
+  "norsk50_skje.mp3": {
+    "script": "å skje. skjer. skjedde. har skjedd. hadde skjedd. skal skje. vil skje. vil ha skjedd. ville skje. ville ha skjedd. skje. skjedd. Hva skjer etter møtet?",
+    "signature": "266c3bc8b2857efaf99e0997511de4b3e88c00c3f659143cdbad6d052cdfd062",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.1,
+    "bytes": 57513,
+    "sha256": "73b5a25c47148387cf74138fdd61f8c7085157f2c0f1ff0aefeb225bbdde181f",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -19.17,
+    "clippedSamples": 0
+  },
+  "norsk50_vise.mp3": {
+    "script": "å vise. viser. viste. har vist. hadde vist. skal vise. vil vise. vil ha vist. ville vise. ville ha vist. vis. vist. visende. vises. Kan du vise meg veien?",
+    "signature": "917cc8b9ace22cd15e73111d4914e5405fa8855b0dae995df3218f4258c240b7",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 6.951,
+    "bytes": 56468,
+    "sha256": "3317badd2f520c22c02f3a8ab4df0347da3f8ca080cc20963a5b0aa55496485c",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -18.77,
+    "clippedSamples": 0
+  },
+  "norsk50_holde.mp3": {
+    "script": "å holde. holder. holdt. har holdt. hadde holdt. skal holde. vil holde. vil ha holdt. ville holde. ville ha holdt. hold. holdt. holdende. holdes. Jeg holder døra åpen for deg.",
+    "signature": "ce68267a05a0c6170094b9da7b17954ac4ac1ffa62ed01c3a34c4e1f5df77ca3",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.1,
+    "bytes": 57513,
+    "sha256": "a2af3df174ce5abd9bcc67bda7ea9e294a9ecad0a5a91a50a1467f6dc9b802b0",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -17.63,
+    "clippedSamples": 0
+  },
+  "norsk50_kjope.mp3": {
+    "script": "å kjøpe. kjøper. kjøpte. har kjøpt. hadde kjøpt. skal kjøpe. vil kjøpe. vil ha kjøpt. ville kjøpe. ville ha kjøpt. kjøp. kjøpt. kjøpende. kjøpes. Vi kjøper brød på vei hjem.",
+    "signature": "b45bed2d02357f1fc11fba1d0d1557db922723cca2ce06d7eb73f9e3d036d150",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.669,
+    "bytes": 62110,
+    "sha256": "5783dd1c334efad9feca50b57426fe720da05d838bce57f083ecee4cbbd50dc2",
+    "peakDbFS": -2.24,
+    "rmsDbFS": -18.74,
+    "clippedSamples": 0
+  },
+  "norsk50_ligge.mp3": {
+    "script": "å ligge. ligger. lå. har ligget. hadde ligget. skal ligge. vil ligge. vil ha ligget. ville ligge. ville ha ligget. ligg. ligget. liggende. ligges. Boka ligger på bordet.",
+    "signature": "d050f0e99cb82bf51597b7ba4b4b808ae4969b20276cd637eefc1d276b420aaf",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 6.717,
+    "bytes": 54587,
+    "sha256": "bc364d83775c48d9828d593d909edc05577ae225d09cb4c74d69ca88ab7b8507",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -19.5,
+    "clippedSamples": 0
+  },
+  "norsk50_lage.mp3": {
+    "script": "å lage. lager. laget. har laget. hadde laget. skal lage. vil lage. vil ha laget. ville lage. ville ha laget. lag. laget. lagende. lages. Jeg lager middag til oss.",
+    "signature": "76cb0ebb6ae800d63afa3971326139b36810812c0a5b05dd6f8966fff7088369",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.377,
+    "bytes": 67753,
+    "sha256": "de1f7b3c1c91b4cff0c82f299dc69253dc7f0f3ece7e92e0f3e5c2ef95fdcfc5",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -17.56,
+    "clippedSamples": 0
+  },
+  "norsk50_bety.mp3": {
+    "script": "å bety. betyr. betydde. har betydd. hadde betydd. skal bety. vil bety. vil ha betydd. ville bety. ville ha betydd. bety. betydd. betydende. betys. Hva betyr dette ordet?",
+    "signature": "bb2a6e826cadf28daac05b8a37864395a1f7a56bb58fa022ef531b27803e5baf",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.876,
+    "bytes": 71724,
+    "sha256": "945cb3bf86fda1dd7668cb36710e9a79962b7f1070cdba43a1868b27297d630f",
+    "peakDbFS": -2.33,
+    "rmsDbFS": -17.25,
+    "clippedSamples": 0
+  },
+  "norsk50_sette.mp3": {
+    "script": "å sette. setter. satte. har satt. hadde satt. skal sette. vil sette. vil ha satt. ville sette. ville ha satt. sett. satt. settende. settes. Jeg setter koppen på bordet.",
+    "signature": "cf5564022e197133f587e12932a32ea3e8037a24d9aed03711481f4d040be6e9",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.007,
+    "bytes": 56886,
+    "sha256": "ebfed8b48f87a479496dd3683ed004f88113d9e8c0ad01714efcd20cdea0e096",
+    "peakDbFS": -2.33,
+    "rmsDbFS": -18.88,
+    "clippedSamples": 0
+  },
+  "norsk50_synes.mp3": {
+    "script": "å synes. synes. syntes. har syntes. hadde syntes. skal synes. vil synes. vil ha syntes. ville synes. ville ha syntes. synes. syntes. Jeg synes at norsk er morsomt.",
+    "signature": "214e596866a3e99af11326239fe92dccfe81b6884b8e47b0ad19001b3558a946",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.18,
+    "bytes": 66290,
+    "sha256": "f3ad0975e7cee8af370bb384f4eb957142dec1b9f249e34fad38f764059d9a69",
+    "peakDbFS": -2.4,
+    "rmsDbFS": -17.58,
+    "clippedSamples": 0
+  },
+  "norsk50_prove.mp3": {
+    "script": "å prøve. prøver. prøvde. har prøvd. hadde prøvd. skal prøve. vil prøve. vil ha prøvd. ville prøve. ville ha prøvd. prøv. prøvd. prøvende. prøves. Jeg prøver å snakke norsk hver dag.",
+    "signature": "b99b7a30fde79a9a4ecc729096ab03c30e8081df00ab81a4755516befe7d0246",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.365,
+    "bytes": 67753,
+    "sha256": "5dfce1065c35cbb6bde1820226cc409659d8961362a1710adf56ed3690a626cb",
+    "peakDbFS": -2.3,
+    "rmsDbFS": -18.38,
+    "clippedSamples": 0
+  },
+  "norsk50_gjelde.mp3": {
+    "script": "å gjelde. gjelder. gjaldt. har gjeldt. hadde gjeldt. skal gjelde. vil gjelde. vil ha gjeldt. ville gjelde. ville ha gjeldt. gjeldt. gjeldende. gjeldes. Denne billetten gjelder hele dagen.",
+    "signature": "fbde6796f237c14b56a02b0a49d475d08490223fad8f9ce424ed6c09d2f81818",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.1,
+    "bytes": 65663,
+    "sha256": "1e9ee028d1db3baffd2fc79c0d7223885e15b9bf7760287e0764d33ddd311ba3",
+    "peakDbFS": -2.37,
+    "rmsDbFS": -18.04,
+    "clippedSamples": 0
+  },
+  "norsk50_hape.mp3": {
+    "script": "å håpe. håper. håpet. har håpet. hadde håpet. skal håpe. vil håpe. vil ha håpet. ville håpe. ville ha håpet. håp. håpet. håpende. håpes. Jeg håper at du får en fin dag.",
+    "signature": "9141641ebcd82d4351c499d000590d52049da453c7bc9c0cb711251fdafa28a5",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.342,
+    "bytes": 67544,
+    "sha256": "87726b435adc89f44775ab68efaaec7092e093272ae949f7f978090df5357eac",
+    "peakDbFS": -2.38,
+    "rmsDbFS": -17.99,
+    "clippedSamples": 0
+  },
+  "norsk50_kjenne.mp3": {
+    "script": "å kjenne. kjenner. kjente. har kjent. hadde kjent. skal kjenne. vil kjenne. vil ha kjent. ville kjenne. ville ha kjent. kjenn. kjent. kjennende. kjennes. Jeg kjenner naboen min godt.",
+    "signature": "291e84c94ce52c696e5b9e3302559c012700238f4a1d6bd9d503c21ac14d2f6f",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.342,
+    "bytes": 67544,
+    "sha256": "9c7cf3090d41d3f50cda2ac91a760e926b6dd390b9a3b324b4802beddd5cb2b8",
+    "peakDbFS": -2.42,
+    "rmsDbFS": -18.98,
+    "clippedSamples": 0
+  },
+  "norsk50_klare.mp3": {
+    "script": "å klare. klarer. klarte. har klart. hadde klart. skal klare. vil klare. vil ha klart. ville klare. ville ha klart. klar. klart. klares. Jeg klarer å lese denne teksten.",
+    "signature": "fc712213da4b8bb1e3c729d2346df13c35c915307e3e5388d2d3ab074e7c1b89",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.226,
+    "bytes": 66499,
+    "sha256": "b2ad24369e55cc02e96f206cc0c210b1abce9c3f2c5220524fbd02b2c449ce83",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -18.0,
+    "clippedSamples": 0
+  },
+  "norsk50_snakke.mp3": {
+    "script": "å snakke. snakker. snakket. har snakket. hadde snakket. skal snakke. vil snakke. vil ha snakket. ville snakke. ville ha snakket. snakk. snakket. snakkende. snakkes. Vi snakker norsk på jobb.",
+    "signature": "7f89894372a175df8a089eb2c22be236f901d82b64d9fc28799a0eea5a4fbe98",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.622,
+    "bytes": 61693,
+    "sha256": "088db1be6471d3b32165ebb05ae046b01ca473bd29a13027a3cebb87c7ba5894",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -18.93,
+    "clippedSamples": 0
+  },
+  "norsk50_legge.mp3": {
+    "script": "å legge. legger. la. har lagt. hadde lagt. skal legge. vil legge. vil ha lagt. ville legge. ville ha lagt. legg. lagt. leggende. legges. Jeg legger boka på bordet.",
+    "signature": "6a6c19236f3205b6d6125b7ec2b51f6293dceedd0a37c0ca4ab0b7798628f9ed",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 6.891,
+    "bytes": 55841,
+    "sha256": "663abea2aa819472f874af68b1ba197633c31cbefadcbb05a2914d256d85a4cb",
+    "peakDbFS": -2.3,
+    "rmsDbFS": -19.75,
+    "clippedSamples": 0
+  },
+  "norsk50_fole.mp3": {
+    "script": "å føle. føler. følte. har følt. hadde følt. skal føle. vil føle. vil ha følt. ville føle. ville ha følt. føl. følt. følende. føles. Jeg føler meg bedre i dag.",
+    "signature": "1903303f9643bea5f8c59568040321b317ca718fb10c92ce037b07812253a7fe",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.656,
+    "bytes": 70052,
+    "sha256": "03d798968952b964b524c0a407e797c71685cb11db2b7fe3926a2172a6834c57",
+    "peakDbFS": -2.34,
+    "rmsDbFS": -18.32,
+    "clippedSamples": 0
+  },
+  "norsk50_skjonne.mp3": {
+    "script": "å skjønne. skjønner. skjønte. har skjønt. hadde skjønt. skal skjønne. vil skjønne. vil ha skjønt. ville skjønne. ville ha skjønt. skjønn. skjønt. skjønnende. skjønnes. Nå skjønner jeg hva du mener.",
+    "signature": "5e42f1e2d337d618750ec82c05c0e0b288ffc5068ef7ca7049e88c3f6c67401b",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.796,
+    "bytes": 63155,
+    "sha256": "fea19d528943acaa2484eb698708971e7d3900781bb22bf3a8ed70eaaaa3eb2b",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -18.16,
+    "clippedSamples": 0
+  },
+  "norsk50_folge.mp3": {
+    "script": "å følge. følger. fulgte. har fulgt. hadde fulgt. skal følge. vil følge. vil ha fulgt. ville følge. ville ha fulgt. følg. fulgt. følgende. følges. Jeg følger deg til stasjonen.",
+    "signature": "582a521630cbc65ac8b46cb9f1416af1dfa24df2a3b2cb622b7a8a18952fa130",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.969,
+    "bytes": 72559,
+    "sha256": "de42f6bc7d5ca9625db520c697a63479daec8d73b5249c8a0304db0691287ceb",
+    "peakDbFS": -2.42,
+    "rmsDbFS": -17.91,
+    "clippedSamples": 0
+  },
+  "norsk50_begynne.mp3": {
+    "script": "å begynne. begynner. begynte. har begynt. hadde begynt. skal begynne. vil begynne. vil ha begynt. ville begynne. ville ha begynt. begynn. begynt. begynnende. begynnes. Kurset begynner klokka ni.",
+    "signature": "afde1c6e074dc4abc072af210c4e022ec6e3e856552450f04118ddda41504b9d",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.055,
+    "bytes": 57304,
+    "sha256": "65eee4f26ce2f04e00194c9c6bbc225c04ebd1350ba4788b6fafe27205197bc5",
+    "peakDbFS": -2.39,
+    "rmsDbFS": -16.74,
+    "clippedSamples": 0
+  },
+  "norsk50_hore.mp3": {
+    "script": "å høre. hører. hørte. har hørt. hadde hørt. skal høre. vil høre. vil ha hørt. ville høre. ville ha hørt. hør. hørt. hørende. høres. Jeg hører musikk fra naboen.",
+    "signature": "beb9e3ecfe16249e469f24a2906ab4c55597ff05772157ec7bfa960cd8616b40",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.145,
+    "bytes": 65872,
+    "sha256": "20611335b0efa16e152b905e4c60b811d165558502146b4e0e2a4f6d1ab3eb30",
+    "peakDbFS": -2.31,
+    "rmsDbFS": -17.23,
+    "clippedSamples": 0
+  },
+  "norsk50_hjelpe.mp3": {
+    "script": "å hjelpe. hjelper. hjalp. har hjulpet. hadde hjulpet. skal hjelpe. vil hjelpe. vil ha hjulpet. ville hjelpe. ville ha hjulpet. hjelp. hjulpet. hjelpende. hjelpes. Kan du hjelpe meg med leksene?",
+    "signature": "ffd173b0be90fa66cbb6cc45ff2129230e4f38088c27f7d12cc932eb9d191192",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 8.133,
+    "bytes": 65872,
+    "sha256": "392c925b9b2245fa05ffc5ba1438cfd28974c0556059f4158846c2804954efe6",
+    "peakDbFS": -2.41,
+    "rmsDbFS": -18.32,
+    "clippedSamples": 0
+  },
+  "norsk50_kjore.mp3": {
+    "script": "å kjøre. kjører. kjørte. har kjørt. hadde kjørt. skal kjøre. vil kjøre. vil ha kjørt. ville kjøre. ville ha kjørt. kjør. kjørt. kjørende. kjøres. Jeg kjører til jobb i dag.",
+    "signature": "c1aaa0dafc459287c96e8ed9acc3d16c6b4891bc5ea786249a93389280862877",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 7.332,
+    "bytes": 59394,
+    "sha256": "66738d0261371dddcc2b20d213f4cf2d37aa8a455b5637a53101e9047346ba06",
+    "peakDbFS": -2.35,
+    "rmsDbFS": -18.31,
+    "clippedSamples": 0
+  },
+  "norsk50_tillate.mp3": {
+    "script": "å tillate. tillater. tillot. har tillatt. hadde tillatt. skal tillate. vil tillate. vil ha tillatt. ville tillate. ville ha tillatt. tillat. tillatt. tillatende. tillates. Det er tillatt å parkere her.",
+    "signature": "424b0d61bccbcb31649df56591ed9f2dc03c22bdf3353495d9c48131330fd2c4",
+    "voice": "Piper talesyntese (no_NO, medium)",
+    "modelRevision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+    "synthesis": {
+      "length_scale": 1.1,
+      "volume": 0.8,
+      "sentence_silence": 0.25
+    },
+    "seconds": 10.014,
+    "bytes": 80919,
+    "sha256": "26efc3ada86ad3a046e24f640c7fc50e09cc1f7f7f5a0c6dbc9a04b3b6c8a677",
+    "peakDbFS": -2.36,
+    "rmsDbFS": -18.41,
+    "clippedSamples": 0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "notes": 50,
+  "cards": 50,
+  "embeddedAudioFiles": 50,
+  "sqliteIntegrity": "ok",
+  "allMediaMatchedByteForByte": true,
+  "audioTotalSeconds": 357.3,
+  "packageBytes": 2812984,
+  "packageSHA256": "a39888dfcf6fa409a163f01593f06775bfde39e5fc8a784c8bb6172b5e6068f0",
+  "sourceCardsSHA256": "80e3d0431e7bb2b59774b6340c54d7311c9ff7f139ecae1396c5781baca40971",
+  "audioReview": "All MP3s decoded and signal-checked at synthesis; hashes verified at build. Human listening not performed.",
+  "voice": "Piper talesyntese (no_NO, medium)",
+  "bergenAccentVerified": false
+}

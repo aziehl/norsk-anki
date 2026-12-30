@@ -1,0 +1,11 @@
+{
+  "name": "Piper talesyntese (no_NO, medium)",
+  "revision": "6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3",
+  "modelFile": "no_NO-talesyntese-medium.onnx",
+  "downloadBase": "https://huggingface.co/rhasspy/piper-voices/resolve/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/",
+  "files": {
+    "no_NO-talesyntese-medium.onnx": "f5f33d4e2a67cbef7cc5bab6d4b773a815e6a5cb02438509ea9b7493696f539f",
+    "no_NO-talesyntese-medium.onnx.json": "48a75caac2cd2515e85aa4bc3fbf6c2c5f3b663b811291ca0a71628a51b05865",
+    "MODEL_CARD": "d728ecea4943d315ee7e4cd5de00f425a40b79c691e01f72062f4c9ebaaa8bb6"
+  }
+}

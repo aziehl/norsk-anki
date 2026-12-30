@@ -1,0 +1,1209 @@
+[
+  {
+    "guid": "v`7{Qz^hC<",
+    "due": 1,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "01",
+      "Lemma": "være",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å være</td></tr><tr><th scope=\"row\">Presens</th><td>er</td></tr><tr><th scope=\"row\">Preteritum</th><td>var</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har vært</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde vært</td></tr><tr><th scope=\"row\">Futurum</th><td>skal være / vil være</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha vært</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville være</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha vært</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>vær!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>vært</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>værende</td></tr><tr><th scope=\"row\">S-passiv</th><td>—</td></tr></table></div>",
+      "Sentence": "Jeg er hjemme i dag.",
+      "English": "to be",
+      "Translation": "I am at home today.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å være</th><td>to be</td></tr><tr><th scope=\"row\">er</th><td>am / is / are</td></tr><tr><th scope=\"row\">var</th><td>was / were</td></tr><tr><th scope=\"row\">har vært</th><td>have / has been</td></tr></table></div>",
+      "Notes": "The same Norwegian verb form is used with every subject: jeg er, du er, vi er. Værende is mainly adjectival or formal. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 8761EE2C-9857-5815-98CA-78518914A60A; source frequency rank 3.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/v%C3%A6re#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/v%C3%A6re\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=v%C3%A6re&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_vaere.mp3]"
+    },
+    "audioFile": "norsk50_vaere.mp3",
+    "audioScript": "å være. er. var. har vært. hadde vært. skal være. vil være. vil ha vært. ville være. ville ha vært. vær. vært. værende. Jeg er hjemme i dag."
+  },
+  {
+    "guid": "HiMCIsnpFj",
+    "due": 2,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "02",
+      "Lemma": "ha",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å ha</td></tr><tr><th scope=\"row\">Presens</th><td>har</td></tr><tr><th scope=\"row\">Preteritum</th><td>hadde</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har hatt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde hatt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal ha / vil ha</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha hatt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville ha</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha hatt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>ha!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>hatt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>—</td></tr><tr><th scope=\"row\">S-passiv</th><td>has</td></tr></table></div>",
+      "Sentence": "Jeg har tid til en kopp kaffe.",
+      "English": "to have",
+      "Translation": "I have time for a cup of coffee.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å ha</th><td>to have</td></tr><tr><th scope=\"row\">har</th><td>have / has</td></tr><tr><th scope=\"row\">hadde</th><td>had</td></tr><tr><th scope=\"row\">har hatt</th><td>have / has had</td></tr></table></div>",
+      "Notes": "Har and hadde also form compound tenses. The present participle is omitted because it is uncommon in ordinary learner usage. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 196FCA96-FDBE-5547-AF76-1C07358E5178; source frequency rank 14.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/ha#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/ha\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=ha&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_ha.mp3]"
+    },
+    "audioFile": "norsk50_ha.mp3",
+    "audioScript": "å ha. har. hadde. har hatt. hadde hatt. skal ha. vil ha. vil ha hatt. ville ha. ville ha hatt. ha. hatt. has. Jeg har tid til en kopp kaffe."
+  },
+  {
+    "guid": "h^Fbz_I08k",
+    "due": 3,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50",
+      "modalverb"
+    ],
+    "fields": {
+      "Order": "03",
+      "Lemma": "kunne",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å kunne</td></tr><tr><th scope=\"row\">Presens</th><td>kan</td></tr><tr><th scope=\"row\">Preteritum</th><td>kunne</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har kunnet</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde kunnet</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>—</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>kunnet</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>—</td></tr><tr><th scope=\"row\">S-passiv</th><td>—</td></tr></table></div><p class=\"pattern\">kan / kunne + infinitiv · framtid: vil kunne + infinitiv</p>",
+      "Sentence": "Kunne du hjelpe meg med dette?",
+      "English": "can; could; to be able to",
+      "Translation": "Could you help me with this?",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å kunne</th><td>can; could; to be able to</td></tr><tr><th scope=\"row\">kan</th><td>can / am able to</td></tr><tr><th scope=\"row\">kunne</th><td>could / was able to</td></tr><tr><th scope=\"row\">har kunnet</th><td>have / has been able to</td></tr></table></div>",
+      "Notes": "Kan means can; kunne means could, including polite requests and hypothetical situations. A following verb has no å: kan gå. Har kunnet means have been able to. No ordinary imperative or passive. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 54563E5D-3923-5148-907F-FDD7210BEBD2; source frequency rank 23.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/kunne#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/kunne\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=kunne&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_kunne.mp3]"
+    },
+    "audioFile": "norsk50_kunne.mp3",
+    "audioScript": "å kunne. kan. kunne. har kunnet. hadde kunnet. kunnet. Kunne du hjelpe meg med dette?"
+  },
+  {
+    "guid": "Jy^NR(K8c&",
+    "due": 4,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50",
+      "modalverb"
+    ],
+    "fields": {
+      "Order": "04",
+      "Lemma": "skulle",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å skulle</td></tr><tr><th scope=\"row\">Presens</th><td>skal</td></tr><tr><th scope=\"row\">Preteritum</th><td>skulle</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har skullet</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde skullet</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>—</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>skullet</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>—</td></tr><tr><th scope=\"row\">S-passiv</th><td>—</td></tr></table></div><p class=\"pattern\">skal + infinitiv · plan i fortid: skulle + infinitiv</p>",
+      "Sentence": "Vi skal gå til stasjonen i morgen.",
+      "English": "shall; will; to be going to / be supposed to",
+      "Translation": "We are going to walk to the station tomorrow.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å skulle</th><td>shall; will; to be going to / be supposed to</td></tr><tr><th scope=\"row\">skal</th><td>shall / will / am going to</td></tr><tr><th scope=\"row\">skulle</th><td>was going to / was supposed to</td></tr><tr><th scope=\"row\">har skullet</th><td>have / has been supposed to</td></tr></table></div>",
+      "Notes": "Skal often expresses a plan or obligation, rather than English shall in every context. Skulle can mean was going to, was supposed to, or should. Skullet occurs in compound tenses but is uncommon. A following infinitive has no å. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry EF14EE43-14DD-504D-9530-F52B13824464; source frequency rank 29.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/skulle#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/skulle\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=skulle&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_skulle.mp3]"
+    },
+    "audioFile": "norsk50_skulle.mp3",
+    "audioScript": "å skulle. skal. skulle. har skullet. hadde skullet. skullet. Vi skal gå til stasjonen i morgen."
+  },
+  {
+    "guid": "o{jXdDHKHQ",
+    "due": 5,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "05",
+      "Lemma": "bli",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å bli</td></tr><tr><th scope=\"row\">Presens</th><td>blir</td></tr><tr><th scope=\"row\">Preteritum</th><td>ble</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har blitt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde blitt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal bli / vil bli</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha blitt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville bli</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha blitt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>bli!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>blitt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>blivende</td></tr><tr><th scope=\"row\">S-passiv</th><td>—</td></tr></table></div><p class=\"variants\">Preteritum: ble / blei.</p>",
+      "Sentence": "Det blir kaldt i kveld.",
+      "English": "to become; to stay",
+      "Translation": "It will get cold this evening.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å bli</th><td>to become; to stay</td></tr><tr><th scope=\"row\">blir</th><td>become / becomes</td></tr><tr><th scope=\"row\">ble</th><td>became</td></tr><tr><th scope=\"row\">har blitt</th><td>have / has become</td></tr></table></div>",
+      "Notes": "Bli can mean become or stay. It also forms the passive with a past participle. Blivende is mainly adjectival, meaning future or prospective. The present tense can refer to the future. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry CC7F924E-5C9B-5EDC-BFC4-753A54080EE3; source frequency rank 30.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/bli#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/bli\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=bli&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_bli.mp3]"
+    },
+    "audioFile": "norsk50_bli.mp3",
+    "audioScript": "å bli. blir. ble. har blitt. hadde blitt. skal bli. vil bli. vil ha blitt. ville bli. ville ha blitt. bli. blitt. blivende. Det blir kaldt i kveld."
+  },
+  {
+    "guid": "j$(DH;A;uH",
+    "due": 6,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50",
+      "modalverb"
+    ],
+    "fields": {
+      "Order": "06",
+      "Lemma": "ville",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å ville</td></tr><tr><th scope=\"row\">Presens</th><td>vil</td></tr><tr><th scope=\"row\">Preteritum</th><td>ville</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har villet</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde villet</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>—</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>villet</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>villende</td></tr><tr><th scope=\"row\">S-passiv</th><td>—</td></tr></table></div><p class=\"pattern\">vil + infinitiv · ønske eller vilkår: ville + infinitiv</p>",
+      "Sentence": "Jeg vil lære mer norsk.",
+      "English": "to want to; will / would",
+      "Translation": "I want to learn more Norwegian.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å ville</th><td>to want to; will / would</td></tr><tr><th scope=\"row\">vil</th><td>want to / wants to; will</td></tr><tr><th scope=\"row\">ville</th><td>wanted to; would</td></tr><tr><th scope=\"row\">har villet</th><td>have / has wanted to</td></tr></table></div>",
+      "Notes": "Vil can express a wish or a prediction; ville can mean wanted to or would. A following infinitive has no å. Villende is rare, mainly in fixed expressions; villet is used in compound tenses. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 57FBCBCA-BE92-5244-8F5E-3F547C521202; source frequency rank 31.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/ville#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/ville\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=ville&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_ville.mp3]"
+    },
+    "audioFile": "norsk50_ville.mp3",
+    "audioScript": "å ville. vil. ville. har villet. hadde villet. villet. villende. Jeg vil lære mer norsk."
+  },
+  {
+    "guid": "Am>}*M?_&y",
+    "due": 7,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50",
+      "modalverb"
+    ],
+    "fields": {
+      "Order": "07",
+      "Lemma": "måtte",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å måtte</td></tr><tr><th scope=\"row\">Presens</th><td>må</td></tr><tr><th scope=\"row\">Preteritum</th><td>måtte</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har måttet</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde måttet</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>—</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>måttet</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>—</td></tr><tr><th scope=\"row\">S-passiv</th><td>—</td></tr></table></div><p class=\"pattern\">må / måtte + infinitiv · framtid: vil måtte + infinitiv</p>",
+      "Sentence": "Jeg må gå hjem nå.",
+      "English": "must; to have to",
+      "Translation": "I have to go home now.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å måtte</th><td>must; to have to</td></tr><tr><th scope=\"row\">må</th><td>must / have to / has to</td></tr><tr><th scope=\"row\">måtte</th><td>had to</td></tr><tr><th scope=\"row\">har måttet</th><td>have / has had to</td></tr></table></div>",
+      "Notes": "Må means must or have to; måtte usually means had to. Må ikke normally means must not, rather than do not have to. A following infinitive has no å. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 2520FF9E-847C-5325-AE23-1B921E89ADFB; source frequency rank 43.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/m%C3%A5tte#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/m%C3%A5tte\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=m%C3%A5tte&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_matte.mp3]"
+    },
+    "audioFile": "norsk50_matte.mp3",
+    "audioScript": "å måtte. må. måtte. har måttet. hadde måttet. måttet. Jeg må gå hjem nå."
+  },
+  {
+    "guid": "MZ0t11|su5",
+    "due": 8,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "08",
+      "Lemma": "få",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å få</td></tr><tr><th scope=\"row\">Presens</th><td>får</td></tr><tr><th scope=\"row\">Preteritum</th><td>fikk</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har fått</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde fått</td></tr><tr><th scope=\"row\">Futurum</th><td>skal få / vil få</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha fått</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville få</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha fått</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>få!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>fått</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>fående</td></tr><tr><th scope=\"row\">S-passiv</th><td>fås</td></tr></table></div>",
+      "Sentence": "Jeg får lov til å kjøre bilen i dag.",
+      "English": "to get / receive; to be allowed to",
+      "Translation": "I am allowed to drive the car today.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å få</th><td>to get / receive; to be allowed to</td></tr><tr><th scope=\"row\">får</th><td>get / gets; am allowed to</td></tr><tr><th scope=\"row\">fikk</th><td>got / was allowed to</td></tr><tr><th scope=\"row\">har fått</th><td>have / has got / gotten; been allowed to</td></tr></table></div>",
+      "Notes": "Permission: få lov til å + infinitive. Får lov = am/is allowed; fikk lov = was allowed; har fått lov = have been allowed. Få also means get or receive. Fående is very rare. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry EF196580-6CFF-5A83-B0C2-072CAD39CDB2; source frequency rank 44.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/f%C3%A5#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/f%C3%A5\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=f%C3%A5&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_fa.mp3]"
+    },
+    "audioFile": "norsk50_fa.mp3",
+    "audioScript": "å få. får. fikk. har fått. hadde fått. skal få. vil få. vil ha fått. ville få. ville ha fått. få. fått. fående. fås. Jeg får lov til å kjøre bilen i dag."
+  },
+  {
+    "guid": "Qq.?e?!*>(",
+    "due": 9,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "09",
+      "Lemma": "gjøre",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å gjøre</td></tr><tr><th scope=\"row\">Presens</th><td>gjør</td></tr><tr><th scope=\"row\">Preteritum</th><td>gjorde</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har gjort</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde gjort</td></tr><tr><th scope=\"row\">Futurum</th><td>skal gjøre / vil gjøre</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha gjort</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville gjøre</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha gjort</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>gjør!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>gjort</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>gjørende</td></tr><tr><th scope=\"row\">S-passiv</th><td>gjøres</td></tr></table></div>",
+      "Sentence": "Jeg gjør leksene etter middag.",
+      "English": "to do; to make",
+      "Translation": "I do my homework after dinner.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å gjøre</th><td>to do; to make</td></tr><tr><th scope=\"row\">gjør</th><td>do / does</td></tr><tr><th scope=\"row\">gjorde</th><td>did</td></tr><tr><th scope=\"row\">har gjort</th><td>have / has done</td></tr></table></div>",
+      "Notes": "The imperative and present tense are both gjør. Gjørende is uncommon as a free-standing adjective. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry CAAD7CD9-DA60-42D7-BD3D-89F0269F7CDD; source frequency rank 49.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/gj%C3%B8re#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/gj%C3%B8re\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=gj%C3%B8re&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_gjore.mp3]"
+    },
+    "audioFile": "norsk50_gjore.mp3",
+    "audioScript": "å gjøre. gjør. gjorde. har gjort. hadde gjort. skal gjøre. vil gjøre. vil ha gjort. ville gjøre. ville ha gjort. gjør. gjort. gjørende. gjøres. Jeg gjør leksene etter middag."
+  },
+  {
+    "guid": "QJ%aafEJ4.",
+    "due": 10,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "10",
+      "Lemma": "se",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å se</td></tr><tr><th scope=\"row\">Presens</th><td>ser</td></tr><tr><th scope=\"row\">Preteritum</th><td>så</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har sett</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde sett</td></tr><tr><th scope=\"row\">Futurum</th><td>skal se / vil se</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha sett</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville se</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha sett</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>se!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>sett</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>seende</td></tr><tr><th scope=\"row\">S-passiv</th><td>ses / sees</td></tr></table></div>",
+      "Sentence": "Jeg ser en båt på fjorden.",
+      "English": "to see; to watch",
+      "Translation": "I see a boat on the fjord.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å se</th><td>to see; to watch</td></tr><tr><th scope=\"row\">ser</th><td>see / sees</td></tr><tr><th scope=\"row\">så</th><td>saw</td></tr><tr><th scope=\"row\">har sett</th><td>have / has seen</td></tr></table></div>",
+      "Notes": "Se can mean see or watch, depending on context. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 045C487A-A713-5124-B6EA-9BB264597AFE; source frequency rank 57.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/se#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/se\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=se&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_se.mp3]"
+    },
+    "audioFile": "norsk50_se.mp3",
+    "audioScript": "å se. ser. så. har sett. hadde sett. skal se. vil se. vil ha sett. ville se. ville ha sett. se. sett. seende. ses. sees. Jeg ser en båt på fjorden."
+  },
+  {
+    "guid": "y}Qy-V?`^:",
+    "due": 11,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "11",
+      "Lemma": "komme",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å komme</td></tr><tr><th scope=\"row\">Presens</th><td>kommer</td></tr><tr><th scope=\"row\">Preteritum</th><td>kom</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har kommet</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde kommet</td></tr><tr><th scope=\"row\">Futurum</th><td>skal komme / vil komme</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha kommet</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville komme</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha kommet</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>kom!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>kommet</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>kommende</td></tr><tr><th scope=\"row\">S-passiv</th><td>—</td></tr></table></div>",
+      "Sentence": "Hun kommer på besøk i morgen.",
+      "English": "to come",
+      "Translation": "She is coming to visit tomorrow.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å komme</th><td>to come</td></tr><tr><th scope=\"row\">kommer</th><td>come / comes</td></tr><tr><th scope=\"row\">kom</th><td>came</td></tr><tr><th scope=\"row\">har kommet</th><td>have / has come</td></tr></table></div>",
+      "Notes": "Har kommet is the general perfect form. Er kommet is also possible when the resulting state is emphasized. Kommende often means coming or next. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 13DC1AAC-9316-5628-A5CB-0823536CACDE; source frequency rank 59.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/komme#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/komme\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=komme&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_komme.mp3]"
+    },
+    "audioFile": "norsk50_komme.mp3",
+    "audioScript": "å komme. kommer. kom. har kommet. hadde kommet. skal komme. vil komme. vil ha kommet. ville komme. ville ha kommet. kom. kommet. kommende. Hun kommer på besøk i morgen."
+  },
+  {
+    "guid": "CB(FS]iRFn",
+    "due": 12,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "12",
+      "Lemma": "ta",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å ta</td></tr><tr><th scope=\"row\">Presens</th><td>tar</td></tr><tr><th scope=\"row\">Preteritum</th><td>tok</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har tatt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde tatt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal ta / vil ta</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha tatt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville ta</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha tatt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>ta!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>tatt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>—</td></tr><tr><th scope=\"row\">S-passiv</th><td>tas</td></tr></table></div>",
+      "Sentence": "Jeg tar bussen til jobb.",
+      "English": "to take",
+      "Translation": "I take the bus to work.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å ta</th><td>to take</td></tr><tr><th scope=\"row\">tar</th><td>take / takes</td></tr><tr><th scope=\"row\">tok</th><td>took</td></tr><tr><th scope=\"row\">har tatt</th><td>have / has taken</td></tr></table></div>",
+      "Notes": "The infinitive and imperative are both ta. No common present participle is taught here. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 9BA46F8C-24BD-5AE8-87D0-464A9F16AAA0; source frequency rank 62.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/ta#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/ta\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=ta&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_ta.mp3]"
+    },
+    "audioFile": "norsk50_ta.mp3",
+    "audioScript": "å ta. tar. tok. har tatt. hadde tatt. skal ta. vil ta. vil ha tatt. ville ta. ville ha tatt. ta. tatt. tas. Jeg tar bussen til jobb."
+  },
+  {
+    "guid": "h6rup<eyqc",
+    "due": 13,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "13",
+      "Lemma": "gå",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å gå</td></tr><tr><th scope=\"row\">Presens</th><td>går</td></tr><tr><th scope=\"row\">Preteritum</th><td>gikk</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har gått</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde gått</td></tr><tr><th scope=\"row\">Futurum</th><td>skal gå / vil gå</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha gått</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville gå</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha gått</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>gå!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>gått</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>gående</td></tr><tr><th scope=\"row\">S-passiv</th><td>gås</td></tr></table></div>",
+      "Sentence": "Jeg går til butikken hver dag.",
+      "English": "to walk; to go",
+      "Translation": "I walk to the shop every day.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å gå</th><td>to walk; to go</td></tr><tr><th scope=\"row\">går</th><td>walk / walks; go / goes</td></tr><tr><th scope=\"row\">gikk</th><td>walked / went</td></tr><tr><th scope=\"row\">har gått</th><td>have / has walked / gone</td></tr></table></div>",
+      "Notes": "Gå covers both walk and go. For travelling by vehicle, use a verb such as kjøre, ta or reise as appropriate. Gås is used in constructions such as a route being walked; it is not the ordinary active present. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 18C3547F-E9EE-4623-9D16-0BCED0FB32A0; source frequency rank 68.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/g%C3%A5#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/g%C3%A5\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=g%C3%A5&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_ga.mp3]"
+    },
+    "audioFile": "norsk50_ga.mp3",
+    "audioScript": "å gå. går. gikk. har gått. hadde gått. skal gå. vil gå. vil ha gått. ville gå. ville ha gått. gå. gått. gående. gås. Jeg går til butikken hver dag."
+  },
+  {
+    "guid": "rR4rF9Om^[",
+    "due": 14,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "14",
+      "Lemma": "tro",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å tro</td></tr><tr><th scope=\"row\">Presens</th><td>tror</td></tr><tr><th scope=\"row\">Preteritum</th><td>trodde</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har trodd</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde trodd</td></tr><tr><th scope=\"row\">Futurum</th><td>skal tro / vil tro</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha trodd</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville tro</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha trodd</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>tro!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>trodd</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>troende</td></tr><tr><th scope=\"row\">S-passiv</th><td>tros</td></tr></table></div>",
+      "Sentence": "Jeg tror at bussen kommer snart.",
+      "English": "to believe; to think",
+      "Translation": "I think the bus is coming soon.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å tro</th><td>to believe; to think</td></tr><tr><th scope=\"row\">tror</th><td>believe / believes</td></tr><tr><th scope=\"row\">trodde</th><td>believed</td></tr><tr><th scope=\"row\">har trodd</th><td>have / has believed</td></tr></table></div>",
+      "Notes": "Tro expresses a belief or an assumption. Troende can also mean a religious believer. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 9995BCAF-4BCB-5383-A582-8E7C71E2ABF0; source frequency rank 75.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/tro#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/tro\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=tro&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_tro.mp3]"
+    },
+    "audioFile": "norsk50_tro.mp3",
+    "audioScript": "å tro. tror. trodde. har trodd. hadde trodd. skal tro. vil tro. vil ha trodd. ville tro. ville ha trodd. tro. trodd. troende. tros. Jeg tror at bussen kommer snart."
+  },
+  {
+    "guid": "ujoK={-4e=",
+    "due": 15,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "15",
+      "Lemma": "si",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å si</td></tr><tr><th scope=\"row\">Presens</th><td>sier</td></tr><tr><th scope=\"row\">Preteritum</th><td>sa</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har sagt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde sagt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal si / vil si</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha sagt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville si</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha sagt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>si!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>sagt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>siende</td></tr><tr><th scope=\"row\">S-passiv</th><td>sies</td></tr></table></div>",
+      "Sentence": "Hun sier at hun har tid.",
+      "English": "to say; to tell",
+      "Translation": "She says that she has time.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å si</th><td>to say; to tell</td></tr><tr><th scope=\"row\">sier</th><td>say / says</td></tr><tr><th scope=\"row\">sa</th><td>said</td></tr><tr><th scope=\"row\">har sagt</th><td>have / has said</td></tr></table></div>",
+      "Notes": "Use si for say. Si fra means let someone know. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry E4C0D2A3-8197-54B9-9C47-90D8F92F342E; source frequency rank 78.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/si#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/si\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=si&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_si.mp3]"
+    },
+    "audioFile": "norsk50_si.mp3",
+    "audioScript": "å si. sier. sa. har sagt. hadde sagt. skal si. vil si. vil ha sagt. ville si. ville ha sagt. si. sagt. siende. sies. Hun sier at hun har tid."
+  },
+  {
+    "guid": "=UnPlG{7Y",
+    "due": 16,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "16",
+      "Lemma": "vite",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å vite</td></tr><tr><th scope=\"row\">Presens</th><td>vet</td></tr><tr><th scope=\"row\">Preteritum</th><td>visste</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har visst</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde visst</td></tr><tr><th scope=\"row\">Futurum</th><td>skal vite / vil vite</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha visst</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville vite</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha visst</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>vit!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>visst</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>vitende</td></tr><tr><th scope=\"row\">S-passiv</th><td>vites</td></tr></table></div><p class=\"variants\">Presens: vet / veit.</p>",
+      "Sentence": "Jeg vet hvor stasjonen er.",
+      "English": "to know a fact",
+      "Translation": "I know where the station is.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å vite</th><td>to know a fact</td></tr><tr><th scope=\"row\">vet</th><td>know / knows</td></tr><tr><th scope=\"row\">visste</th><td>knew</td></tr><tr><th scope=\"row\">har visst</th><td>have / has known</td></tr></table></div>",
+      "Notes": "Vite means know a fact; kjenne means be familiar with a person or place. The imperative vit is uncommon. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry E85CDBCA-3C65-5DE3-851D-7EF11DB2B441; source frequency rank 90.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/vite#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/vite\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=vite&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_vite.mp3]"
+    },
+    "audioFile": "norsk50_vite.mp3",
+    "audioScript": "å vite. vet. visste. har visst. hadde visst. skal vite. vil vite. vil ha visst. ville vite. ville ha visst. vit. visst. vitende. vites. Jeg vet hvor stasjonen er."
+  },
+  {
+    "guid": "MQ6eQkXShb",
+    "due": 17,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "17",
+      "Lemma": "trenge",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å trenge</td></tr><tr><th scope=\"row\">Presens</th><td>trenger</td></tr><tr><th scope=\"row\">Preteritum</th><td>trengte</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har trengt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde trengt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal trenge / vil trenge</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha trengt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville trenge</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha trengt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>treng!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>trengt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>trengende</td></tr><tr><th scope=\"row\">S-passiv</th><td>trenges</td></tr></table></div>",
+      "Sentence": "Vi trenger mer tid.",
+      "English": "to need",
+      "Translation": "We need more time.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å trenge</th><td>to need</td></tr><tr><th scope=\"row\">trenger</th><td>need / needs</td></tr><tr><th scope=\"row\">trengte</th><td>needed</td></tr><tr><th scope=\"row\">har trengt</th><td>have / has needed</td></tr></table></div>",
+      "Notes": "Trenge means need here. Trengende is usually an adjective meaning needy. The imperative is unusual in this sense. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 9F720D8E-3AF8-5D9F-BB04-288618FD65D9; source frequency rank 99.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/trenge#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/trenge\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=trenge&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_trenge.mp3]"
+    },
+    "audioFile": "norsk50_trenge.mp3",
+    "audioScript": "å trenge. trenger. trengte. har trengt. hadde trengt. skal trenge. vil trenge. vil ha trengt. ville trenge. ville ha trengt. treng. trengt. trengende. trenges. Vi trenger mer tid."
+  },
+  {
+    "guid": "FnvoHbc9`%",
+    "due": 18,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "18",
+      "Lemma": "gi",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å gi</td></tr><tr><th scope=\"row\">Presens</th><td>gir</td></tr><tr><th scope=\"row\">Preteritum</th><td>ga</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har gitt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde gitt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal gi / vil gi</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha gitt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville gi</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha gitt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>gi!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>gitt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>givende</td></tr><tr><th scope=\"row\">S-passiv</th><td>gis</td></tr></table></div><p class=\"variants\">Preteritum: ga / gav.</p>",
+      "Sentence": "Jeg gir deg svaret i morgen.",
+      "English": "to give",
+      "Translation": "I will give you the answer tomorrow.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å gi</th><td>to give</td></tr><tr><th scope=\"row\">gir</th><td>give / gives</td></tr><tr><th scope=\"row\">ga</th><td>gave</td></tr><tr><th scope=\"row\">har gitt</th><td>have / has given</td></tr></table></div>",
+      "Notes": "Givende often means rewarding. The present tense can describe a planned future action. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 30FE21BE-7998-567D-98A7-4C24E561DC68; source frequency rank 101.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/gi#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/gi\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=gi&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_gi.mp3]"
+    },
+    "audioFile": "norsk50_gi.mp3",
+    "audioScript": "å gi. gir. ga. har gitt. hadde gitt. skal gi. vil gi. vil ha gitt. ville gi. ville ha gitt. gi. gitt. givende. gis. Jeg gir deg svaret i morgen."
+  },
+  {
+    "guid": "B;Sb%cWP//",
+    "due": 19,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "19",
+      "Lemma": "mene",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å mene</td></tr><tr><th scope=\"row\">Presens</th><td>mener</td></tr><tr><th scope=\"row\">Preteritum</th><td>mente</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har ment</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde ment</td></tr><tr><th scope=\"row\">Futurum</th><td>skal mene / vil mene</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha ment</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville mene</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha ment</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>men!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>ment</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>menende</td></tr><tr><th scope=\"row\">S-passiv</th><td>menes</td></tr></table></div>",
+      "Sentence": "Hva mener du med det?",
+      "English": "to mean; to be of the opinion",
+      "Translation": "What do you mean by that?",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å mene</th><td>to mean; to be of the opinion</td></tr><tr><th scope=\"row\">mener</th><td>mean / means</td></tr><tr><th scope=\"row\">mente</th><td>meant</td></tr><tr><th scope=\"row\">har ment</th><td>have / has meant</td></tr></table></div>",
+      "Notes": "Mene can express an opinion or what a person intends to say. Compare bety for the meaning of a word. The imperative and present participle are uncommon. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry DD4776F2-EB3D-5B3C-AAA6-8FAF968619E5; source frequency rank 107.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/mene#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/mene\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=mene&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_mene.mp3]"
+    },
+    "audioFile": "norsk50_mene.mp3",
+    "audioScript": "å mene. mener. mente. har ment. hadde ment. skal mene. vil mene. vil ha ment. ville mene. ville ha ment. men. ment. menende. menes. Hva mener du med det?"
+  },
+  {
+    "guid": "r}$@t%|?MX",
+    "due": 20,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50",
+      "modalverb"
+    ],
+    "fields": {
+      "Order": "20",
+      "Lemma": "burde",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å burde</td></tr><tr><th scope=\"row\">Presens</th><td>bør</td></tr><tr><th scope=\"row\">Preteritum</th><td>burde</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har burdet</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde burdet</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>—</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>burdet</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>—</td></tr><tr><th scope=\"row\">S-passiv</th><td>—</td></tr></table></div><p class=\"pattern\">bør / burde + infinitiv · råd om fortid: burde ha + perfektum partisipp</p>",
+      "Sentence": "Du burde ta en pause nå.",
+      "English": "should; ought to",
+      "Translation": "You should take a break now.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å burde</th><td>should; ought to</td></tr><tr><th scope=\"row\">bør</th><td>should / ought to</td></tr><tr><th scope=\"row\">burde</th><td>should / ought to (context-dependent)</td></tr><tr><th scope=\"row\">har burdet</th><td>rare Norwegian form; no direct English equivalent</td></tr></table></div>",
+      "Notes": "Both bør and burde can give advice about now; burde often sounds softer. Burde is also the grammatical past form. Burdet is uncommon. For should have done, normally use burde ha gjort, rather than har burdet gjøre. No ordinary imperative or passive. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry B0623446-7B51-5C50-9E6A-70DD4E89A172; source frequency rank 110.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/burde#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/burde\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=burde&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_burde.mp3]"
+    },
+    "audioFile": "norsk50_burde.mp3",
+    "audioScript": "å burde. bør. burde. har burdet. hadde burdet. burdet. Du burde ta en pause nå."
+  },
+  {
+    "guid": "iy|bTlQsv/",
+    "due": 21,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "21",
+      "Lemma": "finnes",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å finnes</td></tr><tr><th scope=\"row\">Presens</th><td>finnes</td></tr><tr><th scope=\"row\">Preteritum</th><td>fantes</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har funnes</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde funnes</td></tr><tr><th scope=\"row\">Futurum</th><td>skal finnes / vil finnes</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha funnes</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville finnes</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha funnes</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>—</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>funnes</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>—</td></tr><tr><th scope=\"row\">S-passiv</th><td>—</td></tr></table></div><p class=\"variants\">Presens: finnes / fins.</p>",
+      "Sentence": "Det finnes en kafé ved stasjonen.",
+      "English": "to exist; to be found",
+      "Translation": "There is a café by the station.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å finnes</th><td>to exist; to be found</td></tr><tr><th scope=\"row\">finnes</th><td>exist / exists; there is / are</td></tr><tr><th scope=\"row\">fantes</th><td>existed; there was / were</td></tr><tr><th scope=\"row\">har funnes</th><td>have / has existed</td></tr></table></div>",
+      "Notes": "Finnes has active meaning despite its -s ending. Do not confuse it with finne (find). It has no separate ordinary passive or imperative. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry BB387CC2-5D30-5668-8D1D-FC1E86485444; source frequency rank 116.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/finnes#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/finnes\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=finnes&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_finnes.mp3]"
+    },
+    "audioFile": "norsk50_finnes.mp3",
+    "audioScript": "å finnes. finnes. fantes. har funnes. hadde funnes. skal finnes. vil finnes. vil ha funnes. ville finnes. ville ha funnes. funnes. Det finnes en kafé ved stasjonen."
+  },
+  {
+    "guid": "I]r9a-D)j?",
+    "due": 22,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "22",
+      "Lemma": "finne",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å finne</td></tr><tr><th scope=\"row\">Presens</th><td>finner</td></tr><tr><th scope=\"row\">Preteritum</th><td>fant</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har funnet</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde funnet</td></tr><tr><th scope=\"row\">Futurum</th><td>skal finne / vil finne</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha funnet</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville finne</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha funnet</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>finn!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>funnet</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>finnende</td></tr><tr><th scope=\"row\">S-passiv</th><td>finnes</td></tr></table></div>",
+      "Sentence": "Jeg finner nøklene i veska.",
+      "English": "to find",
+      "Translation": "I find the keys in the bag.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å finne</th><td>to find</td></tr><tr><th scope=\"row\">finner</th><td>find / finds</td></tr><tr><th scope=\"row\">fant</th><td>found</td></tr><tr><th scope=\"row\">har funnet</th><td>have / has found</td></tr></table></div>",
+      "Notes": "The passive finnes has the same spelling as the separate verb finnes, meaning exist. Finnende is uncommon in everyday speech. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 06E8C0E3-7D6B-5915-A4B1-6B1A8D180992; source frequency rank 118.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/finne#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/finne\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=finne&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_finne.mp3]"
+    },
+    "audioFile": "norsk50_finne.mp3",
+    "audioScript": "å finne. finner. fant. har funnet. hadde funnet. skal finne. vil finne. vil ha funnet. ville finne. ville ha funnet. finn. funnet. finnende. finnes. Jeg finner nøklene i veska."
+  },
+  {
+    "guid": "GMGgkk4V}u",
+    "due": 23,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "23",
+      "Lemma": "la",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å la</td></tr><tr><th scope=\"row\">Presens</th><td>lar</td></tr><tr><th scope=\"row\">Preteritum</th><td>lot</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har latt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde latt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal la / vil la</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha latt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville la</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha latt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>la!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>latt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>—</td></tr><tr><th scope=\"row\">S-passiv</th><td>—</td></tr></table></div>",
+      "Sentence": "Hun lar meg låne sykkelen.",
+      "English": "to let; to allow",
+      "Translation": "She lets me borrow the bicycle.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å la</th><td>to let; to allow</td></tr><tr><th scope=\"row\">lar</th><td>let / lets</td></tr><tr><th scope=\"row\">lot</th><td>let</td></tr><tr><th scope=\"row\">har latt</th><td>have / has let</td></tr></table></div>",
+      "Notes": "La + object + infinitive: lar meg låne, without å. This card is la meaning let, not the homonym meaning load. No ordinary separate passive or present participle is taught for this sense. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 5558BA0F-C6C2-5330-879B-A6FA5601639F; source frequency rank 121.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/la#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/la\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=la&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_la.mp3]"
+    },
+    "audioFile": "norsk50_la.mp3",
+    "audioScript": "å la. lar. lot. har latt. hadde latt. skal la. vil la. vil ha latt. ville la. ville ha latt. la. latt. Hun lar meg låne sykkelen."
+  },
+  {
+    "guid": "gF,N7#U~np",
+    "due": 24,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "24",
+      "Lemma": "stå",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å stå</td></tr><tr><th scope=\"row\">Presens</th><td>står</td></tr><tr><th scope=\"row\">Preteritum</th><td>sto</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har stått</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde stått</td></tr><tr><th scope=\"row\">Futurum</th><td>skal stå / vil stå</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha stått</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville stå</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha stått</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>stå!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>stått</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>stående</td></tr><tr><th scope=\"row\">S-passiv</th><td>stås</td></tr></table></div><p class=\"variants\">Preteritum: sto / stod.</p>",
+      "Sentence": "Jeg står ved inngangen.",
+      "English": "to stand",
+      "Translation": "I am standing by the entrance.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å stå</th><td>to stand</td></tr><tr><th scope=\"row\">står</th><td>stand / stands</td></tr><tr><th scope=\"row\">sto</th><td>stood</td></tr><tr><th scope=\"row\">har stått</th><td>have / has stood</td></tr></table></div>",
+      "Notes": "Norwegian normally uses the simple present where English uses am standing. Stås is restricted to particular constructions. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry BC778BF7-45B2-5D95-B284-750C5535BAD8; source frequency rank 125.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/st%C3%A5#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/st%C3%A5\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=st%C3%A5&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_sta.mp3]"
+    },
+    "audioFile": "norsk50_sta.mp3",
+    "audioScript": "å stå. står. sto. har stått. hadde stått. skal stå. vil stå. vil ha stått. ville stå. ville ha stått. stå. stått. stående. stås. Jeg står ved inngangen."
+  },
+  {
+    "guid": "lBc_0bsRB(",
+    "due": 25,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "25",
+      "Lemma": "ønske",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å ønske</td></tr><tr><th scope=\"row\">Presens</th><td>ønsker</td></tr><tr><th scope=\"row\">Preteritum</th><td>ønsket</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har ønsket</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde ønsket</td></tr><tr><th scope=\"row\">Futurum</th><td>skal ønske / vil ønske</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha ønsket</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville ønske</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha ønsket</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>ønsk!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>ønsket</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>ønskende</td></tr><tr><th scope=\"row\">S-passiv</th><td>ønskes</td></tr></table></div><p class=\"variants\">Preteritum og perfektum partisipp: ønsket / ønska.</p>",
+      "Sentence": "Jeg ønsker deg en god tur.",
+      "English": "to wish; to want",
+      "Translation": "I wish you a good trip.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å ønske</th><td>to wish; to want</td></tr><tr><th scope=\"row\">ønsker</th><td>wish / wishes</td></tr><tr><th scope=\"row\">ønsket</th><td>wished</td></tr><tr><th scope=\"row\">har ønsket</th><td>have / has wished</td></tr></table></div>",
+      "Notes": "Ønsker du ...? can be a polite way to ask what someone wants. Ønskende is uncommon. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 5FEFD884-9A10-5420-B010-B9F604F70A5D; source frequency rank 126.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/%C3%B8nske#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/%C3%B8nske\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=%C3%B8nske&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_onske.mp3]"
+    },
+    "audioFile": "norsk50_onske.mp3",
+    "audioScript": "å ønske. ønsker. ønsket. har ønsket. hadde ønsket. skal ønske. vil ønske. vil ha ønsket. ville ønske. ville ha ønsket. ønsk. ønsket. ønskende. ønskes. Jeg ønsker deg en god tur."
+  },
+  {
+    "guid": "P_KX8nRm_R",
+    "due": 26,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "26",
+      "Lemma": "bruke",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å bruke</td></tr><tr><th scope=\"row\">Presens</th><td>bruker</td></tr><tr><th scope=\"row\">Preteritum</th><td>brukte</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har brukt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde brukt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal bruke / vil bruke</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha brukt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville bruke</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha brukt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>bruk!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>brukt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>brukende</td></tr><tr><th scope=\"row\">S-passiv</th><td>brukes</td></tr></table></div>",
+      "Sentence": "Jeg bruker denne boka hver dag.",
+      "English": "to use; to spend (time or money)",
+      "Translation": "I use this book every day.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å bruke</th><td>to use; to spend (time or money)</td></tr><tr><th scope=\"row\">bruker</th><td>use / uses</td></tr><tr><th scope=\"row\">brukte</th><td>used</td></tr><tr><th scope=\"row\">har brukt</th><td>have / has used</td></tr></table></div>",
+      "Notes": "Bruke tid på means spend time on. Brukende is uncommon as a free-standing adjective. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry CD150A67-EFF1-5B49-A797-8A036B03FE69; source frequency rank 127.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/bruke#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/bruke\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=bruke&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_bruke.mp3]"
+    },
+    "audioFile": "norsk50_bruke.mp3",
+    "audioScript": "å bruke. bruker. brukte. har brukt. hadde brukt. skal bruke. vil bruke. vil ha brukt. ville bruke. ville ha brukt. bruk. brukt. brukende. brukes. Jeg bruker denne boka hver dag."
+  },
+  {
+    "guid": "nzE_(,v#:W",
+    "due": 27,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "27",
+      "Lemma": "skje",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å skje</td></tr><tr><th scope=\"row\">Presens</th><td>skjer</td></tr><tr><th scope=\"row\">Preteritum</th><td>skjedde</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har skjedd</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde skjedd</td></tr><tr><th scope=\"row\">Futurum</th><td>skal skje / vil skje</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha skjedd</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville skje</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha skjedd</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>skje!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>skjedd</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>—</td></tr><tr><th scope=\"row\">S-passiv</th><td>—</td></tr></table></div>",
+      "Sentence": "Hva skjer etter møtet?",
+      "English": "to happen",
+      "Translation": "What happens after the meeting?",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å skje</th><td>to happen</td></tr><tr><th scope=\"row\">skjer</th><td>happen / happens</td></tr><tr><th scope=\"row\">skjedde</th><td>happened</td></tr><tr><th scope=\"row\">har skjedd</th><td>have / has happened</td></tr></table></div>",
+      "Notes": "The imperative is mainly used in wishes or fixed expressions. Skje is intransitive, with no ordinary passive. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 36743B5C-E167-4C5E-88AF-7BAF5136B707; source frequency rank 134.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/skje#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/skje\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=skje&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_skje.mp3]"
+    },
+    "audioFile": "norsk50_skje.mp3",
+    "audioScript": "å skje. skjer. skjedde. har skjedd. hadde skjedd. skal skje. vil skje. vil ha skjedd. ville skje. ville ha skjedd. skje. skjedd. Hva skjer etter møtet?"
+  },
+  {
+    "guid": "E&#2aniRPM",
+    "due": 28,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "28",
+      "Lemma": "vise",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å vise</td></tr><tr><th scope=\"row\">Presens</th><td>viser</td></tr><tr><th scope=\"row\">Preteritum</th><td>viste</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har vist</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde vist</td></tr><tr><th scope=\"row\">Futurum</th><td>skal vise / vil vise</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha vist</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville vise</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha vist</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>vis!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>vist</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>visende</td></tr><tr><th scope=\"row\">S-passiv</th><td>vises</td></tr></table></div>",
+      "Sentence": "Kan du vise meg veien?",
+      "English": "to show",
+      "Translation": "Can you show me the way?",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å vise</th><td>to show</td></tr><tr><th scope=\"row\">viser</th><td>show / shows</td></tr><tr><th scope=\"row\">viste</th><td>showed</td></tr><tr><th scope=\"row\">har vist</th><td>have / has shown</td></tr></table></div>",
+      "Notes": "Vise seg can mean appear or turn out. Visende is uncommon on its own. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry E66F8202-4946-54DA-B4AB-2C56D0A03B0A; source frequency rank 156.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/vise#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/vise\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=vise&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_vise.mp3]"
+    },
+    "audioFile": "norsk50_vise.mp3",
+    "audioScript": "å vise. viser. viste. har vist. hadde vist. skal vise. vil vise. vil ha vist. ville vise. ville ha vist. vis. vist. visende. vises. Kan du vise meg veien?"
+  },
+  {
+    "guid": "e$~O>C<^$0",
+    "due": 29,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "29",
+      "Lemma": "holde",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å holde</td></tr><tr><th scope=\"row\">Presens</th><td>holder</td></tr><tr><th scope=\"row\">Preteritum</th><td>holdt</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har holdt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde holdt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal holde / vil holde</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha holdt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville holde</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha holdt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>hold!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>holdt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>holdende</td></tr><tr><th scope=\"row\">S-passiv</th><td>holdes</td></tr></table></div>",
+      "Sentence": "Jeg holder døra åpen for deg.",
+      "English": "to hold; to keep",
+      "Translation": "I hold the door open for you.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å holde</th><td>to hold; to keep</td></tr><tr><th scope=\"row\">holder</th><td>hold / holds</td></tr><tr><th scope=\"row\">holdt</th><td>held</td></tr><tr><th scope=\"row\">har holdt</th><td>have / has held</td></tr></table></div>",
+      "Notes": "The past tense and past participle are both holdt. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry CF92C90E-BCBC-5EA6-9C44-2CDA3AF18B03; source frequency rank 157.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/holde#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/holde\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=holde&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_holde.mp3]"
+    },
+    "audioFile": "norsk50_holde.mp3",
+    "audioScript": "å holde. holder. holdt. har holdt. hadde holdt. skal holde. vil holde. vil ha holdt. ville holde. ville ha holdt. hold. holdt. holdende. holdes. Jeg holder døra åpen for deg."
+  },
+  {
+    "guid": "SgxHN:fj/",
+    "due": 30,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "30",
+      "Lemma": "kjøpe",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å kjøpe</td></tr><tr><th scope=\"row\">Presens</th><td>kjøper</td></tr><tr><th scope=\"row\">Preteritum</th><td>kjøpte</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har kjøpt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde kjøpt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal kjøpe / vil kjøpe</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha kjøpt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville kjøpe</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha kjøpt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>kjøp!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>kjøpt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>kjøpende</td></tr><tr><th scope=\"row\">S-passiv</th><td>kjøpes</td></tr></table></div>",
+      "Sentence": "Vi kjøper brød på vei hjem.",
+      "English": "to buy",
+      "Translation": "We buy bread on the way home.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å kjøpe</th><td>to buy</td></tr><tr><th scope=\"row\">kjøper</th><td>buy / buys</td></tr><tr><th scope=\"row\">kjøpte</th><td>bought</td></tr><tr><th scope=\"row\">har kjøpt</th><td>have / has bought</td></tr></table></div>",
+      "Notes": "The past tense is kjøpte; the past participle after har is kjøpt. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 23569E77-B625-531E-83F0-4852B24E8858; source frequency rank 159.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/kj%C3%B8pe#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/kj%C3%B8pe\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=kj%C3%B8pe&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_kjope.mp3]"
+    },
+    "audioFile": "norsk50_kjope.mp3",
+    "audioScript": "å kjøpe. kjøper. kjøpte. har kjøpt. hadde kjøpt. skal kjøpe. vil kjøpe. vil ha kjøpt. ville kjøpe. ville ha kjøpt. kjøp. kjøpt. kjøpende. kjøpes. Vi kjøper brød på vei hjem."
+  },
+  {
+    "guid": "M3|kg.u)Lo",
+    "due": 31,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "31",
+      "Lemma": "ligge",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å ligge</td></tr><tr><th scope=\"row\">Presens</th><td>ligger</td></tr><tr><th scope=\"row\">Preteritum</th><td>lå</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har ligget</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde ligget</td></tr><tr><th scope=\"row\">Futurum</th><td>skal ligge / vil ligge</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha ligget</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville ligge</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha ligget</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>ligg!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>ligget</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>liggende</td></tr><tr><th scope=\"row\">S-passiv</th><td>ligges</td></tr></table></div>",
+      "Sentence": "Boka ligger på bordet.",
+      "English": "to lie; to be lying / located",
+      "Translation": "The book is lying on the table.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å ligge</th><td>to lie; to be lying / located</td></tr><tr><th scope=\"row\">ligger</th><td>lie / lies</td></tr><tr><th scope=\"row\">lå</th><td>lay</td></tr><tr><th scope=\"row\">har ligget</th><td>have / has lain</td></tr></table></div>",
+      "Notes": "Ligge describes position; legge describes putting something into position. English lie / lay / lain here is the position verb, not tell a lie. Ligges is uncommon. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry A9342B41-4E17-50AB-A752-7E0148BA6E92; source frequency rank 161.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/ligge#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/ligge\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=ligge&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_ligge.mp3]"
+    },
+    "audioFile": "norsk50_ligge.mp3",
+    "audioScript": "å ligge. ligger. lå. har ligget. hadde ligget. skal ligge. vil ligge. vil ha ligget. ville ligge. ville ha ligget. ligg. ligget. liggende. ligges. Boka ligger på bordet."
+  },
+  {
+    "guid": "m9QTSMtIw}",
+    "due": 32,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "32",
+      "Lemma": "lage",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å lage</td></tr><tr><th scope=\"row\">Presens</th><td>lager</td></tr><tr><th scope=\"row\">Preteritum</th><td>laget</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har laget</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde laget</td></tr><tr><th scope=\"row\">Futurum</th><td>skal lage / vil lage</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha laget</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville lage</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha laget</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>lag!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>laget</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>lagende</td></tr><tr><th scope=\"row\">S-passiv</th><td>lages</td></tr></table></div><p class=\"variants\">Preteritum: laget / laga / lagde. Perfektum partisipp: laget / laga / lagd.</p>",
+      "Sentence": "Jeg lager middag til oss.",
+      "English": "to make; to prepare",
+      "Translation": "I am making dinner for us.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å lage</th><td>to make; to prepare</td></tr><tr><th scope=\"row\">lager</th><td>make / makes</td></tr><tr><th scope=\"row\">laget</th><td>made</td></tr><tr><th scope=\"row\">har laget</th><td>have / has made</td></tr></table></div>",
+      "Notes": "Lage is useful for making food or creating something. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry F3C7979A-50FF-5C9B-B802-4203C7293665; source frequency rank 163.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/lage#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/lage\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=lage&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_lage.mp3]"
+    },
+    "audioFile": "norsk50_lage.mp3",
+    "audioScript": "å lage. lager. laget. har laget. hadde laget. skal lage. vil lage. vil ha laget. ville lage. ville ha laget. lag. laget. lagende. lages. Jeg lager middag til oss."
+  },
+  {
+    "guid": "P7GKc!]HO>",
+    "due": 33,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "33",
+      "Lemma": "bety",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å bety</td></tr><tr><th scope=\"row\">Presens</th><td>betyr</td></tr><tr><th scope=\"row\">Preteritum</th><td>betydde</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har betydd</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde betydd</td></tr><tr><th scope=\"row\">Futurum</th><td>skal bety / vil bety</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha betydd</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville bety</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha betydd</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>bety!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>betydd</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>betydende</td></tr><tr><th scope=\"row\">S-passiv</th><td>betys</td></tr></table></div><p class=\"variants\">Preteritum: betydde / betød.</p>",
+      "Sentence": "Hva betyr dette ordet?",
+      "English": "to mean; to signify",
+      "Translation": "What does this word mean?",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å bety</th><td>to mean; to signify</td></tr><tr><th scope=\"row\">betyr</th><td>mean / means</td></tr><tr><th scope=\"row\">betydde</th><td>meant</td></tr><tr><th scope=\"row\">har betydd</th><td>have / has meant</td></tr></table></div>",
+      "Notes": "Bety describes meaning or significance. Compare mene for what a person means or thinks. The imperative and s-passive are uncommon. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 13C2829C-605E-56AA-8BD1-C5C4F10D1582; source frequency rank 166.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/bety#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/bety\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=bety&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_bety.mp3]"
+    },
+    "audioFile": "norsk50_bety.mp3",
+    "audioScript": "å bety. betyr. betydde. har betydd. hadde betydd. skal bety. vil bety. vil ha betydd. ville bety. ville ha betydd. bety. betydd. betydende. betys. Hva betyr dette ordet?"
+  },
+  {
+    "guid": "BiUmf?vCv0",
+    "due": 34,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "34",
+      "Lemma": "sette",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å sette</td></tr><tr><th scope=\"row\">Presens</th><td>setter</td></tr><tr><th scope=\"row\">Preteritum</th><td>satte</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har satt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde satt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal sette / vil sette</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha satt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville sette</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha satt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>sett!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>satt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>settende</td></tr><tr><th scope=\"row\">S-passiv</th><td>settes</td></tr></table></div>",
+      "Sentence": "Jeg setter koppen på bordet.",
+      "English": "to put; to set",
+      "Translation": "I put the cup on the table.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å sette</th><td>to put; to set</td></tr><tr><th scope=\"row\">setter</th><td>put / puts; set / sets</td></tr><tr><th scope=\"row\">satte</th><td>put / set</td></tr><tr><th scope=\"row\">har satt</th><td>have / has put / set</td></tr></table></div>",
+      "Notes": "Sette is transitive: put something somewhere. Sette seg means sit down. Do not confuse satt (participle of sette) with the past tense of sitte. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry CB80DEC5-82E2-58F3-8A7F-304F3148995C; source frequency rank 169.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/sette#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/sette\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=sette&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_sette.mp3]"
+    },
+    "audioFile": "norsk50_sette.mp3",
+    "audioScript": "å sette. setter. satte. har satt. hadde satt. skal sette. vil sette. vil ha satt. ville sette. ville ha satt. sett. satt. settende. settes. Jeg setter koppen på bordet."
+  },
+  {
+    "guid": "j8c%xeQaXm",
+    "due": 35,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "35",
+      "Lemma": "synes",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å synes</td></tr><tr><th scope=\"row\">Presens</th><td>synes</td></tr><tr><th scope=\"row\">Preteritum</th><td>syntes</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har syntes</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde syntes</td></tr><tr><th scope=\"row\">Futurum</th><td>skal synes / vil synes</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha syntes</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville synes</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha syntes</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>synes!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>syntes</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>—</td></tr><tr><th scope=\"row\">S-passiv</th><td>—</td></tr></table></div><p class=\"variants\">Presens: synes / syns.</p>",
+      "Sentence": "Jeg synes at norsk er morsomt.",
+      "English": "to think; to feel (an opinion)",
+      "Translation": "I think Norwegian is fun.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å synes</th><td>to think; to feel (an opinion)</td></tr><tr><th scope=\"row\">synes</th><td>think / thinks; feel / feels</td></tr><tr><th scope=\"row\">syntes</th><td>thought / felt</td></tr><tr><th scope=\"row\">har syntes</th><td>have / has thought / felt</td></tr></table></div>",
+      "Notes": "Synes expresses a personal impression or opinion. It has active meaning despite -s. Har syntes is the perfect form. The imperative is rare; there is no separate ordinary passive. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 8BDCC41D-24BE-5B3D-A0F7-0F9134E52731; source frequency rank 170.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/synes#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/synes\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=synes&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_synes.mp3]"
+    },
+    "audioFile": "norsk50_synes.mp3",
+    "audioScript": "å synes. synes. syntes. har syntes. hadde syntes. skal synes. vil synes. vil ha syntes. ville synes. ville ha syntes. synes. syntes. Jeg synes at norsk er morsomt."
+  },
+  {
+    "guid": "wk{{|7J|15",
+    "due": 36,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "36",
+      "Lemma": "prøve",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å prøve</td></tr><tr><th scope=\"row\">Presens</th><td>prøver</td></tr><tr><th scope=\"row\">Preteritum</th><td>prøvde</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har prøvd</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde prøvd</td></tr><tr><th scope=\"row\">Futurum</th><td>skal prøve / vil prøve</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha prøvd</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville prøve</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha prøvd</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>prøv!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>prøvd</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>prøvende</td></tr><tr><th scope=\"row\">S-passiv</th><td>prøves</td></tr></table></div>",
+      "Sentence": "Jeg prøver å snakke norsk hver dag.",
+      "English": "to try; to test",
+      "Translation": "I try to speak Norwegian every day.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å prøve</th><td>to try; to test</td></tr><tr><th scope=\"row\">prøver</th><td>try / tries</td></tr><tr><th scope=\"row\">prøvde</th><td>tried</td></tr><tr><th scope=\"row\">har prøvd</th><td>have / has tried</td></tr></table></div>",
+      "Notes": "Prøve å + infinitive means try to do something. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry BD767382-1348-50D6-A3B8-C8BC5267137D; source frequency rank 172.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/pr%C3%B8ve#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/pr%C3%B8ve\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=pr%C3%B8ve&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_prove.mp3]"
+    },
+    "audioFile": "norsk50_prove.mp3",
+    "audioScript": "å prøve. prøver. prøvde. har prøvd. hadde prøvd. skal prøve. vil prøve. vil ha prøvd. ville prøve. ville ha prøvd. prøv. prøvd. prøvende. prøves. Jeg prøver å snakke norsk hver dag."
+  },
+  {
+    "guid": "ieq~,O$:*h",
+    "due": 37,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "37",
+      "Lemma": "gjelde",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å gjelde</td></tr><tr><th scope=\"row\">Presens</th><td>gjelder</td></tr><tr><th scope=\"row\">Preteritum</th><td>gjaldt</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har gjeldt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde gjeldt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal gjelde / vil gjelde</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha gjeldt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville gjelde</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha gjeldt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>—</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>gjeldt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>gjeldende</td></tr><tr><th scope=\"row\">S-passiv</th><td>gjeldes</td></tr></table></div>",
+      "Sentence": "Denne billetten gjelder hele dagen.",
+      "English": "to apply; to be valid; to concern",
+      "Translation": "This ticket is valid all day.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å gjelde</th><td>to apply; to be valid; to concern</td></tr><tr><th scope=\"row\">gjelder</th><td>apply / applies</td></tr><tr><th scope=\"row\">gjaldt</th><td>applied</td></tr><tr><th scope=\"row\">har gjeldt</th><td>have / has applied</td></tr></table></div>",
+      "Notes": "This card uses gjelde meaning apply or be valid. The homonym meaning castrate has different inflections and is excluded. Gjeldende often means current or applicable. No ordinary imperative is taught for this sense; gjeldes is rare. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 91C95415-38AB-5FB3-A37D-53373741BFCE; source frequency rank 181.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/gjelde#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/gjelde\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=gjelde&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_gjelde.mp3]"
+    },
+    "audioFile": "norsk50_gjelde.mp3",
+    "audioScript": "å gjelde. gjelder. gjaldt. har gjeldt. hadde gjeldt. skal gjelde. vil gjelde. vil ha gjeldt. ville gjelde. ville ha gjeldt. gjeldt. gjeldende. gjeldes. Denne billetten gjelder hele dagen."
+  },
+  {
+    "guid": "v}>sx&-JZS",
+    "due": 38,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "38",
+      "Lemma": "håpe",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å håpe</td></tr><tr><th scope=\"row\">Presens</th><td>håper</td></tr><tr><th scope=\"row\">Preteritum</th><td>håpet</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har håpet</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde håpet</td></tr><tr><th scope=\"row\">Futurum</th><td>skal håpe / vil håpe</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha håpet</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville håpe</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha håpet</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>håp!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>håpet</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>håpende</td></tr><tr><th scope=\"row\">S-passiv</th><td>håpes</td></tr></table></div><p class=\"variants\">Preteritum og perfektum partisipp: håpet / håpa.</p>",
+      "Sentence": "Jeg håper at du får en fin dag.",
+      "English": "to hope",
+      "Translation": "I hope you have a nice day.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å håpe</th><td>to hope</td></tr><tr><th scope=\"row\">håper</th><td>hope / hopes</td></tr><tr><th scope=\"row\">håpet</th><td>hoped</td></tr><tr><th scope=\"row\">har håpet</th><td>have / has hoped</td></tr></table></div>",
+      "Notes": "Håpe på means hope for. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 5A13D2A7-177C-5B46-B31E-CF5665998050; source frequency rank 189.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/h%C3%A5pe#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/h%C3%A5pe\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=h%C3%A5pe&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_hape.mp3]"
+    },
+    "audioFile": "norsk50_hape.mp3",
+    "audioScript": "å håpe. håper. håpet. har håpet. hadde håpet. skal håpe. vil håpe. vil ha håpet. ville håpe. ville ha håpet. håp. håpet. håpende. håpes. Jeg håper at du får en fin dag."
+  },
+  {
+    "guid": "Ey)%HUF/V|",
+    "due": 39,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "39",
+      "Lemma": "kjenne",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å kjenne</td></tr><tr><th scope=\"row\">Presens</th><td>kjenner</td></tr><tr><th scope=\"row\">Preteritum</th><td>kjente</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har kjent</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde kjent</td></tr><tr><th scope=\"row\">Futurum</th><td>skal kjenne / vil kjenne</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha kjent</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville kjenne</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha kjent</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>kjenn!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>kjent</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>kjennende</td></tr><tr><th scope=\"row\">S-passiv</th><td>kjennes</td></tr></table></div>",
+      "Sentence": "Jeg kjenner naboen min godt.",
+      "English": "to know; to be familiar with; to feel",
+      "Translation": "I know my neighbour well.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å kjenne</th><td>to know; to be familiar with; to feel</td></tr><tr><th scope=\"row\">kjenner</th><td>know / knows</td></tr><tr><th scope=\"row\">kjente</th><td>knew</td></tr><tr><th scope=\"row\">har kjent</th><td>have / has known</td></tr></table></div>",
+      "Notes": "Use kjenne for familiarity with people and places; use vite for facts. Kjenne can also mean physically feel. Kjennende is uncommon. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 73A4B2E0-E26C-5648-8530-479A83C459C2; source frequency rank 190.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/kjenne#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/kjenne\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=kjenne&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_kjenne.mp3]"
+    },
+    "audioFile": "norsk50_kjenne.mp3",
+    "audioScript": "å kjenne. kjenner. kjente. har kjent. hadde kjent. skal kjenne. vil kjenne. vil ha kjent. ville kjenne. ville ha kjent. kjenn. kjent. kjennende. kjennes. Jeg kjenner naboen min godt."
+  },
+  {
+    "guid": "Lh<&uunE#T",
+    "due": 40,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "40",
+      "Lemma": "klare",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å klare</td></tr><tr><th scope=\"row\">Presens</th><td>klarer</td></tr><tr><th scope=\"row\">Preteritum</th><td>klarte</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har klart</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde klart</td></tr><tr><th scope=\"row\">Futurum</th><td>skal klare / vil klare</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha klart</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville klare</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha klart</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>klar!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>klart</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>—</td></tr><tr><th scope=\"row\">S-passiv</th><td>klares</td></tr></table></div>",
+      "Sentence": "Jeg klarer å lese denne teksten.",
+      "English": "to manage; to succeed in",
+      "Translation": "I manage to read this text.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å klare</th><td>to manage; to succeed in</td></tr><tr><th scope=\"row\">klarer</th><td>manage / manages</td></tr><tr><th scope=\"row\">klarte</th><td>managed</td></tr><tr><th scope=\"row\">har klart</th><td>have / has managed</td></tr></table></div>",
+      "Notes": "This card uses klare meaning manage: klare å + infinitive. The different sense clear or clarify can have other weak past forms. No ordinary present participle is taught for this sense. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 230B503A-D4C2-59E2-ADC6-6B4B9F280531; source frequency rank 193.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/klare#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/klare\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=klare&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_klare.mp3]"
+    },
+    "audioFile": "norsk50_klare.mp3",
+    "audioScript": "å klare. klarer. klarte. har klart. hadde klart. skal klare. vil klare. vil ha klart. ville klare. ville ha klart. klar. klart. klares. Jeg klarer å lese denne teksten."
+  },
+  {
+    "guid": "s9%T%zT`},",
+    "due": 41,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "41",
+      "Lemma": "snakke",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å snakke</td></tr><tr><th scope=\"row\">Presens</th><td>snakker</td></tr><tr><th scope=\"row\">Preteritum</th><td>snakket</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har snakket</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde snakket</td></tr><tr><th scope=\"row\">Futurum</th><td>skal snakke / vil snakke</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha snakket</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville snakke</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha snakket</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>snakk!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>snakket</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>snakkende</td></tr><tr><th scope=\"row\">S-passiv</th><td>snakkes</td></tr></table></div><p class=\"variants\">Preteritum og perfektum partisipp: snakket / snakka.</p>",
+      "Sentence": "Vi snakker norsk på jobb.",
+      "English": "to speak; to talk",
+      "Translation": "We speak Norwegian at work.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å snakke</th><td>to speak; to talk</td></tr><tr><th scope=\"row\">snakker</th><td>speak / speaks</td></tr><tr><th scope=\"row\">snakket</th><td>spoke</td></tr><tr><th scope=\"row\">har snakket</th><td>have / has spoken</td></tr></table></div>",
+      "Notes": "Vi snakkes! is a common way to say Talk to you later. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry D42F7905-F362-5044-9A59-7DA5CF1D09D5; source frequency rank 196.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/snakke#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/snakke\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=snakke&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_snakke.mp3]"
+    },
+    "audioFile": "norsk50_snakke.mp3",
+    "audioScript": "å snakke. snakker. snakket. har snakket. hadde snakket. skal snakke. vil snakke. vil ha snakket. ville snakke. ville ha snakket. snakk. snakket. snakkende. snakkes. Vi snakker norsk på jobb."
+  },
+  {
+    "guid": "z2(>(IzGX]",
+    "due": 42,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "42",
+      "Lemma": "legge",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å legge</td></tr><tr><th scope=\"row\">Presens</th><td>legger</td></tr><tr><th scope=\"row\">Preteritum</th><td>la</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har lagt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde lagt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal legge / vil legge</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha lagt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville legge</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha lagt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>legg!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>lagt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>leggende</td></tr><tr><th scope=\"row\">S-passiv</th><td>legges</td></tr></table></div>",
+      "Sentence": "Jeg legger boka på bordet.",
+      "English": "to lay; to put down",
+      "Translation": "I put the book down on the table.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å legge</th><td>to lay; to put down</td></tr><tr><th scope=\"row\">legger</th><td>lay / lays</td></tr><tr><th scope=\"row\">la</th><td>laid</td></tr><tr><th scope=\"row\">har lagt</th><td>have / has laid</td></tr></table></div>",
+      "Notes": "Legge describes placing something down; ligge describes its position. Legge seg means go to bed or lie down. La here is a past form, not the infinitive la (let). All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 56FFC075-BB5E-5079-9E34-1CB1D7F0AC38; source frequency rank 199.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/legge#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/legge\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=legge&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_legge.mp3]"
+    },
+    "audioFile": "norsk50_legge.mp3",
+    "audioScript": "å legge. legger. la. har lagt. hadde lagt. skal legge. vil legge. vil ha lagt. ville legge. ville ha lagt. legg. lagt. leggende. legges. Jeg legger boka på bordet."
+  },
+  {
+    "guid": "kvMML1UfIi",
+    "due": 43,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "43",
+      "Lemma": "føle",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å føle</td></tr><tr><th scope=\"row\">Presens</th><td>føler</td></tr><tr><th scope=\"row\">Preteritum</th><td>følte</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har følt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde følt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal føle / vil føle</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha følt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville føle</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha følt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>føl!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>følt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>følende</td></tr><tr><th scope=\"row\">S-passiv</th><td>føles</td></tr></table></div>",
+      "Sentence": "Jeg føler meg bedre i dag.",
+      "English": "to feel",
+      "Translation": "I feel better today.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å føle</th><td>to feel</td></tr><tr><th scope=\"row\">føler</th><td>feel / feels</td></tr><tr><th scope=\"row\">følte</th><td>felt</td></tr><tr><th scope=\"row\">har følt</th><td>have / has felt</td></tr></table></div>",
+      "Notes": "Føle seg + adjective describes how someone feels: føler meg bedre. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 5BB71F72-2022-5D33-93A1-6319B0B3667C; source frequency rank 206.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/f%C3%B8le#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/f%C3%B8le\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=f%C3%B8le&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_fole.mp3]"
+    },
+    "audioFile": "norsk50_fole.mp3",
+    "audioScript": "å føle. føler. følte. har følt. hadde følt. skal føle. vil føle. vil ha følt. ville føle. ville ha følt. føl. følt. følende. føles. Jeg føler meg bedre i dag."
+  },
+  {
+    "guid": "sD0%Itp_&|",
+    "due": 44,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "44",
+      "Lemma": "skjønne",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å skjønne</td></tr><tr><th scope=\"row\">Presens</th><td>skjønner</td></tr><tr><th scope=\"row\">Preteritum</th><td>skjønte</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har skjønt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde skjønt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal skjønne / vil skjønne</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha skjønt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville skjønne</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha skjønt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>skjønn!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>skjønt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>skjønnende</td></tr><tr><th scope=\"row\">S-passiv</th><td>skjønnes</td></tr></table></div>",
+      "Sentence": "Nå skjønner jeg hva du mener.",
+      "English": "to understand; to realise",
+      "Translation": "Now I understand what you mean.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å skjønne</th><td>to understand; to realise</td></tr><tr><th scope=\"row\">skjønner</th><td>understand / understands</td></tr><tr><th scope=\"row\">skjønte</th><td>understood</td></tr><tr><th scope=\"row\">har skjønt</th><td>have / has understood</td></tr></table></div>",
+      "Notes": "Skjønne is a common conversational alternative to forstå. Skjønnende is uncommon. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry BEB99C6B-C815-595A-A252-5DFA5F67A4F8; source frequency rank 215.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/skj%C3%B8nne#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/skj%C3%B8nne\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=skj%C3%B8nne&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_skjonne.mp3]"
+    },
+    "audioFile": "norsk50_skjonne.mp3",
+    "audioScript": "å skjønne. skjønner. skjønte. har skjønt. hadde skjønt. skal skjønne. vil skjønne. vil ha skjønt. ville skjønne. ville ha skjønt. skjønn. skjønt. skjønnende. skjønnes. Nå skjønner jeg hva du mener."
+  },
+  {
+    "guid": "Dthr|(?WW)",
+    "due": 45,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "45",
+      "Lemma": "følge",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å følge</td></tr><tr><th scope=\"row\">Presens</th><td>følger</td></tr><tr><th scope=\"row\">Preteritum</th><td>fulgte</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har fulgt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde fulgt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal følge / vil følge</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha fulgt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville følge</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha fulgt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>følg!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>fulgt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>følgende</td></tr><tr><th scope=\"row\">S-passiv</th><td>følges</td></tr></table></div>",
+      "Sentence": "Jeg følger deg til stasjonen.",
+      "English": "to follow; to accompany",
+      "Translation": "I will accompany you to the station.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å følge</th><td>to follow; to accompany</td></tr><tr><th scope=\"row\">følger</th><td>follow / follows</td></tr><tr><th scope=\"row\">fulgte</th><td>followed</td></tr><tr><th scope=\"row\">har fulgt</th><td>have / has followed</td></tr></table></div>",
+      "Notes": "Følge can mean follow or accompany. Følgende also means the following. The present tense can describe a future action. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 5CAABE65-0E63-5BCE-A955-A88984A296F5; source frequency rank 216.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/f%C3%B8lge#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/f%C3%B8lge\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=f%C3%B8lge&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_folge.mp3]"
+    },
+    "audioFile": "norsk50_folge.mp3",
+    "audioScript": "å følge. følger. fulgte. har fulgt. hadde fulgt. skal følge. vil følge. vil ha fulgt. ville følge. ville ha fulgt. følg. fulgt. følgende. følges. Jeg følger deg til stasjonen."
+  },
+  {
+    "guid": "G<7/!aot$X",
+    "due": 46,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "46",
+      "Lemma": "begynne",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å begynne</td></tr><tr><th scope=\"row\">Presens</th><td>begynner</td></tr><tr><th scope=\"row\">Preteritum</th><td>begynte</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har begynt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde begynt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal begynne / vil begynne</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha begynt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville begynne</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha begynt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>begynn!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>begynt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>begynnende</td></tr><tr><th scope=\"row\">S-passiv</th><td>begynnes</td></tr></table></div>",
+      "Sentence": "Kurset begynner klokka ni.",
+      "English": "to begin; to start",
+      "Translation": "The course starts at nine o&#x27;clock.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å begynne</th><td>to begin; to start</td></tr><tr><th scope=\"row\">begynner</th><td>begin / begins</td></tr><tr><th scope=\"row\">begynte</th><td>began</td></tr><tr><th scope=\"row\">har begynt</th><td>have / has begun</td></tr></table></div>",
+      "Notes": "Begynne å + infinitive means begin to do something. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 69AE8ECD-1A40-500A-9A93-4BA1277EDF86; source frequency rank 221.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/begynne#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/begynne\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=begynne&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_begynne.mp3]"
+    },
+    "audioFile": "norsk50_begynne.mp3",
+    "audioScript": "å begynne. begynner. begynte. har begynt. hadde begynt. skal begynne. vil begynne. vil ha begynt. ville begynne. ville ha begynt. begynn. begynt. begynnende. begynnes. Kurset begynner klokka ni."
+  },
+  {
+    "guid": "iqKFHh9q76",
+    "due": 47,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "47",
+      "Lemma": "høre",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å høre</td></tr><tr><th scope=\"row\">Presens</th><td>hører</td></tr><tr><th scope=\"row\">Preteritum</th><td>hørte</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har hørt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde hørt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal høre / vil høre</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha hørt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville høre</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha hørt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>hør!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>hørt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>hørende</td></tr><tr><th scope=\"row\">S-passiv</th><td>høres</td></tr></table></div>",
+      "Sentence": "Jeg hører musikk fra naboen.",
+      "English": "to hear; to listen",
+      "Translation": "I hear music from the neighbour&#x27;s place.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å høre</th><td>to hear; to listen</td></tr><tr><th scope=\"row\">hører</th><td>hear / hears</td></tr><tr><th scope=\"row\">hørte</th><td>heard</td></tr><tr><th scope=\"row\">har hørt</th><td>have / has heard</td></tr></table></div>",
+      "Notes": "Høre på means listen to. Høres can mean sounds, as in det høres bra ut. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 85E6F50B-CC76-5B27-8739-BA54ACE03603; source frequency rank 222.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/h%C3%B8re#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/h%C3%B8re\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=h%C3%B8re&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_hore.mp3]"
+    },
+    "audioFile": "norsk50_hore.mp3",
+    "audioScript": "å høre. hører. hørte. har hørt. hadde hørt. skal høre. vil høre. vil ha hørt. ville høre. ville ha hørt. hør. hørt. hørende. høres. Jeg hører musikk fra naboen."
+  },
+  {
+    "guid": "stZ@FZ&Vvy",
+    "due": 48,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50"
+    ],
+    "fields": {
+      "Order": "48",
+      "Lemma": "hjelpe",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å hjelpe</td></tr><tr><th scope=\"row\">Presens</th><td>hjelper</td></tr><tr><th scope=\"row\">Preteritum</th><td>hjalp</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har hjulpet</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde hjulpet</td></tr><tr><th scope=\"row\">Futurum</th><td>skal hjelpe / vil hjelpe</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha hjulpet</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville hjelpe</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha hjulpet</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>hjelp!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>hjulpet</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>hjelpende</td></tr><tr><th scope=\"row\">S-passiv</th><td>hjelpes</td></tr></table></div>",
+      "Sentence": "Kan du hjelpe meg med leksene?",
+      "English": "to help",
+      "Translation": "Can you help me with my homework?",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å hjelpe</th><td>to help</td></tr><tr><th scope=\"row\">hjelper</th><td>help / helps</td></tr><tr><th scope=\"row\">hjalp</th><td>helped</td></tr><tr><th scope=\"row\">har hjulpet</th><td>have / has helped</td></tr></table></div>",
+      "Notes": "Hjelpe is irregular: hjalp, hjulpet. Hjelpende often means helping or helpful. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 1B250543-CC2C-5A7E-9946-34164F08750C; source frequency rank 226.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/hjelpe#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/hjelpe\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=hjelpe&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_hjelpe.mp3]"
+    },
+    "audioFile": "norsk50_hjelpe.mp3",
+    "audioScript": "å hjelpe. hjelper. hjalp. har hjulpet. hadde hjulpet. skal hjelpe. vil hjelpe. vil ha hjulpet. ville hjelpe. ville ha hjulpet. hjelp. hjulpet. hjelpende. hjelpes. Kan du hjelpe meg med leksene?"
+  },
+  {
+    "guid": "qeK?ezkRF9",
+    "due": 49,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50",
+      "requested_addition"
+    ],
+    "fields": {
+      "Order": "49",
+      "Lemma": "kjøre",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å kjøre</td></tr><tr><th scope=\"row\">Presens</th><td>kjører</td></tr><tr><th scope=\"row\">Preteritum</th><td>kjørte</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har kjørt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde kjørt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal kjøre / vil kjøre</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha kjørt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville kjøre</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha kjørt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>kjør!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>kjørt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>kjørende</td></tr><tr><th scope=\"row\">S-passiv</th><td>kjøres</td></tr></table></div>",
+      "Sentence": "Jeg kjører til jobb i dag.",
+      "English": "to drive",
+      "Translation": "I am driving to work today.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å kjøre</th><td>to drive</td></tr><tr><th scope=\"row\">kjører</th><td>drive / drives</td></tr><tr><th scope=\"row\">kjørte</th><td>drove</td></tr><tr><th scope=\"row\">har kjørt</th><td>have / has driven</td></tr></table></div>",
+      "Notes": "Kjøre means drive, and can also refer to travelling in a vehicle. Requested addition: this verb is outside the first 50 verbs in the app&#x27;s frequency order. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 38A237EC-2A97-597E-854A-A61513813B1B; source frequency rank 314.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/kj%C3%B8re#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/kj%C3%B8re\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=kj%C3%B8re&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_kjore.mp3]"
+    },
+    "audioFile": "norsk50_kjore.mp3",
+    "audioScript": "å kjøre. kjører. kjørte. har kjørt. hadde kjørt. skal kjøre. vil kjøre. vil ha kjørt. ville kjøre. ville ha kjørt. kjør. kjørt. kjørende. kjøres. Jeg kjører til jobb i dag."
+  },
+  {
+    "guid": "Mzj.-P+Q00",
+    "due": 50,
+    "tags": [
+      "norsk",
+      "bokmal",
+      "verb",
+      "norsk_top_50",
+      "requested_addition"
+    ],
+    "fields": {
+      "Order": "50",
+      "Lemma": "tillate",
+      "Forms": "<div class=\"forms\"><table><tr><th scope=\"row\">Infinitiv</th><td>å tillate</td></tr><tr><th scope=\"row\">Presens</th><td>tillater</td></tr><tr><th scope=\"row\">Preteritum</th><td>tillot</td></tr><tr><th scope=\"row\">Presens perfektum</th><td>har tillatt</td></tr></table></div><h2>Sammensatte former</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Preteritum perfektum</th><td>hadde tillatt</td></tr><tr><th scope=\"row\">Futurum</th><td>skal tillate / vil tillate</td></tr><tr><th scope=\"row\">Futurum perfektum</th><td>vil ha tillatt</td></tr><tr><th scope=\"row\">Kondisjonalis</th><td>ville tillate</td></tr><tr><th scope=\"row\">Kondisjonalis perfektum</th><td>ville ha tillatt</td></tr></table></div><h2>Andre bøyningsformer</h2><div class=\"forms minor\"><table><tr><th scope=\"row\">Imperativ</th><td>tillat!</td></tr><tr><th scope=\"row\">Perfektum partisipp</th><td>tillatt</td></tr><tr><th scope=\"row\">Presens partisipp</th><td>tillatende</td></tr><tr><th scope=\"row\">S-passiv</th><td>tillates</td></tr></table></div>",
+      "Sentence": "Det er tillatt å parkere her.",
+      "English": "to allow; to permit",
+      "Translation": "It is allowed to park here.",
+      "EnglishForms": "<div class=\"forms\"><table><tr><th scope=\"row\">å tillate</th><td>to allow; to permit</td></tr><tr><th scope=\"row\">tillater</th><td>allow / allows</td></tr><tr><th scope=\"row\">tillot</th><td>allowed</td></tr><tr><th scope=\"row\">har tillatt</th><td>have / has allowed</td></tr></table></div>",
+      "Notes": "Tillate = allow; tillatt = allowed. Er tillatt describes being permitted. For a person being allowed to do something, få lov til å is common; see få. Requested addition outside the first 50 verbs in the app&#x27;s frequency order. All subjects use the same Norwegian form. A dash means no ordinary form is taught for this sense. Participles and s-passives can be rare or have special meanings; Norwegian does not use -ende as a general progressive tense. Future and conditional rows are constructions, not additional inflectional endings. Skal often marks a plan or obligation; vil can mark a prediction. The best English translation depends on context.",
+      "Source": "<p>Norsk Word of the Day, words.json; entry 47255AC4-C9AD-50E1-9A23-C1DC250D0729; source frequency rank 1365.</p><p>Inflections adapted from English Wiktionary via the project’s Kaikki extraction (2026-07-09); meanings, primary forms and examples edited for this deck. <a href=\"https://en.wiktionary.org/wiki/tillate#Norwegian_Bokm%C3%A5l\">Wiktionary entry and contributors</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p><p><a href=\"https://ordbokene.no/bm/tillate\">Bokmålsordboka reference</a>. Examples and translations were newly written for this export. Audio: Piper talesyntese (no_NO), synthetic speech.</p><p>Frequency: Robyn Speer, <a href=\"https://github.com/rspeer/wordfreq/blob/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md\">wordfreq and upstream credits</a>; morphology: <a href=\"https://github.com/UniversalDependencies/UD_Norwegian-Bokmaal/tree/396d11f0c2bd290a2a2711015c04ac25bc3dcc06\">Universal Dependencies Norwegian Bokmål contributors</a> (CC BY-SA 4.0). See the repository SOURCES.md and third_party/wordfreq-NOTICE.md for upstream credits. Speech: Piper talesyntese, CC0 training datasets; <a href=\"https://huggingface.co/rhasspy/piper-voices/blob/6b9cfaacb4fb2e02a9621227e3c1a48bec9710c3/no/no_NO/talesyntese/medium/MODEL_CARD\">voice provenance</a>.</p><p><a href=\"https://en.wiktionary.org/w/index.php?title=tillate&amp;action=history\">Wiktionary contributor history</a></p>",
+      "Audio": "[sound:norsk50_tillate.mp3]"
+    },
+    "audioFile": "norsk50_tillate.mp3",
+    "audioScript": "å tillate. tillater. tillot. har tillatt. hadde tillatt. skal tillate. vil tillate. vil ha tillatt. ville tillate. ville ha tillatt. tillat. tillatt. tillatende. tillates. Det er tillatt å parkere her."
+  }
+]
